@@ -1,0 +1,549 @@
+{
+ "content": [
+  {
+   "altSpellings": [
+    "Bed"
+   ],
+   "answer": "Cama",
+   "clue": "Essa é pra deitar e rolar.",
+   "id": "106895",
+   "riddle": "Sou lugar de descanso e de diversão\nSou elástica no pulo e de gato na mão\nPra me ter, é só ir à loja e comprar\nMas todo dia cedinho você tem que me arrumar\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Corações",
+    "Hearts",
+    "Heart"
+   ],
+   "answer": "Coração",
+   "clue": "Vive brigando com a cabeça",
+   "id": "106896",
+   "riddle": "Sem muito de mim, nenhuma missão se vence\nSou tesouro guardado no peito, onde pertence\nQuando paro de bater, é ataque na hora\nEm treze cartas do baralho, sou quem decora\n\nO que é?"
+  },
+  {
+   "altSpellings": [
+    "Uma agulha",
+    "A needle",
+    "Agulha de costura",
+    "Sewing needle",
+    "Needle"
+   ],
+   "answer": "Agulha",
+   "clue": "Segue a linha pra chegar ao ponto",
+   "id": "110118",
+   "riddle": "Tenho um olho, mas não consigo ver\nPresa na linha; solta, faço sofrer\nFuro e puxo com meu brilho de metal\nPareço espada, mas costuro, afinal\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Um arco",
+    "A Bow",
+    "Arcos",
+    "Bows",
+    "Bow"
+   ],
+   "answer": "Arco",
+   "clue": "Rima com “barco” e “marco”",
+   "id": "111220",
+   "riddle": "Me puxe pra trás quando o alvo aparecer\nMe passe nas cordas e o violino vai gemer\nNo céu, depois da chuva, tenho sete cores\nNa cabeça, seguro cabelos e flores\n\nO que é?"
+  },
+  {
+   "altSpellings": [
+    "Janela",
+    "Window",
+    "Glass"
+   ],
+   "answer": "Vidro",
+   "clue": "A resposta é clara... transparente, até.",
+   "id": "111629",
+   "riddle": "Sou barreira famosa pelo que deixo passar\nQuando nasci, alguém teve que me soprar\nNa moldura da janela, viro vidraça\nColorido na igreja, ganho ainda mais graça\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Uma cerca",
+    "A fence",
+    "Cercado",
+    "Fencing",
+    "Fence"
+   ],
+   "answer": "Cerca",
+   "clue": "Não vou fazer cerca-lourenço com essa resposta",
+   "id": "112359",
+   "riddle": "Divido vizinhos e posso causar briga\nCom estacas e arame, sou coisa antiga\nAntes de um número, quero dizer “mais ou menos”\nE o gado eu seguro, cercando os terrenos\n\nO que é?"
+  },
+  {
+   "altSpellings": [
+    "Unhas",
+    "Nails",
+    "Uma unha",
+    "A Nail",
+    "Nail"
+   ],
+   "answer": "Unha",
+   "clue": "A manicure sabe essa de cor",
+   "id": "112571",
+   "riddle": "Me pintam, me lixam e me cortam também\nSe sou “de fome”, não dou nada a ninguém\nQuem fica nervoso me rói sem parar\nE em você, agora, há vinte pra contar\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Redes",
+    "Nets",
+    "Uma rede",
+    "A Net",
+    "Net"
+   ],
+   "answer": "Rede",
+   "clue": "Seguro o peixe, mas deixo a água passar",
+   "id": "112996",
+   "riddle": "Sou cheia de buracos, mas seguro bem\nNo gol, sou o fundo que a bola quer também\nNa varanda, me armam pra você cochilar\nE na internet, sou social pra você navegar\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Dentes",
+    "Teeth",
+    "Um dente",
+    "A Tooth",
+    "Tooth"
+   ],
+   "answer": "Dente",
+   "clue": "Não é nada agradável quando fuçam a minha cárie",
+   "id": "112998",
+   "riddle": "Criança me perde e a fada vem buscar\nSe aparece um buraco, é de se assustar\nNão sou rainha, mas posso usar coroa\nApareço no sorriso de toda pessoa\n\nO que sou eu?",
+   "x": false
+  },
+  {
+   "altSpellings": [
+    "Resfriado",
+    "Coldness",
+    "O frio",
+    "The Cold",
+    "Cold"
+   ],
+   "answer": "Frio",
+   "clue": "Quente? Morno? Não... tá bem longe de quente.",
+   "id": "113001",
+   "riddle": "Você me pega, mas não consegue segurar\nNo Polo Norte e no Sul, sou de arrepiar\nQuando o termômetro despenca, eu vou além\nE quando o coração para, você fica assim também\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Banqueta",
+    "Stools",
+    "Stool"
+   ],
+   "answer": "Banquinho",
+   "clue": "Parece cadeira, mas não segura as suas costas",
+   "id": "113021",
+   "riddle": "No balcão do bar, eu estou sempre lá\nTenho três pernas, mas não saio de cá\nPianista e baterista me usam pra tocar\nE quem ordenha a vaca em mim vai sentar\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Armação",
+    "Framed",
+    "Uma moldura",
+    "A Frame",
+    "Emoldurar",
+    "Framing",
+    "Molduras",
+    "Frames",
+    "Frame"
+   ],
+   "answer": "Moldura",
+   "clue": "Sou bonita que nem um quadro, por isso vivem querendo me pendurar.",
+   "id": "113136",
+   "riddle": "Abraço o diploma que prova o seu estudo\nGuardo um rei, um amor, uma obra e tudo\nNos óculos, meu nome vira armação\nE se armam pra você, a polícia te leva sem razão\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Ossos",
+    "Bones",
+    "Um osso",
+    "A Bone",
+    "Bone"
+   ],
+   "answer": "Osso",
+   "clue": "Essa resposta faz cócegas nas costelas dos cabeças-ocas",
+   "id": "113137",
+   "riddle": "Sou duro de roer quando o problema é sério\nCachorro me enterra no quintal, sem mistério\nNa ceia, puxe minha forquilha e faça um pedido\nE do ofício, sou o lado mais sofrido\n\nO que sou eu?",
+   "x": false
+  },
+  {
+   "altSpellings": [
+    "Tinteiro",
+    "Inkwell",
+    "Nanquim",
+    "Inking",
+    "Tintas",
+    "Inks",
+    "Ink"
+   ],
+   "answer": "Tinta",
+   "clue": "Geralmente sou preta ou azul; se vier vermelha, você errou feio!",
+   "id": "113138",
+   "riddle": "Carrego a caneta, mais forte que a espada\nSe borro o papel, a psicóloga dá uma olhada\nNa impressora, confira se não estou no fim\nPra deixar a digital, encoste o dedo em mim\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Uma flecha",
+    "An Arrow",
+    "Seta",
+    "A Arrow",
+    "Flechas",
+    "Arrows",
+    "Arrow"
+   ],
+   "answer": "Flecha",
+   "clue": "Pegue o arco... e dispare!",
+   "id": "113139",
+   "riddle": "Tenho penas, mas asas não tenho\nVoo longe graças à corda e ao empenho\nMire bem e ganhe o ouro no fim\nMas o alvo sempre sai furado por mim\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Um prato",
+    "A Plate",
+    "Plate"
+   ],
+   "answer": "Prato",
+   "clue": "Sou fundo, raso ou de sobremesa",
+   "id": "113141",
+   "riddle": "Sou redondo e recebo três refeições por dia\nNa bateria, sou o que faz barulho e alegria\nSe sou “cheio”, a oportunidade está na mão\nE tudo se esclarece quando estou limpo, então\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Um chifre",
+    "A Horn",
+    "Chifres",
+    "Horns",
+    "Horn"
+   ],
+   "answer": "Chifre",
+   "clue": "O bode tem dois... e o touro também",
+   "id": "114193",
+   "riddle": "O touro tem dois e o bode também\nO unicórnio só tem um e mais ninguém\nQuem leva uma traição me ganha na testa\nMas tenho minha ponta, e isso ninguém contesta\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Cauda",
+    "A tail",
+    "Rabos",
+    "Tails",
+    "Tail"
+   ],
+   "answer": "Rabo",
+   "clue": "Se não é cara, só pode ser...",
+   "id": "114194",
+   "riddle": "Sigo atrás e nunca vou na frente\nQuando o cão está feliz, me abana contente\nNo cabelo, sou de cavalo, preso atrás\nE do olho, espio tudo o que você faz\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Uma jaqueta",
+    "A Jacket",
+    "Jaquetas",
+    "Jackets",
+    "Jacket"
+   ],
+   "answer": "Jaqueta",
+   "clue": "Minha primeira sílaba é “já”... já sabe a resposta?",
+   "id": "114195",
+   "riddle": "De couro ou de jeans, sou do motoqueiro\nQuando esfria, me usam o dia inteiro\nSe esquenta, me amarram na cintura\nE na bala, sou a capa de metal mais dura\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Uma abelha",
+    "A Bee",
+    "Abelhas",
+    "Bees",
+    "Bee"
+   ],
+   "answer": "Abelha",
+   "clue": "Zum, zum, zum... pensa rápido!",
+   "id": "114196",
+   "riddle": "Sou famosa pela comida que faço\nMas não corto, não cozinho e nem asso\nSe você é alérgico, sou de dar medo\nE à minha rainha sou fiel, não é segredo\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Linhas",
+    "Lines",
+    "Uma linha",
+    "A Line",
+    "Line"
+   ],
+   "answer": "Linha",
+   "clue": "Trace uma bem reta pra chegar à resposta mais simples",
+   "id": "114197",
+   "riddle": "No metrô e no ônibus, sou o caminho\nCom anzol na ponta, fisgo o peixinho\nCom a agulha, costuro de ponta a ponta\nE se você me sair, vai ter que prestar conta\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Sela",
+    "Hay",
+    "Cela",
+    "Hey",
+    "Sela Cela",
+    "Hay Hey",
+    "Cela Sela",
+    "Hey Hay",
+    "Hay/Hey"
+   ],
+   "answer": "Sela/Cela",
+   "clue": "Com S, vai no cavalo; com C, prende o meliante... e as duas soam iguais",
+   "id": "114198",
+   "riddle": "No lombo do cavalo, o cavaleiro me põe\nNa cadeia, sou o quarto que a lei impõe\nSoo do mesmo jeito, mas escrevo diferente\nUma é de couro, a outra tem grade na frente\n\nO que sou eu?",
+   "x": true
+  },
+  {
+   "altSpellings": [
+    "Açúcares",
+    "Sugars",
+    "Cubo de açúcar",
+    "Sugar cube",
+    "Torrão de açúcar",
+    "A sugar cube",
+    "Sugar"
+   ],
+   "answer": "Açúcar",
+   "clue": "Sou doce demais pra ser quadrado, mas às vezes viro cubo",
+   "id": "114199",
+   "riddle": "Como cristal, sou pequeno, mas sou muitos\nSe me falta, o adoçante resolve os assuntos\nNasço da cana e fico branco e refinado\nE salvo o cafezinho amargo do seu lado\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Anéis",
+    "Rings",
+    "Um anel",
+    "A ring",
+    "Ring"
+   ],
+   "answer": "Anel",
+   "clue": "Noivo e noiva usam um igualzinho no dedo",
+   "id": "114200",
+   "riddle": "Sou o que os namorados vão trocar\nSaturno tem vários pra se enfeitar\nNo dedo, prometo um amor eterno\nSe o dedo inchar, fico preso, um inferno\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Buque",
+    "Bouqet",
+    "Bouquet",
+    "Booquet",
+    "Buquês",
+    "Bouquets",
+    "Flores",
+    "Flowers",
+    "Uma dúzia de rosas",
+    "A dozen roses",
+    "Dúzia de rosas",
+    "Dozen roses",
+    "Ramalhete",
+    "Boquet"
+   ],
+   "answer": "Buquê",
+   "clue": "Minha primeira sílaba é “bu”, de vaia, mas me jogam no palco pra aplaudir!",
+   "id": "114201",
+   "riddle": "Sou doze cadáveres embrulhados no plástico\nMas como presente, sou simplesmente fantástico\nBem-vindo na doença e também no sucesso\nSe me pegar no casamento, o próximo altar é seu, confesso\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Madeira",
+    "Wood",
+    "Lenhas",
+    "Logs",
+    "Tora",
+    "Log",
+    "Firewood"
+   ],
+   "answer": "Lenha",
+   "clue": "A água apaga... e eu faço o contrário",
+   "id": "114202",
+   "riddle": "Nasci pra ser destruída bem devagar\nAos pés da bruxa na fogueira, fui parar\nSó me levam pra dentro depois do machado\nE na briga, quem me bota quer o circo incendiado\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Um nível",
+    "A level",
+    "Níveis",
+    "Levels",
+    "Level"
+   ],
+   "answer": "Nível",
+   "clue": "Como ferramenta, minha bolhinha tem que ficar bem no meio",
+   "id": "114226",
+   "riddle": "No estacionamento, sou o andar que você procura\nNo videogame, passar de mim é uma aventura\nNo mar, sou a medida pra saber a altura\nE na obra, com bolhinha, deixo reta a moldura\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Pedido",
+    "A Wish",
+    "Desejos",
+    "Wishes",
+    "Wish"
+   ],
+   "answer": "Desejo",
+   "clue": "Pode me fazer pra uma estrela cadente ou um cílio caído",
+   "id": "114227",
+   "riddle": "Uma vez por ano, nasço num sopro na vela\nJogue uma moeda na fonte e me peça a ela\nNo ossinho da sorte, sou o prêmio de quem puxar\nMas não conte pra ninguém, ou não vou me realizar\n\nO que sou eu?",
+   "x": false
+  },
+  {
+   "altSpellings": [
+    "Um botão",
+    "A button",
+    "Botões",
+    "Buttons",
+    "Button"
+   ],
+   "answer": "Botão",
+   "clue": "Abotoe o casaco quando esfriar... já sacou?",
+   "id": "114228",
+   "riddle": "Se você é boneco, sou o seu olhar\nEnfeito a roupa e o que mais quiser enfeitar\nQuando você se veste, seguro tudo no lugar\nE quando me apertam, tudo vai começar\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Enigma",
+    "Riddling",
+    "Charadas",
+    "Riddles",
+    "Uma charada",
+    "A Riddle",
+    "Riddle"
+   ],
+   "answer": "Charada",
+   "clue": "O que você está resolvendo AGORA MESMO?",
+   "id": "114229",
+   "riddle": "O Chapeleiro me propôs com corvo e escrivaninha\nVocê pergunta, pensa e a resposta adivinha\nUso trocadilhos pra fugir de um jeito brincalhão\nE às vezes sou meta, como nesta ocasião\n\nO que é?"
+  },
+  {
+   "altSpellings": [
+    "Garfos",
+    "Forks",
+    "Um garfo",
+    "A Fork",
+    "Fork"
+   ],
+   "answer": "Garfo",
+   "clue": "Você vai espetar a resposta, cedo ou talher",
+   "id": "114230",
+   "riddle": "Tenho dentes, mas nunca mordi ninguém\nEspeto a comida e levo à boca, meu bem\nQuem é “bom de mim” come que é uma beleza\nE com a faca ao lado, sou parceiro de mesa\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Portas",
+    "Doors",
+    "Uma porta",
+    "A door",
+    "Door"
+   ],
+   "answer": "Porta",
+   "clue": "Não tem a chave dessa pergunta? Tente bater!",
+   "id": "114231",
+   "riddle": "Quando estou na corrente, seguro o visitante\nDe correr e giratória, tenho irmã elegante\nTenho versão pra pet e pra carro também\nE quando a sorte bate, é em mim que ela vem\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Braço",
+    "Arm",
+    "Um braço",
+    "An arm",
+    "Os braços",
+    "A arm",
+    "Arms"
+   ],
+   "answer": "Braços",
+   "clue": "O polvo tem oito, e a lei tem um bem longo",
+   "id": "114232",
+   "riddle": "Quase todo mundo tem um par de nós\nAbertos, damos abraço até nos avós\nNossa parte de baixo ganha “ante” na frente\nNo alto, a axila; embaixo, a mão pendente\n\nO que somos?"
+  },
+  {
+   "altSpellings": [
+    "Caranguejos",
+    "Crabs",
+    "Um caranguejo",
+    "A crab",
+    "Câncer",
+    "Cancer",
+    "Crab"
+   ],
+   "answer": "Caranguejo",
+   "clue": "Ando de lado, mas chego lá... sem beliscar ninguém",
+   "id": "114233",
+   "riddle": "Sempre de armadura e sempre armado\nMas com um elástico, fico amarrado\nNo horóscopo, sou de quem nasce no meio do ano\nAndo de lado e no boteco viro petisco bacano\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Espaços",
+    "Spaces",
+    "Um espaço",
+    "A space",
+    "Space"
+   ],
+   "answer": "Espaço",
+   "clue": "Sou famoso por ser escuro, mesmo cheio de bilhões de luzes",
+   "id": "114234",
+   "riddle": "Pra me visitar, precisa de nave e treinamento\nOu é só achar um cômodo vazio, sem movimento\nEntre as palavras, deixo uma pausa no texto\nNo teclado, minha barra é a maior do contexto\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Um clube",
+    "A club",
+    "Clubes",
+    "Clubs",
+    "Club"
+   ],
+   "answer": "Clube",
+   "clue": "Sem carteirinha de sócio, nem adianta tentar",
+   "id": "114235",
+   "riddle": "Se você não é sócio, não deixam entrar\nNo fim de semana, tem piscina e churrasco no lugar\nTodo torcedor jura amor eterno por mim\nE do livro, junto leitores que leem até o fim\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Limões",
+    "Lemons",
+    "Um limão",
+    "A lemon",
+    "Lemon"
+   ],
+   "answer": "Limão",
+   "clue": "Azedo, mas rende um suco que é uma beleza",
+   "id": "114236",
+   "riddle": "Se a vida te der, faça uma limonada\nSou cheio de ácido, use a faca afiada\nNa caipirinha, ninguém me deixa de fora\nTrês de mim no caça-níquel e o prêmio sai na hora\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Uma piada",
+    "A joke",
+    "Piadas",
+    "Jokes",
+    "Joke"
+   ],
+   "answer": "Piada",
+   "clue": "Sabe aquela do papagaio? Não? Então isto é uma pista.",
+   "id": "114237",
+   "riddle": "Sou ótima pra quebrar o gelo na conversa\nMas se sou de mau gosto, a turma dispersa\nSe sou interna, só a sua turma entende\nNo palco, ou eu morro ou a plateia se rende\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Tanques",
+    "Tanks",
+    "Um tanque",
+    "A Tank",
+    "Tank"
+   ],
+   "answer": "Tanque",
+   "clue": "Blindado no exército, de concreto na área de serviço",
+   "id": "114277",
+   "riddle": "Sou famoso por aguentar muita pancada\nTenho soldados dentro, ou peixe e água salgada\nNa lavanderia, esfrego roupa no sabão\nSe estou vazio, o seu carro não sai do chão\n\nO que sou eu?"
+  },
+  {
+   "altSpellings": [
+    "Soletração",
+    "Spelling",
+    "Soletrando",
+    "Spells",
+    "Soletre",
+    "A Spell",
+    "Spell"
+   ],
+   "answer": "Soletrar",
+   "clue": "“A-B-R-A-C-A-D-A-B-R-A” é um exemplo",
+   "id": "114278",
+   "riddle": "Letra por letra, a criançada me faz\nNo concurso da escola, quem erra fica pra trás\nSe o seu nome é estranho, a atendente me pede\nNesta frase, eu fiz errado: quem é que não perçebe?\n\nO que é?"
+  }
+ ]
+}

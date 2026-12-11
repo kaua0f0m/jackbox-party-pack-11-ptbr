@@ -1,0 +1,2636 @@
+{
+ "content": [
+  {
+   "choices": [
+    {
+     "altText": "Mandril",
+     "correct": true,
+     "hint": "O Rafiki é um mandril"
+    },
+    {
+     "altText": "Guepardo",
+     "correct": false,
+     "hint": "Guepardo? Passou correndo e nem abriu a boca"
+    },
+    {
+     "altText": "Javali",
+     "correct": true,
+     "hint": "Pumba"
+    },
+    {
+     "altText": "Calau",
+     "correct": true,
+     "hint": "O Zazu é um calau"
+    },
+    {
+     "altText": "Besouro",
+     "correct": false,
+     "hint": "Os insetos não falam"
+    },
+    {
+     "altText": "Elefante",
+     "correct": false,
+     "hint": "No máximo, dançarino de apoio"
+    },
+    {
+     "altText": "Gnu",
+     "correct": false,
+     "hint": "Mata o Mufasa sem dizer uma palavra"
+    },
+    {
+     "altText": "Suricato",
+     "correct": true,
+     "hint": "Timão"
+    },
+    {
+     "altText": "Hiena",
+     "correct": true,
+     "hint": "Três delas falam"
+    }
+   ],
+   "id": "109357",
+   "isEasy": true,
+   "question": "Animais com falas em [i]O Rei Leão[/i] (1994)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Quadrado",
+     "correct": true,
+     "hint": "Um quadrado tem 4 ângulos retos"
+    },
+    {
+     "altText": "Triângulo retângulo",
+     "correct": true,
+     "hint": "Tem um"
+    },
+    {
+     "altText": "Círculo",
+     "correct": false,
+     "hint": "Está vendo algum canto aí?"
+    },
+    {
+     "altText": "Octógono",
+     "correct": false,
+     "hint": "Um monte de cantos...."
+    },
+    {
+     "altText": "Sinal de mais",
+     "correct": true,
+     "hint": "Este tem MAIS ângulos retos"
+    },
+    {
+     "altText": "Pentágono",
+     "correct": true,
+     "hint": "Tem dois ângulos retos"
+    },
+    {
+     "altText": "Hexágono",
+     "correct": false,
+     "hint": "Nenhum ângulo de 90 graus"
+    },
+    {
+     "altText": "Paralelogramo",
+     "correct": false,
+     "hint": "Nenhum ângulo de 90 graus"
+    },
+    {
+     "altText": "Quadrado (com recorte triangular)",
+     "correct": true,
+     "hint": "Tem três ângulos retos"
+    }
+   ],
+   "id": "109751",
+   "isEasy": true,
+   "question": "Formas com ângulos retos"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Revólver",
+     "correct": true,
+     "hint": "Contar as balas do revólver é uma piada clássica do filme"
+    },
+    {
+     "altText": "Chave inglesa",
+     "correct": true,
+     "hint": "Na versão britânica, a chave inglesa se chama “spanner”"
+    },
+    {
+     "altText": "Faca",
+     "correct": true,
+     "hint": "Também conhecida como punhal"
+    },
+    {
+     "altText": "Veneno",
+     "correct": false,
+     "hint": "O veneno só entrou na versão em VHS do jogo"
+    },
+    {
+     "altText": "Martelo",
+     "correct": false,
+     "hint": "O martelo só é arma no jogo derivado de 2003"
+    },
+    {
+     "altText": "Machado",
+     "correct": false,
+     "hint": "Não, mas estava na versão avançada dos anos 80"
+    },
+    {
+     "altText": "Corda",
+     "correct": true,
+     "hint": "A peça está toda enroladinha"
+    },
+    {
+     "altText": "Cano de chumbo",
+     "correct": true,
+     "hint": "O Sr. Boddy acaba comendo chumbo, sim"
+    },
+    {
+     "altText": "Besta",
+     "correct": false,
+     "hint": "Não aparece flecha de nenhum tipo"
+    },
+    {
+     "altText": "Frigideira",
+     "correct": false,
+     "hint": "A faca é o único utensílio de cozinha usado"
+    }
+   ],
+   "id": "109772",
+   "isEasy": false,
+   "question": "As armas do crime do Clue original (1949)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Arco do Triunfo",
+     "correct": true,
+     "hint": "O Arco do Triunfo fica em Paris"
+    },
+    {
+     "altText": "Cristo Redentor",
+     "correct": false,
+     "hint": "O Cristo Redentor fica no Rio de Janeiro"
+    },
+    {
+     "altText": "A Grande Muralha da China",
+     "correct": false,
+     "hint": "Adivinha onde fica a Grande Muralha da China"
+    },
+    {
+     "altText": "Hotel Paris Las Vegas",
+     "correct": false,
+     "hint": "Este é o hotel Paris Las Vegas"
+    },
+    {
+     "altText": "A Torre Eiffel",
+     "correct": true,
+     "hint": "Esta é a Torre Eiffel de verdade"
+    },
+    {
+     "altText": "Stonehenge",
+     "correct": true,
+     "hint": "Stonehenge fica no Reino Unido"
+    },
+    {
+     "altText": "Palácio de Westminster",
+     "correct": true,
+     "hint": "Big Ben é o sino, não o relógio"
+    },
+    {
+     "altText": "Notre-Dame",
+     "correct": true,
+     "hint": "É aqui que aquele Corcunda bate ponto"
+    },
+    {
+     "altText": "Taj Mahal",
+     "correct": false,
+     "hint": "O Taj Mahal fica na cidade de Agra"
+    },
+    {
+     "altText": "Salto Ángel",
+     "correct": false,
+     "hint": "Este é o Salto Ángel"
+    }
+   ],
+   "id": "109773",
+   "isEasy": false,
+   "question": "Fotos tiradas na Europa"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Bode",
+     "correct": true,
+     "hint": "No original, “goat” (bode) rima com “boat” (barco)"
+    },
+    {
+     "altText": "Barraca",
+     "correct": false,
+     "hint": "Com o que “tent” (barraca) ia rimar, afinal?"
+    },
+    {
+     "altText": "Avião",
+     "correct": false,
+     "hint": "No original, o veículo que rima com “rain” (chuva) é o “train” (trem)"
+    },
+    {
+     "altText": "Trem",
+     "correct": true,
+     "hint": "No original, o veículo que rima com “rain” (chuva) é o “train” (trem)"
+    },
+    {
+     "altText": "Leão",
+     "correct": false,
+     "hint": "Com o que “lion” (leão) ia rimar, afinal?"
+    },
+    {
+     "altText": "Rato",
+     "correct": true,
+     "hint": "Comeria numa casa (“house”), com um rato (“mouse”)?"
+    },
+    {
+     "altText": "Árvore",
+     "correct": true,
+     "hint": "Comeria, sim ou não... numa árvore?"
+    },
+    {
+     "altText": "Caixa",
+     "correct": true,
+     "hint": "Uma raposa (“fox”) entraria aí com você"
+    },
+    {
+     "altText": "Meias",
+     "correct": false,
+     "hint": "Você está pensando em outro livro do Dr. Seuss"
+    },
+    {
+     "altText": "Gato",
+     "correct": false,
+     "hint": "Você está pensando em outro livro do Dr. Seuss"
+    }
+   ],
+   "id": "109774",
+   "isEasy": true,
+   "question": "Palavras de [i]Ovos Verdes e Presunto[/i]"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Mapa da Austrália",
+     "correct": false,
+     "hint": "É o único país que também é continente"
+    },
+    {
+     "altText": "Mapa do Chile",
+     "correct": true,
+     "hint": "É um país da América do Sul"
+    },
+    {
+     "altText": "Mapa da Espanha",
+     "correct": false,
+     "hint": "Esta é a Espanha"
+    },
+    {
+     "altText": "Mapa do Canadá",
+     "correct": true,
+     "hint": "É o vizinho do norte dos EUA"
+    },
+    {
+     "altText": "Mapa do México",
+     "correct": false,
+     "hint": "Ao sul da fronteira dos EUA"
+    },
+    {
+     "altText": "Mapa de Cuba",
+     "correct": true,
+     "hint": "Fidel Castro mandava aqui"
+    },
+    {
+     "altText": "Mapa da China",
+     "correct": true,
+     "hint": "Já foi o país mais populoso, mas foi ultrapassado pela Índia"
+    },
+    {
+     "altText": "Mapa da Itália",
+     "correct": false,
+     "hint": "Parece uma bota da Versace"
+    }
+   ],
+   "id": "110145",
+   "isEasy": true,
+   "question": "Países que começam com “C”"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Trompete",
+     "correct": false,
+     "hint": "O trompete é um instrumento de metal"
+    },
+    {
+     "altText": "Harmônica",
+     "correct": true,
+     "hint": "A gaita tem pequenas palhetas de metal"
+    },
+    {
+     "altText": "Gaita de foles",
+     "correct": true,
+     "hint": "A gaita de foles tem palheta"
+    },
+    {
+     "altText": "Cabo de sabre de luz",
+     "correct": false,
+     "hint": "Na verdade, é o cabo de uma espada laser de mentira"
+    },
+    {
+     "altText": "Flauta",
+     "correct": true,
+     "hint": "As madeiras são instrumentos de palheta ou flautas"
+    },
+    {
+     "altText": "Kazoo",
+     "correct": false,
+     "hint": "O kazoo não tem palheta"
+    },
+    {
+     "altText": "Saxofone soprano",
+     "correct": true,
+     "hint": "É um tipo de saxofone"
+    },
+    {
+     "altText": "Tuba",
+     "correct": false,
+     "hint": "A tuba é um instrumento de metal"
+    },
+    {
+     "altText": "Saxofone",
+     "correct": true,
+     "hint": "O saxofone é da família das madeiras"
+    },
+    {
+     "altText": "Flauta doce",
+     "correct": true,
+     "hint": "A flauta doce é um tipo de flauta, e a flauta é...."
+    }
+   ],
+   "id": "110148",
+   "isEasy": false,
+   "question": "Instrumentos de sopro da família das madeiras"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Pêssegos",
+     "correct": true,
+     "hint": "Pêssego tem caroço?"
+    },
+    {
+     "altText": "Tâmaras",
+     "correct": true,
+     "hint": "A tâmara tem um encontro marcado com o caroço"
+    },
+    {
+     "altText": "Uvas",
+     "correct": false,
+     "hint": "Semente nem sempre é caroço"
+    },
+    {
+     "altText": "Mangas",
+     "correct": true,
+     "hint": "A manga é uma drupa, fruta de caroço"
+    },
+    {
+     "altText": "Abacaxi",
+     "correct": false,
+     "hint": "O abacaxi só é duro por fora"
+    },
+    {
+     "altText": "Azeitonas",
+     "correct": true,
+     "hint": "Azeitonas são frutas"
+    },
+    {
+     "altText": "Cerejas",
+     "correct": true,
+     "hint": "Cereja tem caroço?"
+    },
+    {
+     "altText": "Bananas",
+     "correct": false,
+     "hint": "Se achar um pedaço duro na banana... não coma."
+    },
+    {
+     "altText": "Nozes",
+     "correct": false,
+     "hint": "Nozes não são frutas"
+    },
+    {
+     "altText": "Maçãs",
+     "correct": false,
+     "hint": "Semente nem sempre é caroço"
+    }
+   ],
+   "id": "110152",
+   "isEasy": true,
+   "question": "Frutas de caroço"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Luvas de lã quentinhas",
+     "correct": true,
+     "hint": "As luvas de lã (“mittens”) rimam com gatinhos (“kittens”)"
+    },
+    {
+     "altText": "Coelhinho branco como a neve",
+     "correct": false,
+     "hint": "Coelhos não aparecem na música"
+    },
+    {
+     "altText": "Strudel de maçã crocante",
+     "correct": true,
+     "hint": "Esse strudel de maçã me parece bem crocante"
+    },
+    {
+     "altText": "Carrinho vermelho brilhante",
+     "correct": false,
+     "hint": "Com o que “wagon” (carrinho) ia rimar, afinal?"
+    },
+    {
+     "altText": "Schnitzel com macarrão",
+     "correct": true,
+     "hint": "Schnitzel com macarrão? Um dos favoritos da Maria"
+    },
+    {
+     "altText": "Pintinhos fofinhos do quintal",
+     "correct": false,
+     "hint": "Pintinhos/galinhas não são citados"
+    },
+    {
+     "altText": "Criança de bochechas vermelhas",
+     "correct": false,
+     "hint": "As únicas crianças citadas são as meninas de vestido branco"
+    },
+    {
+     "altText": "Chaleira de cobre brilhante",
+     "correct": true,
+     "hint": "A chaleira de cobre brilhante aparece antes das luvas de lã"
+    },
+    {
+     "altText": "Muffins quentinhos de frutas vermelhas",
+     "correct": false,
+     "hint": "Muffins não estão entre os favoritos dela"
+    },
+    {
+     "altText": "Pacote de papel pardo amarrado com barbante",
+     "correct": true,
+     "hint": "Pacote de papel pardo? Amarrado com barbante?!?! ...isso!"
+    }
+   ],
+   "id": "110153",
+   "isEasy": false,
+   "question": "Coisas citadas na letra de “My Favorite Things”"
+  },
+  {
+   "choices": [
+    {
+     "altText": "2 patinhos de borracha",
+     "correct": true,
+     "hint": "2 é um número primo?"
+    },
+    {
+     "altText": "3 patinhos de borracha",
+     "correct": true,
+     "hint": "3 é um número primo?"
+    },
+    {
+     "altText": "4 patinhos de borracha",
+     "correct": false,
+     "hint": "Dá para dividir 4 por 2."
+    },
+    {
+     "altText": "5 patinhos de borracha",
+     "correct": true,
+     "hint": "5 é um número primo"
+    },
+    {
+     "altText": "6 patinhos de borracha",
+     "correct": false,
+     "hint": "2 x 3 = 6"
+    },
+    {
+     "altText": "7 patinhos de borracha",
+     "correct": true,
+     "hint": "7 só é divisível por 1 e por ele mesmo"
+    },
+    {
+     "altText": "8 patinhos de borracha",
+     "correct": false,
+     "hint": "8 é divisível por 2"
+    },
+    {
+     "altText": "9 patinhos de borracha",
+     "correct": false,
+     "hint": "9 é divisível por 3"
+    },
+    {
+     "altText": "10 patinhos de borracha",
+     "correct": false,
+     "hint": "10 patos podem ser divididos por 2, 5, 1 e 10."
+    },
+    {
+     "altText": "11 patinhos de borracha",
+     "correct": true,
+     "hint": "Dá para dividir 11 certinho?"
+    }
+   ],
+   "id": "111196",
+   "isEasy": true,
+   "question": "Número primo de patinhos de borracha"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Missouri",
+     "correct": true,
+     "hint": "O Huckleberry Finn mostra que o Missouri faz divisa, sim"
+    },
+    {
+     "altText": "Califórnia",
+     "correct": false,
+     "hint": "A Califórnia fica bem longe"
+    },
+    {
+     "altText": "Flórida",
+     "correct": false,
+     "hint": "Flórida... muito a leste"
+    },
+    {
+     "altText": "Illinois",
+     "correct": true,
+     "hint": "O rio corre bem na beirada de Illinois"
+    },
+    {
+     "altText": "Luisiana",
+     "correct": true,
+     "hint": "Desça o Mississippi rumo ao sul e você chega à Luisiana"
+    },
+    {
+     "altText": "Texas",
+     "correct": false,
+     "hint": "Texas? Um pouquinho a oeste demais"
+    },
+    {
+     "altText": "Tennessee",
+     "correct": true,
+     "hint": "Tennessee? Nota 10, acertou em cheio!"
+    },
+    {
+     "altText": "Alasca",
+     "correct": false,
+     "hint": "Alasca? Pense bem..."
+    },
+    {
+     "altText": "Ohio",
+     "correct": false,
+     "hint": "Ohio? Oh... não"
+    }
+   ],
+   "countrySpecific": true,
+   "id": "111501",
+   "isEasy": false,
+   "question": "Estados dos EUA que fazem divisa com o rio Mississippi"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Camelo",
+     "correct": true,
+     "hint": "A corcova é uma delícia"
+    },
+    {
+     "altText": "Cobra",
+     "correct": false,
+     "hint": "Cobra é fininha demais para virar biscoito"
+    },
+    {
+     "altText": "Papagaio",
+     "correct": false,
+     "hint": "Meio pequeno para um biscoito"
+    },
+    {
+     "altText": "Foca",
+     "correct": true,
+     "hint": "É um dos poucos biscoitos marinhos"
+    },
+    {
+     "altText": "Unicórnio",
+     "correct": false,
+     "hint": "Não é um animal de verdade... foi mal"
+    },
+    {
+     "altText": "Tubarão",
+     "correct": false,
+     "hint": "Não tem muitos animais aquáticos"
+    },
+    {
+     "altText": "Tigre",
+     "correct": true,
+     "hint": "A Barnum tem tigres E leões"
+    },
+    {
+     "altText": "Golfinho",
+     "correct": false,
+     "hint": "Não tem muitos biscoitos aquáticos"
+    },
+    {
+     "altText": "Hipopótamo",
+     "correct": true,
+     "hint": "A Barnum tem elefantes E hipopótamos"
+    },
+    {
+     "altText": "Zebra",
+     "correct": true,
+     "hint": "A Barnum tem várias opções listradas"
+    }
+   ],
+   "countrySpecific": true,
+   "id": "112583",
+   "isEasy": true,
+   "question": "Formatos dos biscoitos de animais da Barnum"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Madeira",
+     "correct": true,
+     "hint": "Madeira é um recurso"
+    },
+    {
+     "altText": "Gado",
+     "correct": false,
+     "hint": "Gado NÃO é o recurso de criação do jogo"
+    },
+    {
+     "altText": "Café",
+     "correct": false,
+     "hint": "Café é o que os jogadores bebem enquanto jogam... não o que negociam"
+    },
+    {
+     "altText": "Tijolos",
+     "correct": true,
+     "hint": "Os tijolos vêm das colinas no jogo"
+    },
+    {
+     "altText": "Ovelha",
+     "correct": true,
+     "hint": "As ovelhas (a lã) vêm dos pastos no jogo"
+    },
+    {
+     "altText": "Trigo",
+     "correct": true,
+     "hint": "Trigo é recurso no mundo real e em Catan"
+    },
+    {
+     "altText": "Milho",
+     "correct": false,
+     "hint": "Catan não é o Mato Grosso"
+    },
+    {
+     "altText": "Moedas (de prata)",
+     "correct": false,
+     "hint": "Não existe dinheiro... é um mundo lindo"
+    },
+    {
+     "altText": "Minério",
+     "correct": true,
+     "hint": "O minério vem das montanhas de Catan"
+    },
+    {
+     "altText": "Carvão",
+     "correct": false,
+     "hint": "Nada de minas de carvão"
+    }
+   ],
+   "id": "112584",
+   "isEasy": false,
+   "question": "Recursos do Catan (o original)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Branco",
+     "correct": true,
+     "hint": "O Sr. Branco está certinho"
+    },
+    {
+     "altText": "Marrom",
+     "correct": true,
+     "hint": "É o codinome do diretor"
+    },
+    {
+     "altText": "Azul",
+     "correct": true,
+     "hint": "Ele fica meio “pra baixo” com sua única cena"
+    },
+    {
+     "altText": "Roxo",
+     "correct": false,
+     "hint": "Não aparece neste filme violento... nem violeta"
+    },
+    {
+     "altText": "Laranja",
+     "correct": true,
+     "hint": "O Sr. Laranja é interpretado por Tim Roth"
+    },
+    {
+     "altText": "Verde",
+     "correct": false,
+     "hint": "Verde? Esse é o Reverendo Green, do Clue"
+    },
+    {
+     "altText": "Preto",
+     "correct": false,
+     "hint": "Todos querem ser o Sr. Preto... mas ninguém fica com esse nome"
+    },
+    {
+     "altText": "Rosa",
+     "correct": true,
+     "hint": "O Steve Buscemi fica chateado porque este está certo"
+    }
+   ],
+   "id": "112586",
+   "isEasy": false,
+   "question": "Nomes dos personagens de [i]Cães de Aluguel[/i] (’92)",
+   "x": true
+  },
+  {
+   "choices": [
+    {
+     "altText": "Lanterna Verde",
+     "correct": false,
+     "hint": "O Lanterna Verde é super-herói da DC"
+    },
+    {
+     "altText": "Tempestade",
+     "correct": true,
+     "hint": "Isto é uma tempestade"
+    },
+    {
+     "altText": "Wolverine",
+     "correct": true,
+     "hint": "Este bicho é um wolverine (ou carcaju)"
+    },
+    {
+     "altText": "Robin",
+     "correct": false,
+     "hint": "Este passarinho é um robin (pisco-de-peito-ruivo)"
+    },
+    {
+     "altText": "Ciclope",
+     "correct": true,
+     "hint": "Como se chama um monstro de um olho só?"
+    },
+    {
+     "altText": "Viúva Negra",
+     "correct": false,
+     "hint": "Essa aranha é mais dos Vingadores"
+    },
+    {
+     "altText": "Fênix",
+     "correct": true,
+     "hint": "Como se chama a ave flamejante que renasce das cinzas?"
+    },
+    {
+     "altText": "Noturno",
+     "correct": true,
+     "hint": "Em inglês, esta minhoca se chama “nightcrawler”, o nome original do Noturno"
+    },
+    {
+     "altText": "Vespa",
+     "correct": false,
+     "hint": "Isto é uma vespa"
+    },
+    {
+     "altText": "Arqueiro Verde",
+     "correct": false,
+     "hint": "O Arqueiro Verde é super-herói da DC"
+    }
+   ],
+   "id": "112588",
+   "isEasy": false,
+   "question": "Nomes de personagens dos X-Men"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Fusca",
+     "correct": true,
+     "hint": "O Beetle (“besouro”) é o nosso Fusca"
+    },
+    {
+     "altText": "Golf",
+     "correct": true,
+     "hint": "O VW Golf veio como sucessor do Fusca"
+    },
+    {
+     "altText": "Mustang",
+     "correct": false,
+     "hint": "O Mustang é da Ford"
+    },
+    {
+     "altText": "Leaf",
+     "correct": false,
+     "hint": "É um modelo da Nissan"
+    },
+    {
+     "altText": "Rabbit",
+     "correct": true,
+     "hint": "O Rabbit (“coelho”) era um hatch"
+    },
+    {
+     "altText": "Taurus",
+     "correct": false,
+     "hint": "Este é o Taurus"
+    },
+    {
+     "altText": "Lincoln",
+     "correct": false,
+     "hint": "Quem fabrica o Lincoln?"
+    },
+    {
+     "altText": "Firebird",
+     "correct": false,
+     "hint": "O Firebird é da Pontiac"
+    },
+    {
+     "altText": "Atlas",
+     "correct": true,
+     "hint": "O Atlas era um SUV da VW"
+    },
+    {
+     "altText": "Polo",
+     "correct": true,
+     "hint": "O Polo era um compacto"
+    }
+   ],
+   "id": "112589",
+   "isEasy": false,
+   "question": "Nomes de modelos de carro da VW"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Limão",
+     "correct": false,
+     "hint": "Limão é coisa de caça-níquel, não de Pac-Man"
+    },
+    {
+     "altText": "Morango",
+     "correct": true,
+     "hint": "O morango é um item bônus"
+    },
+    {
+     "altText": "Framboesas",
+     "correct": false,
+     "hint": "Framboesas? ...não, difícil demais de pixelar"
+    },
+    {
+     "altText": "Laranja",
+     "correct": false,
+     "hint": "Tem uma fruta cor de laranja... mas não é laranja"
+    },
+    {
+     "altText": "Abacaxi",
+     "correct": false,
+     "hint": "Pontudo demais para um bocão"
+    },
+    {
+     "altText": "Maçã",
+     "correct": true,
+     "hint": "A maçã vale 700 pontos"
+    },
+    {
+     "altText": "Cerejas",
+     "correct": true,
+     "hint": "É a fruta mais famosa do Pac-Man"
+    },
+    {
+     "altText": "Pêssego",
+     "correct": true,
+     "hint": "Tem pêssego, sim! Na tela, parece uma laranja"
+    }
+   ],
+   "id": "112629",
+   "isEasy": true,
+   "question": "Frutas do Pac-Man (1980)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Coração rosa",
+     "correct": true,
+     "hint": "Um dos originais"
+    },
+    {
+     "altText": "Rubi vermelho",
+     "correct": false,
+     "hint": "O rubi não era o vermelho"
+    },
+    {
+     "altText": "Balão vermelho",
+     "correct": true,
+     "hint": "Entrou em 1989"
+    },
+    {
+     "altText": "Fada azul",
+     "correct": false,
+     "hint": "Tenho fada certeza de que não tem"
+    },
+    {
+     "altText": "Lua azul",
+     "correct": true,
+     "hint": "A lua azul entrou em 1995"
+    },
+    {
+     "altText": "Sino amarelo",
+     "correct": false,
+     "hint": "Sinos amarelos... nunca nem vi"
+    },
+    {
+     "altText": "Estrela cadente",
+     "correct": true,
+     "hint": "A estrela cadente entrou em 1998"
+    },
+    {
+     "altText": "Ferradura roxa",
+     "correct": true,
+     "hint": "A ferradura roxa entrou em 1983"
+    },
+    {
+     "altText": "Moeda de ouro",
+     "correct": false,
+     "hint": "O Lucky não tem nenhuma moeda de ouro"
+    },
+    {
+     "altText": "Nuvem branca",
+     "correct": false,
+     "hint": "Nada de nuvens brancas... iam parecer marshmallows comuns"
+    }
+   ],
+   "id": "112630",
+   "isEasy": true,
+   "question": "Marshmallows do cereal Lucky Charms (numa caixa padrão de 2025)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Piratas (Pirates)",
+     "correct": true,
+     "hint": "Esses marujos são de Pittsburgh"
+    },
+    {
+     "altText": "Coiotes",
+     "correct": false,
+     "hint": "O Arizona Coyotes joga hóquei"
+    },
+    {
+     "altText": "Marlins",
+     "correct": true,
+     "hint": "Isto é um marlim"
+    },
+    {
+     "altText": "Filhotes (Cubs)",
+     "correct": true,
+     "hint": "Outro nome para filhotes de urso"
+    },
+    {
+     "altText": "Leões",
+     "correct": false,
+     "hint": "Não existe time da MLB chamado Lions"
+    },
+    {
+     "altText": "Jatos (Jets)",
+     "correct": false,
+     "hint": "Está pensando em futebol americano?"
+    },
+    {
+     "altText": "Orioles",
+     "correct": true,
+     "hint": "Isto é um oriole, um passarinho"
+    },
+    {
+     "altText": "Raias (Rays)",
+     "correct": true,
+     "hint": "Isto é uma raia"
+    },
+    {
+     "altText": "Golfinhos (Dolphins)",
+     "correct": false,
+     "hint": "Os Dolphins jogam futebol americano"
+    },
+    {
+     "altText": "Linces (Lynx)",
+     "correct": false,
+     "hint": "Isto é um lince"
+    }
+   ],
+   "countrySpecific": true,
+   "id": "112635",
+   "isEasy": false,
+   "question": "Nomes de times da MLB (beisebol dos EUA)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "George Washington",
+     "correct": true,
+     "hint": "Este é o primeiro"
+    },
+    {
+     "altText": "William Shakespeare",
+     "correct": false,
+     "hint": "Shakespeare não é elegível"
+    },
+    {
+     "altText": "Charles Dickens",
+     "correct": false,
+     "hint": "Este é Charles Dickens"
+    },
+    {
+     "altText": "Theodore Roosevelt",
+     "correct": true,
+     "hint": "Os ursinhos de pelúcia (“teddy bears”) levam o nome dele"
+    },
+    {
+     "altText": "Winston Churchill",
+     "correct": false,
+     "hint": "Churchill foi um líder mundial"
+    },
+    {
+     "altText": "Benjamin Franklin",
+     "correct": false,
+     "hint": "Este é Benjamin Franklin"
+    },
+    {
+     "altText": "Andrew Jackson",
+     "correct": true,
+     "hint": "Este é Andrew Jackson"
+    },
+    {
+     "altText": "P.T. Barnum",
+     "correct": false,
+     "hint": "Este é P.T. Barnum"
+    },
+    {
+     "altText": "Ulysses S. Grant",
+     "correct": true,
+     "hint": "Ulysses S. Grant foi general e..."
+    },
+    {
+     "altText": "Abraham Lincoln",
+     "correct": true,
+     "hint": "É o cara da moedinha de 1 centavo!"
+    }
+   ],
+   "countrySpecific": true,
+   "id": "112637",
+   "isEasy": false,
+   "question": "Presidentes dos EUA"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Titanic",
+     "correct": false,
+     "hint": "Este é o Titanic"
+    },
+    {
+     "altText": "Sal",
+     "correct": false,
+     "hint": "Salt é um filme com Angelina Jolie"
+    },
+    {
+     "altText": "Magnólia",
+     "correct": true,
+     "hint": "Este tipo de flor se chama magnólia"
+    },
+    {
+     "altText": "A Múmia",
+     "correct": true,
+     "hint": "Já teve vários filmes chamados “A Múmia”"
+    },
+    {
+     "altText": "O Último Samurai",
+     "correct": true,
+     "hint": "Ele é o último samurai"
+    },
+    {
+     "altText": "O Diário da Princesa",
+     "correct": false,
+     "hint": "A seta está apontando para o diário da princesa"
+    },
+    {
+     "altText": "Coquetel",
+     "correct": true,
+     "hint": "Ele está preparando um coquetel (“cocktail”)"
+    },
+    {
+     "altText": "Top Gun",
+     "correct": true,
+     "hint": "Está apontando para o Top Gun"
+    },
+    {
+     "altText": "Tubarão",
+     "correct": false,
+     "hint": "A seta está apontando para o tubarão"
+    },
+    {
+     "altText": "Trem-Bala",
+     "correct": false,
+     "hint": "Este é um trem-bala"
+    }
+   ],
+   "id": "112640",
+   "isEasy": false,
+   "question": "Títulos de filmes do Tom Cruise"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Scrubs",
+     "correct": true,
+     "hint": "São dois... então são Scrubs... no plural"
+    },
+    {
+     "altText": "Brooklyn Nine-Nine",
+     "correct": true,
+     "hint": "A cidade da foto é o Brooklyn"
+    },
+    {
+     "altText": "Yellowjackets",
+     "correct": false,
+     "hint": "Yellowjackets... parece mais nome de drama?"
+    },
+    {
+     "altText": "The Office",
+     "correct": true,
+     "hint": "Dá pra imaginar um Jim, uma Pam ou um Dwight trabalhando aqui"
+    },
+    {
+     "altText": "Cheers",
+     "correct": true,
+     "hint": "O que se diz em inglês na hora do brinde?"
+    },
+    {
+     "altText": "Big Bang: A Teoria",
+     "correct": false,
+     "hint": "Não é só teoria: Sheldon e companhia eram da CBS"
+    },
+    {
+     "altText": "Lances da Vida",
+     "correct": false,
+     "hint": "Lances da Vida era um drama... e não era da NBC"
+    },
+    {
+     "altText": "30 Rock",
+     "correct": true,
+     "hint": "Quantas “rocks” (pedras) tem aí?"
+    },
+    {
+     "altText": "Arquivo X",
+     "correct": false,
+     "hint": "A Fox exibia esses arquivos"
+    },
+    {
+     "altText": "Família Soprano",
+     "correct": false,
+     "hint": "Estas são sopranos"
+    }
+   ],
+   "countrySpecific": true,
+   "id": "113451",
+   "isEasy": false,
+   "question": "Sitcoms da NBC"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Queijo",
+     "correct": true,
+     "hint": "Queijo não tem carboidrato nem açúcar"
+    },
+    {
+     "altText": "Arroz",
+     "correct": false,
+     "hint": "Carboidrato não pode"
+    },
+    {
+     "altText": "Mel",
+     "correct": false,
+     "hint": "Doce demais"
+    },
+    {
+     "altText": "Maionese",
+     "correct": true,
+     "hint": "Gordura pode"
+    },
+    {
+     "altText": "Lagosta na manteiga",
+     "correct": true,
+     "hint": "Carne e manteiga podem!"
+    },
+    {
+     "altText": "Pão",
+     "correct": false,
+     "hint": "O pão é tipo o proibidão mais famoso"
+    },
+    {
+     "altText": "Ketchup",
+     "correct": false,
+     "hint": "Ketchup tem açúcar"
+    },
+    {
+     "altText": "Bacon",
+     "correct": true,
+     "hint": "Bacon não tem carboidrato"
+    },
+    {
+     "altText": "Bife com aspargos",
+     "correct": true,
+     "hint": "Até a manteiga pode"
+    },
+    {
+     "altText": "Pipoca",
+     "correct": false,
+     "hint": "Bom, a manteiga pode, mas..."
+    }
+   ],
+   "id": "113534",
+   "isEasy": true,
+   "question": "Pode Comer na Dieta Cetogênica"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Onça-pintada",
+     "correct": true,
+     "hint": "A onça-pintada é o predador do topo da cadeia na Amazônia"
+    },
+    {
+     "altText": "Preguiça",
+     "correct": true,
+     "hint": "É fácil achar uma preguiça na Amazônia... ela não sai correndo"
+    },
+    {
+     "altText": "Panda-vermelho",
+     "correct": false,
+     "hint": "Isto é um panda-vermelho"
+    },
+    {
+     "altText": "Tigre",
+     "correct": false,
+     "hint": "Tigres vivem principalmente na Ásia"
+    },
+    {
+     "altText": "Sapo-flecha-venenoso",
+     "correct": true,
+     "hint": "Tem muito sapo na floresta tropical"
+    },
+    {
+     "altText": "Naja",
+     "correct": false,
+     "hint": "Najas preferem climas mais secos"
+    },
+    {
+     "altText": "Hipopótamo",
+     "correct": false,
+     "hint": "Hipopótamos são africanos"
+    },
+    {
+     "altText": "Pavão",
+     "correct": false,
+     "hint": "Pavões vivem na Ásia e na África"
+    },
+    {
+     "altText": "Capivara",
+     "correct": true,
+     "hint": "Isto é uma capivara"
+    },
+    {
+     "altText": "Sucuri-verde",
+     "correct": true,
+     "hint": "A maior floresta tropical tem uma das maiores cobras"
+    }
+   ],
+   "id": "113560",
+   "isEasy": true,
+   "question": "Animais Nativos da Amazônia"
+  },
+  {
+   "choices": [
+    {
+     "altText": "A Represa Hoover",
+     "correct": true,
+     "hint": "A Represa Hoover foi construída durante a Grande Depressão"
+    },
+    {
+     "altText": "A Space Needle de Seattle",
+     "correct": false,
+     "hint": "A Space Needle foi construída quando Além da Imaginação estava no ar"
+    },
+    {
+     "altText": "Cristo Redentor",
+     "correct": true,
+     "hint": "Construído nos loucos anos 20"
+    },
+    {
+     "altText": "A Ponte Golden Gate",
+     "correct": true,
+     "hint": "A Ponte Golden Gate foi construída nos anos 30"
+    },
+    {
+     "altText": "A Pirâmide do Louvre",
+     "correct": false,
+     "hint": "A pirâmide de vidro do Louvre só ficou pronta nos anos 80"
+    },
+    {
+     "altText": "O Burj Khalifa",
+     "correct": false,
+     "hint": "O Burj Khalifa é o prédio mais alto do mundo atualmente"
+    },
+    {
+     "altText": "A Estátua da Liberdade",
+     "correct": true,
+     "hint": "A Estátua da Liberdade é o monumento mais antigo desta lista"
+    },
+    {
+     "altText": "Ópera de Sydney",
+     "correct": false,
+     "hint": "A Ópera de Sydney foi inaugurada nos anos 70"
+    },
+    {
+     "altText": "Torre Eiffel",
+     "correct": true,
+     "hint": "A Torre Eiffel foi construída no século 19"
+    },
+    {
+     "altText": "A London Eye",
+     "correct": false,
+     "hint": "Esta é a roda-gigante mais alta de Londres"
+    }
+   ],
+   "id": "113570",
+   "isEasy": false,
+   "question": "Monumentos Construídos Antes da Segunda Guerra Mundial"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Lacrosse",
+     "correct": false,
+     "hint": "O lacrosse vai entrar nas Olimpíadas de Verão em 2028"
+    },
+    {
+     "altText": "Pickleball",
+     "correct": false,
+     "hint": "O pickleball só ficou famoso agora"
+    },
+    {
+     "altText": "Tênis de mesa",
+     "correct": true,
+     "hint": "A China levou todos os ouros"
+    },
+    {
+     "altText": "Patinação artística",
+     "correct": false,
+     "hint": "Isto é patinação artística"
+    },
+    {
+     "altText": "Croqué",
+     "correct": false,
+     "hint": "Só teve nas Olimpíadas de Verão de 1900"
+    },
+    {
+     "altText": "Críquete",
+     "correct": false,
+     "hint": "Vai ter críquete em 2028, mas..."
+    },
+    {
+     "altText": "Boxe",
+     "correct": true,
+     "hint": "Fonte de polêmica"
+    },
+    {
+     "altText": "Tiro com arco",
+     "correct": true,
+     "hint": "A Coreia do Sul levou todos os ouros"
+    },
+    {
+     "altText": "Skate",
+     "correct": true,
+     "hint": "O skate estreou nos Jogos de 2020"
+    },
+    {
+     "altText": "Breaking",
+     "correct": true,
+     "hint": "Lembra da Raygun?"
+    }
+   ],
+   "id": "113572",
+   "isEasy": true,
+   "question": "Modalidades das Olimpíadas de 2024 na França"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Mulher-Aranha",
+     "correct": false,
+     "hint": "Talvez você tenha visto ela em Madame Teia!"
+    },
+    {
+     "altText": "Morcego-Humano",
+     "correct": true,
+     "hint": "O Morcego-Humano é um vilão dos quadrinhos"
+    },
+    {
+     "altText": "Pinguim",
+     "correct": true,
+     "hint": "Ganhou a própria série na HBO"
+    },
+    {
+     "altText": "Doutor Octopus",
+     "correct": false,
+     "hint": "Parece mais vilão do Homem-Aranha"
+    },
+    {
+     "altText": "Escorpião",
+     "correct": false,
+     "hint": "O Escorpião é vilão do Homem-Aranha"
+    },
+    {
+     "altText": "Duas-Caras",
+     "correct": true,
+     "hint": "Vivido por Aaron Eckhart em Batman: O Cavaleiro das Trevas"
+    },
+    {
+     "altText": "Espantalho",
+     "correct": true,
+     "hint": "Vivido por Cillian Murphy em Batman Begins"
+    },
+    {
+     "altText": "Lanterna Verde",
+     "correct": false,
+     "hint": "O Lanterna Verde é vilão de verdade?"
+    },
+    {
+     "altText": "Hera Venenosa",
+     "correct": true,
+     "hint": "Folha de três, nem pense em pegar, freguês"
+    },
+    {
+     "altText": "Wolverine",
+     "correct": false,
+     "hint": "Isto é uma foto de um carcaju (o bicho wolverine)"
+    }
+   ],
+   "id": "113579",
+   "isEasy": false,
+   "question": "Nomes de Vilões do Batman"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Tartaruga",
+     "correct": false,
+     "hint": "Tem um esqueleto aí embaixo"
+    },
+    {
+     "altText": "Cobras",
+     "correct": false,
+     "hint": "As cobras têm um esqueleto molenga"
+    },
+    {
+     "altText": "Lagosta",
+     "correct": true,
+     "hint": "Crustáceos têm os ossos do lado de fora"
+    },
+    {
+     "altText": "Caracol",
+     "correct": true,
+     "hint": "A concha não é uma coluna"
+    },
+    {
+     "altText": "Beija-flor",
+     "correct": false,
+     "hint": "Todas as aves têm ossos"
+    },
+    {
+     "altText": "Peixinho-dourado",
+     "correct": false,
+     "hint": "Peixe tem esqueleto"
+    },
+    {
+     "altText": "Polvo",
+     "correct": true,
+     "hint": "Mole demais pra ter coluna"
+    },
+    {
+     "altText": "Aranha",
+     "correct": true,
+     "hint": "Aracnídeos têm exoesqueleto"
+    },
+    {
+     "altText": "Morcegos",
+     "correct": false,
+     "hint": "Todo mamífero é vertebrado"
+    },
+    {
+     "altText": "Mosca",
+     "correct": true,
+     "hint": "Tem exoesqueleto"
+    }
+   ],
+   "id": "113580",
+   "isEasy": true,
+   "question": "Invertebrados"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Os Dois Querubins",
+     "correct": false,
+     "hint": "Pintado por outra tartaruga ninja"
+    },
+    {
+     "altText": "A Criação de Adão",
+     "correct": false,
+     "hint": "Pintado pela tartaruga festeira"
+    },
+    {
+     "altText": "Homem Vitruviano",
+     "correct": true,
+     "hint": "Dos cadernos dele"
+    },
+    {
+     "altText": "A Mona Lisa",
+     "correct": true,
+     "hint": "Ela está sorrindo porque você acertou"
+    },
+    {
+     "altText": "Relatividade (as escadas)",
+     "correct": false,
+     "hint": "Uma recriação de uma obra de M.C. Escher"
+    },
+    {
+     "altText": "O Nascimento de Vênus",
+     "correct": false,
+     "hint": "Este é de Botticelli"
+    },
+    {
+     "altText": "A Última Ceia",
+     "correct": true,
+     "hint": "Tem um papel muito importante no livro do Dan Brown"
+    },
+    {
+     "altText": "O Pensador",
+     "correct": false,
+     "hint": "Feito por um artista francês"
+    },
+    {
+     "altText": "Projeto do Parafuso Aéreo",
+     "correct": true,
+     "hint": "Ele também era meio cientista"
+    },
+    {
+     "altText": "Dama com Arminho",
+     "correct": true,
+     "hint": "É um dos quatro retratos de mulheres pintados por Da Vinci"
+    }
+   ],
+   "id": "113581",
+   "isEasy": false,
+   "question": "Obras de Leonardo da Vinci"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Porca",
+     "correct": true,
+     "hint": "Ela ganha um concurso de beleza"
+    },
+    {
+     "altText": "Tigre",
+     "correct": false,
+     "hint": "Não é uma resposta grrrrrandiosa"
+    },
+    {
+     "altText": "Sapo",
+     "correct": true,
+     "hint": "O astro do filme!"
+    },
+    {
+     "altText": "Tartaruga",
+     "correct": false,
+     "hint": "Henson fez fantasias de tartaruga pra outro filme"
+    },
+    {
+     "altText": "Urso",
+     "correct": true,
+     "hint": "Wakka Wakka"
+    },
+    {
+     "altText": "Gato",
+     "correct": false,
+     "hint": "O Rowlf não ia dividir os holofotes"
+    },
+    {
+     "altText": "Cachorro",
+     "correct": true,
+     "hint": "Ele toca piano"
+    },
+    {
+     "altText": "Tubarão",
+     "correct": false,
+     "hint": "O Bruce estava ocupado no filme do Spielberg"
+    },
+    {
+     "altText": "Águia",
+     "correct": true,
+     "hint": "Primeiro nome: Sam"
+    },
+    {
+     "altText": "Morcego",
+     "correct": false,
+     "hint": "Mais figurante da Vila Sésamo"
+    }
+   ],
+   "id": "113582",
+   "isEasy": false,
+   "question": "Personagens de [i]Muppets: O Filme[/i]"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Velociraptor",
+     "correct": true,
+     "hint": "Eles estavam na cozinha!"
+    },
+    {
+     "altText": "Braquiossauro",
+     "correct": true,
+     "hint": "Tire os óculos escuros e olhe melhor"
+    },
+    {
+     "altText": "Pteranodonte",
+     "correct": false,
+     "hint": "Pteranodontes nem são dinossauros"
+    },
+    {
+     "altText": "Estegossauro",
+     "correct": false,
+     "hint": "Eles aparecem em O Mundo Perdido"
+    },
+    {
+     "altText": "Tricerátops",
+     "correct": true,
+     "hint": "O tricerátops estava com dor de barriga"
+    },
+    {
+     "altText": "Anquilossauro",
+     "correct": false,
+     "hint": "O anquilossauro aparece em O Mundo Perdido"
+    },
+    {
+     "altText": "Dilofossauro",
+     "correct": true,
+     "hint": "Ela apareceu, e cuspindo"
+    },
+    {
+     "altText": "Paquicefalossauro",
+     "correct": false,
+     "hint": "Nada de cabeças-duras"
+    },
+    {
+     "altText": "Espinossauro",
+     "correct": false,
+     "hint": "Só no terceiro filme"
+    },
+    {
+     "altText": "T-rex",
+     "correct": true,
+     "hint": "Não se mexa! A imagem vai te ver se você se mexer"
+    }
+   ],
+   "id": "113598",
+   "isEasy": true,
+   "question": "Dinossauros que Aparecem no Primeiro [i]Jurassic Park[/i]"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Telephone",
+     "correct": true,
+     "hint": "Com a Lady Gaga"
+    },
+    {
+     "altText": "Halo",
+     "correct": true,
+     "hint": "Como se chama em inglês aquele círculo na cabeça de um anjinho?"
+    },
+    {
+     "altText": "Firework",
+     "correct": false,
+     "hint": "Essa é da Katy Perry"
+    },
+    {
+     "altText": "Texas Hold ‘Em",
+     "correct": true,
+     "hint": "Que jogo de cartas é esse?"
+    },
+    {
+     "altText": "Umbrella",
+     "correct": false,
+     "hint": "Essa é da Rihanna"
+    },
+    {
+     "altText": "Baby Boy",
+     "correct": true,
+     "hint": "Isto é um menininho (baby boy)"
+    },
+    {
+     "altText": "Driver’s License",
+     "correct": false,
+     "hint": "“Driver’s License” foi um single de estreia"
+    },
+    {
+     "altText": "Partition",
+     "correct": true,
+     "hint": "Isso é uma divisória (partition)"
+    },
+    {
+     "altText": "Rock Lobster",
+     "correct": false,
+     "hint": "Essa é dos B-52’s"
+    },
+    {
+     "altText": "Vampire",
+     "correct": false,
+     "hint": "Cantada pela mesma pessoa de “Driver’s License”"
+    }
+   ],
+   "id": "113602",
+   "isEasy": false,
+   "question": "Título de Música da Beyoncé (ou Dueto)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "O Chamado",
+     "correct": true,
+     "hint": "Se você assistir, morre em sete dias"
+    },
+    {
+     "altText": "Com a Bola Toda",
+     "correct": false,
+     "hint": "Com Ben Stiller e Vince Vaughn"
+    },
+    {
+     "altText": "O Segredo da Cabana",
+     "correct": true,
+     "hint": "Que tipo de construção é essa... e onde ela fica?"
+    },
+    {
+     "altText": "Titanic",
+     "correct": false,
+     "hint": "Com Leonardo DiCaprio e Kate Winslet"
+    },
+    {
+     "altText": "A Mosca",
+     "correct": true,
+     "hint": "Com Jeff Goldblum e Geena Davis"
+    },
+    {
+     "altText": "Pânico",
+     "correct": true,
+     "hint": "Você gosta de filmes de terror?"
+    },
+    {
+     "altText": "O Diário da Princesa",
+     "correct": false,
+     "hint": "Filme da Anne Hathaway"
+    },
+    {
+     "altText": "O Telefone Preto",
+     "correct": true,
+     "hint": "Filme de 2021 com Ethan Hawke"
+    },
+    {
+     "altText": "O Último Samurai",
+     "correct": false,
+     "hint": "Este é um filme do Tom Cruise"
+    },
+    {
+     "altText": "Ratatouille",
+     "correct": false,
+     "hint": "Este é um filme da Pixar"
+    }
+   ],
+   "id": "113604",
+   "isEasy": false,
+   "question": "Filmes de Terror que Ganharam o Prêmio Saturno de Terror"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Peixe-pescador",
+     "correct": false,
+     "hint": "Bem assustador... mas não tem fala"
+    },
+    {
+     "altText": "Água-viva",
+     "correct": false,
+     "hint": "Tem um monte... mas nenhuma fala"
+    },
+    {
+     "altText": "Tubarão-martelo",
+     "correct": true,
+     "hint": "Um dos três que aparecem"
+    },
+    {
+     "altText": "Tartaruga-marinha",
+     "correct": true,
+     "hint": "Ôôô! Cara!"
+    },
+    {
+     "altText": "Barracuda",
+     "correct": false,
+     "hint": "Um personagem crucial... mas não fala"
+    },
+    {
+     "altText": "Lula",
+     "correct": false,
+     "hint": "Tem uma gigante em Procurando Dory"
+    },
+    {
+     "altText": "Raia",
+     "correct": true,
+     "hint": "Ele fala E canta!"
+    },
+    {
+     "altText": "Cirurgião-patela",
+     "correct": true,
+     "hint": "Não lembro se ela fala..."
+    },
+    {
+     "altText": "Orca",
+     "correct": false,
+     "hint": "Orcas vivem em águas mais frias"
+    },
+    {
+     "altText": "Estrela-do-mar",
+     "correct": true,
+     "hint": "Ela vive grudada no vidro do aquário"
+    }
+   ],
+   "id": "113610",
+   "isEasy": true,
+   "question": "Criaturas que Falam em [i]Procurando Nemo[/i]"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Baiacu (fugu)",
+     "correct": true,
+     "hint": "Precisa de um chef habilidoso pra preparar"
+    },
+    {
+     "altText": "Sapo-venenoso-abençoado",
+     "correct": true,
+     "hint": "Repare como ele é colorido"
+    },
+    {
+     "altText": "Visco",
+     "correct": true,
+     "hint": "Serve pra beijar, não pra comer"
+    },
+    {
+     "altText": "Jiboia",
+     "correct": false,
+     "hint": "Ela mata por constrição"
+    },
+    {
+     "altText": "Dentes-de-leão",
+     "correct": false,
+     "hint": "Dá pra comer dente-de-leão"
+    },
+    {
+     "altText": "Gafanhoto",
+     "correct": false,
+     "hint": "Dá pra comer gafanhoto"
+    },
+    {
+     "altText": "Borboleta-monarca",
+     "correct": true,
+     "hint": "Repare nas asas bem coloridas"
+    },
+    {
+     "altText": "Pinha de pinheiro",
+     "correct": false,
+     "hint": "É crocante, mas não é venenosa"
+    },
+    {
+     "altText": "Cogumelo Amanita muscaria",
+     "correct": true,
+     "hint": "NÃO faça salada com isso"
+    },
+    {
+     "altText": "Caranguejo-aranha",
+     "correct": false,
+     "hint": "Os caranguejos venenosos costumam ser bem menores"
+    }
+   ],
+   "id": "113612",
+   "isEasy": true,
+   "question": "É Venenoso?"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    },
+    {
+     "altText": "Troll",
+     "correct": true,
+     "hint": "Isto (assim como a pergunta) é um troll"
+    }
+   ],
+   "id": "113614",
+   "isEasy": false,
+   "question": "Isto é um Troll"
+  },
+  {
+   "choices": [
+    {
+     "altText": "The Leftovers",
+     "correct": true,
+     "hint": "Estas são as sobras (leftovers)"
+    },
+    {
+     "altText": "A Escuta (The Wire)",
+     "correct": true,
+     "hint": "Isto é um fio (wire)"
+    },
+    {
+     "altText": "House of Cards",
+     "correct": false,
+     "hint": "Isto é um castelo de cartas (house of cards)"
+    },
+    {
+     "altText": "Pinguim",
+     "correct": true,
+     "hint": "Isto é o pinguim"
+    },
+    {
+     "altText": "Yellowjackets",
+     "correct": false,
+     "hint": "Estas são vespas-amarelas (yellowjackets)"
+    },
+    {
+     "altText": "Cavaleiro da Lua",
+     "correct": false,
+     "hint": "Parece mais série do Disney+"
+    },
+    {
+     "altText": "Família Soprano",
+     "correct": true,
+     "hint": "Estes são os Sopranos"
+    },
+    {
+     "altText": "Arquivo X",
+     "correct": false,
+     "hint": "Estes são arquivos “X”"
+    },
+    {
+     "altText": "Boneca Russa",
+     "correct": false,
+     "hint": "Isto é uma boneca russa"
+    },
+    {
+     "altText": "The White Lotus",
+     "correct": true,
+     "hint": "Isto é uma flor de lótus branca"
+    }
+   ],
+   "countrySpecific": true,
+   "id": "113638",
+   "isEasy": false,
+   "question": "Títulos de Séries Dramáticas da HBO"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Atlas",
+     "correct": true,
+     "hint": "Este é Atlas segurando o mundo"
+    },
+    {
+     "altText": "Estátua de São Jorge",
+     "correct": false,
+     "hint": "Este é São Jorge matando o dragão"
+    },
+    {
+     "altText": "Pandora",
+     "correct": true,
+     "hint": "Esta é Pandora libertando todos os males no mundo"
+    },
+    {
+     "altText": "O Pensador",
+     "correct": false,
+     "hint": "Esta obra de Rodin foi inspirada originalmente no Inferno de Dante"
+    },
+    {
+     "altText": "Perseu com a Cabeça da Medusa",
+     "correct": true,
+     "hint": "Este é Perseu segurando a cabeça da Medusa"
+    },
+    {
+     "altText": "A Queda de Ícaro",
+     "correct": true,
+     "hint": "Este é Ícaro voando perto demais do sol"
+    },
+    {
+     "altText": "Excalibur (a Espada na Pedra)",
+     "correct": false,
+     "hint": "Esta é a espada que o Rei Arthur tira da pedra"
+    },
+    {
+     "altText": "Livro dos Mortos egípcio",
+     "correct": false,
+     "hint": "Este é Anúbis julgando os mortos"
+    },
+    {
+     "altText": "Prometeu",
+     "correct": true,
+     "hint": "Este é Prometeu roubando o fogo para a humanidade"
+    },
+    {
+     "altText": "Thor, Deus do Trovão",
+     "correct": false,
+     "hint": "Este é Thor com seus bodes Tanngrisnir e Tanngnjóstr"
+    }
+   ],
+   "id": "113639",
+   "isEasy": false,
+   "question": "Esta Arte Retrata um Mito Grego"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Veículos de filmes de ficção científica",
+     "correct": false,
+     "hint": "Isto é uma lata-velha ganha no jogo"
+    },
+    {
+     "altText": "Disco voador fictício",
+     "correct": false,
+     "hint": "Isto é um disco voador"
+    },
+    {
+     "altText": "Foguete Saturno V",
+     "correct": true,
+     "hint": "Este é o foguete Saturno V"
+    },
+    {
+     "altText": "Módulo de comando da Apollo 11",
+     "correct": true,
+     "hint": "Este foi o módulo de comando da Apollo 11"
+    },
+    {
+     "altText": "Veículo interestelar solar",
+     "correct": false,
+     "hint": "Ainda não somos interestelares... por enquanto"
+    },
+    {
+     "altText": "Nave espacial fictícia",
+     "correct": false,
+     "hint": "Pra mim parece uma nave de Mass Effect"
+    },
+    {
+     "altText": "A ISS",
+     "correct": true,
+     "hint": "Esta é a Estação Espacial Internacional"
+    },
+    {
+     "altText": "Sputnik",
+     "correct": true,
+     "hint": "Este foi um dos primeiros objetos humanos no espaço"
+    },
+    {
+     "altText": "Colônia humana em Marte",
+     "correct": false,
+     "hint": "Estas são cápsulas de uma colônia humana em Marte"
+    },
+    {
+     "altText": "Rover de Marte",
+     "correct": true,
+     "hint": "Este é o rover de Marte"
+    }
+   ],
+   "id": "113640",
+   "isEasy": false,
+   "question": "Tecnologia Espacial Real que Já Foi Mesmo ao Espaço"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Queijo",
+     "correct": false,
+     "hint": "Richard Cheese é um cantor"
+    },
+    {
+     "altText": "Arroz (Anne Rice)",
+     "correct": true,
+     "hint": "É o tipo de comida que daria uma entrevista com o vampiro"
+    },
+    {
+     "altText": "Marrom (Dan Brown)",
+     "correct": true,
+     "hint": "Que cor é essa? Hmmm, é um mistério do Vaticano..."
+    },
+    {
+     "altText": "Morango",
+     "correct": false,
+     "hint": "Talvez você esteja pensando num jogador de beisebol"
+    },
+    {
+     "altText": "Faíscas (Nicholas Sparks)",
+     "correct": true,
+     "hint": "Quanta faísca (sparks)"
+    },
+    {
+     "altText": "Corvo",
+     "correct": false,
+     "hint": "Está pensando na Sheryl Crow?"
+    },
+    {
+     "altText": "Rei (Stephen King)",
+     "correct": true,
+     "hint": "Quem é aquele cara assustador que escreve MUITOS livros de terror?"
+    },
+    {
+     "altText": "Bacon",
+     "correct": false,
+     "hint": "Francis Bacon não está na lista dos mais vendidos"
+    },
+    {
+     "altText": "Aço (Danielle Steel)",
+     "correct": true,
+     "hint": "Esta é a autora mais vendida desta lista... Steel, a dama de aço"
+    },
+    {
+     "altText": "Portões",
+     "correct": false,
+     "hint": "Talvez você esteja pensando no cara dos computadores"
+    }
+   ],
+   "id": "113641",
+   "isEasy": false,
+   "question": "Sobrenome de Autor(a) no Top 100 dos Mais Vendidos (em inglês)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Enxofre",
+     "correct": false,
+     "hint": "Ocorre na natureza e tem cheiro de ovo podre"
+    },
+    {
+     "altText": "Aspirina",
+     "correct": true,
+     "hint": "Fórmula = C9H8O4"
+    },
+    {
+     "altText": "Mercúrio",
+     "correct": false,
+     "hint": "O único metal que é líquido em temperatura ambiente"
+    },
+    {
+     "altText": "Ácido clorídrico",
+     "correct": true,
+     "hint": "Hidrogênio E cloro"
+    },
+    {
+     "altText": "Chumbo",
+     "correct": false,
+     "hint": "Chumbo não é uma liga"
+    },
+    {
+     "altText": "Água",
+     "correct": true,
+     "hint": "H2O"
+    },
+    {
+     "altText": "Etanol",
+     "correct": true,
+     "hint": "Fórmula = C2H5OH"
+    },
+    {
+     "altText": "Fio de cobre",
+     "correct": false,
+     "hint": "É só cobre"
+    },
+    {
+     "altText": "Ouro",
+     "correct": false,
+     "hint": "100% Au"
+    },
+    {
+     "altText": "Açúcar branco",
+     "correct": true,
+     "hint": "Fórmula = C12H22O11"
+    }
+   ],
+   "id": "114738",
+   "isEasy": false,
+   "question": "Compostos (ou seja, Feitos de Vários Elementos)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "União Europeia",
+     "correct": false,
+     "hint": "Criada em 1955 para celebrar uma nova união"
+    },
+    {
+     "altText": "Chile",
+     "correct": false,
+     "hint": "Vermelho, branco e azul aparecem muito nas Américas"
+    },
+    {
+     "altText": "Turquia",
+     "correct": true,
+     "hint": "Um pedacinho fica na Europa, mas a maior parte do país fica na..."
+    },
+    {
+     "altText": "Japão",
+     "correct": true,
+     "hint": "Conhecido como a “terra do sol nascente”"
+    },
+    {
+     "altText": "Bandeira falsa",
+     "correct": false,
+     "hint": "Eu fiz esta no Google Docs"
+    },
+    {
+     "altText": "China",
+     "correct": true,
+     "hint": "A estrela grande representa o PCC, o Partido Comunista da ______"
+    },
+    {
+     "altText": "Índia",
+     "correct": true,
+     "hint": "O Chakra de Ashoka fica no centro"
+    },
+    {
+     "altText": "Gana",
+     "correct": false,
+     "hint": "A estrela preta representa a independência do domínio colonial"
+    },
+    {
+     "altText": "Marrocos",
+     "correct": false,
+     "hint": "Mesmo continente de Gana"
+    },
+    {
+     "altText": "Coreia do Sul",
+     "correct": true,
+     "hint": "Esta é a do sul"
+    }
+   ],
+   "id": "114739",
+   "isEasy": false,
+   "question": "Bandeiras de Países da Ásia"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Pássaros",
+     "correct": false,
+     "hint": "Pássaros não estão entre as pragas voadoras que atormentaram o Faraó"
+    },
+    {
+     "altText": "Espinhos",
+     "correct": false,
+     "hint": "Não tem muita planta no deserto"
+    },
+    {
+     "altText": "Gafanhotos",
+     "correct": true,
+     "hint": "Eles comeram as plantações"
+    },
+    {
+     "altText": "Moscas",
+     "correct": true,
+     "hint": "Várias pragas deixariam qualquer um com a pulga atrás da orelha"
+    },
+    {
+     "altText": "Granizo",
+     "correct": true,
+     "hint": "Isto é granizo"
+    },
+    {
+     "altText": "Crocodilos",
+     "correct": false,
+     "hint": "O Nilo tinha outros problemas"
+    },
+    {
+     "altText": "Aranhas",
+     "correct": false,
+     "hint": "Aranhas? Até Moisés tinha limite..."
+    },
+    {
+     "altText": "Trevas",
+     "correct": true,
+     "hint": "Cobriram a terra inteira"
+    },
+    {
+     "altText": "Rãs",
+     "correct": true,
+     "hint": "Esta quase faz o Faraó mudar de ideia..."
+    },
+    {
+     "altText": "Tornado",
+     "correct": false,
+     "hint": "Você está pensando no Livro de Jó"
+    }
+   ],
+   "id": "114740",
+   "isEasy": false,
+   "question": "As Pragas do Egito (do Livro do Êxodo)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Cogumelos",
+     "correct": false,
+     "hint": "Não tem muito vegetal nesta receita"
+    },
+    {
+     "altText": "Vinho branco",
+     "correct": false,
+     "hint": "Dá pra comer isto e dirigir"
+    },
+    {
+     "altText": "Espinafre",
+     "correct": false,
+     "hint": "Você está pensando na quiche florentina"
+    },
+    {
+     "altText": "Bacon",
+     "correct": true,
+     "hint": "Isso, picadinho"
+    },
+    {
+     "altText": "Ovos",
+     "correct": true,
+     "hint": "“Quiche” basicamente quer dizer “torta de ovo”"
+    },
+    {
+     "altText": "Queijo gruyère",
+     "correct": true,
+     "hint": "O queijo entrou nas receitas do século 20"
+    },
+    {
+     "altText": "Gordura vegetal",
+     "correct": true,
+     "hint": "Não confundir com gordura localizada"
+    },
+    {
+     "altText": "Maionese",
+     "correct": false,
+     "hint": "Maionese tem ovo, então seria redundante"
+    },
+    {
+     "altText": "Lagosta",
+     "correct": false,
+     "hint": "Não é um prato de frutos do mar"
+    },
+    {
+     "altText": "Manteiga",
+     "correct": true,
+     "hint": "Esta é a marca registrada da Julia"
+    }
+   ],
+   "id": "114741",
+   "isEasy": false,
+   "question": "Ingredientes Tradicionais da Quiche Lorraine (pela Receita de Julia Child)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "Doze tamborileiros tamborilando",
+     "correct": true,
+     "hint": "São 12"
+    },
+    {
+     "altText": "3 malabaristas fazendo malabares",
+     "correct": false,
+     "hint": "Estas não são galinhas francesas"
+    },
+    {
+     "altText": "Dois falcões posando",
+     "correct": false,
+     "hint": "Estas não são rolinhas"
+    },
+    {
+     "altText": "8 arqueiros atirando",
+     "correct": false,
+     "hint": "Não tem arma na música"
+    },
+    {
+     "altText": "Sete cisnes nadando",
+     "correct": true,
+     "hint": "São 7"
+    },
+    {
+     "altText": "Três patos migrando",
+     "correct": false,
+     "hint": "Estas não são galinhas francesas"
+    },
+    {
+     "altText": "Cinco anéis de ouro!",
+     "correct": true,
+     "hint": "É a parte que todo mundo canta o mais alto possível"
+    },
+    {
+     "altText": "Duas rolinhas",
+     "correct": true,
+     "hint": "Sim, é assim que uma rolinha é"
+    },
+    {
+     "altText": "Nove damas dançando",
+     "correct": true,
+     "hint": "Sim, tem 9 damas dançando nesta foto"
+    },
+    {
+     "altText": "Sete cavalos empinando",
+     "correct": false,
+     "hint": "A música fala de bovinos, não de equinos"
+    }
+   ],
+   "id": "114742",
+   "isEasy": false,
+   "question": "Presentes de “The 12 Days of Christmas” (Os 12 Dias de Natal)"
+  },
+  {
+   "choices": [
+    {
+     "altText": "21, de Adele",
+     "correct": true,
+     "hint": "Isso dá “21”"
+    },
+    {
+     "altText": "The Dark Side of the Moon, do Pink Floyd",
+     "correct": false,
+     "hint": "Syd Barrett era o vocalista do Pink Floyd"
+    },
+    {
+     "altText": "Teenage Dream, de Katy Perry",
+     "correct": true,
+     "hint": "Tem as músicas “Firework” e “California Gurls”"
+    },
+    {
+     "altText": "SOS, de SZA",
+     "correct": true,
+     "hint": "SOS tem três letras, igual a SZA"
+    },
+    {
+     "altText": "American Idiot, do Green Day",
+     "correct": false,
+     "hint": "Green Day é uma banda, não uma artista solo"
+    },
+    {
+     "altText": "Chocolate Starfish, do Limp Bizkit",
+     "correct": false,
+     "hint": "...and the Hot Dog Flavored Water"
+    },
+    {
+     "altText": "Dirty Computer, de Janelle Monáe",
+     "correct": true,
+     "hint": "Isso aí é um “computador sujo” (dirty computer)"
+    },
+    {
+     "altText": "Ice Ice Baby, de Vanilla Ice",
+     "correct": false,
+     "hint": "Vanilla Ice se identifica como homem"
+    },
+    {
+     "altText": "Yellow Submarine, dos Beatles",
+     "correct": false,
+     "hint": "Foi o Ringo que escreveu essa"
+    },
+    {
+     "altText": "Jagged Little Pill, de Alanis Morissette",
+     "correct": true,
+     "hint": "Esta pílula é “pontuda” (jagged)"
+    }
+   ],
+   "id": "114745",
+   "isEasy": false,
+   "question": "Álbuns de Artistas Solo Mulheres",
+   "starterContent": false
+  },
+  {
+   "choices": [
+    {
+     "altText": "Drácula",
+     "correct": true,
+     "hint": "Ele foi, e levou o filho"
+    },
+    {
+     "altText": "Cães de caça",
+     "correct": true,
+     "hint": "Quem levou foi o Igor"
+    },
+    {
+     "altText": "Múmia",
+     "correct": false,
+     "hint": "Muito enrolada pra ir"
+    },
+    {
+     "altText": "Igor",
+     "correct": true,
+     "hint": "Ele até ganha uma fala na música"
+    },
+    {
+     "altText": "Fantasma",
+     "correct": false,
+     "hint": "Sem corpo, sem convite"
+    },
+    {
+     "altText": "Zumbis",
+     "correct": true,
+     "hint": "A letra diz que eles estavam lá e se divertindo"
+    },
+    {
+     "altText": "Dragão",
+     "correct": false,
+     "hint": "Não curte festa: só ia ficar soltando fogo pelas ventas"
+    },
+    {
+     "altText": "Lobisomem",
+     "correct": true,
+     "hint": "É citado junto com o Drácula"
+    },
+    {
+     "altText": "Bruxa",
+     "correct": false,
+     "hint": "Nada de Glinda, nada de Elphaba... nenhum tipo de bruxa"
+    },
+    {
+     "altText": "Gato preto",
+     "correct": false,
+     "hint": "Só cachorros são citados"
+    }
+   ],
+   "id": "114746",
+   "isEasy": false,
+   "question": "Citados na Letra de “Monster Mash”"
+  }
+ ]
+}

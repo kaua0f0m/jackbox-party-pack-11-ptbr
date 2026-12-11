@@ -1,0 +1,652 @@
+{
+ "content": [
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112520",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais sexy!",
+   "weights": "DEFAULT",
+   "x": true
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112522",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe bonito!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112524",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais triste.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112525",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Ponha mais calças nele!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112527",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe com cara de peixe!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112529",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe fofo deeeemais!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114023",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais perigoso!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114024",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe patriótico!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114026",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais corporativo!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114027",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais espiritual!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114028",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe com cara NOJENTA!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114030",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Transforme em \"Arte Importante\"!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114031",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe superminimalista!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114032",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais... cheio de boca.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114033",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe bem mais indecente.",
+   "weights": "DEFAULT",
+   "x": true
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114034",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais internacional!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114036",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais ficção científica!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114037",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe MUITO mais feio de olhar!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114039",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais com cara de \"pai\"!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114040",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais francês!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114041",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe muito, muito mais legal!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114042",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Transforme num anúncio de alguma coisa!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114043",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe MAIS ASSUSTADOR!!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114044",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais nauseante!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114045",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Arrume para o Rock in Rio!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114056",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais \"anime\"!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114057",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"rebelde\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114060",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"histórico\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114061",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"palhaço\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114062",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "PONHA MAIS BUNDAS NELE.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114063",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe bem mais \"desrespeitoso\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114064",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais de acordo com as normas de segurança do trabalho!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114067",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"normal\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114068",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe bem mais britânico!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114072",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe muito, muito mais esquisito!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114073",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe o OPOSTO do que ele é agora.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114074",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe suuuuuuuper psicodélico.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114075",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais \"feito com IA\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114077",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais festivo!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114262",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe 50% mais \"divertido\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114263",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais atrevido!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114266",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Dê uma vibe de \"a coisa saiu do controle\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114268",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Dê mais vibe de \"tio legal\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114274",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Prepare para uma grande noitada!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114276",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais científico!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114296",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"romântico\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114300",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"para adolescentes\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114302",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe muito, muito doente.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114305",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais MACHÃO!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114314",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe bem mais náutico.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114315",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"não é para crianças\".",
+   "weights": "DEFAULT",
+   "x": true
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114320",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"espaço sideral\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114331",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais CHIQUE!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114337",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais tropical!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114339",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais \"esporte fino\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114353",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais atraente para \"meninas que amam cavalos\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114356",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Faça ele entrar na puberdade.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114357",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais australiano!",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114362",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais atraente para nerds.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114366",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais trágico.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114387",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais... intimidador.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114388",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"pronto para conhecer seus pais\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114389",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais pronto para concurso de beleza.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114390",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe mais \"baixo orçamento\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114391",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Deixe mais \"inspirador\".",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114392",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Faça uma versão de universo paralelo dele.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114393",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Faça ele ensinar uma lição valiosa.",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114394",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Deixe muito mais esnobe.",
+   "weights": "DEFAULT"
+  }
+ ]
+}

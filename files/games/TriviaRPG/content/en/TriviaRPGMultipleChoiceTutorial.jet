@@ -1,0 +1,134 @@
+{
+ "content": [
+  {
+   "category": "Tutorial",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Editoriais hostis"
+    },
+    {
+     "correct": false,
+     "text": "Comida vencida"
+    },
+    {
+     "correct": true,
+     "text": "Trivia"
+    },
+    {
+     "correct": false,
+     "text": "Pequenas armas nucleares"
+    }
+   ],
+   "clue": "Este jogo se chama Legends of...",
+   "id": "114180",
+   "isEasy": false,
+   "question": "Os monstros deste reino atacam usando...",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Tutorial",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Cardio"
+    },
+    {
+     "correct": true,
+     "text": "Trabalho em equipe"
+    },
+    {
+     "correct": false,
+     "text": "Ouvido absoluto"
+    },
+    {
+     "correct": false,
+     "text": "Domínio do Microsoft Excel"
+    }
+   ],
+   "clue": "ESTE é um jogo de EQUIPE",
+   "id": "114181",
+   "isEasy": false,
+   "question": "Este jogo exige saber trivia e...",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Tutorial",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Títulos ao portador"
+    },
+    {
+     "correct": false,
+     "text": "Selos raros"
+    },
+    {
+     "correct": true,
+     "text": "Ouro"
+    },
+    {
+     "correct": false,
+     "text": "Fotos de família queridas"
+    }
+   ],
+   "clue": "Você vai amar como ele brilha",
+   "id": "114182",
+   "isEasy": false,
+   "question": "Tanto a sua pontuação pessoal quanto a da equipe dependem de coletar...",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Tutorial",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Usando o CRISTAL MENTAL"
+    },
+    {
+     "correct": true,
+     "text": "CONVERSANDO com sua equipe"
+    },
+    {
+     "correct": false,
+     "text": "DESEJANDO com muita força"
+    },
+    {
+     "correct": false,
+     "text": "FAZENDO UPLOAD DO CÉREBRO pra IA"
+    }
+   ],
+   "clue": "Comunicação é tudo!",
+   "id": "114192",
+   "isEasy": false,
+   "question": "Vocês podem trocar ideias durante cada pergunta...",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Tutorial",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Respondendo trivia"
+    },
+    {
+     "correct": false,
+     "text": "Abrindo queixa no RH"
+    },
+    {
+     "correct": false,
+     "text": "Fazendo diss tracks"
+    },
+    {
+     "correct": false,
+     "text": "Ignorando os bichos"
+    }
+   ],
+   "clue": "Precisa de pista pra essa TRIVIA?",
+   "id": "114211",
+   "isEasy": false,
+   "question": "Você pode ferir os monstros...",
+   "theme": "FOREST"
+  }
+ ]
+}

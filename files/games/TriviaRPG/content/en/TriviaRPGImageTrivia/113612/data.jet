@@ -1,0 +1,104 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage0"
+  },
+  {
+   "t": "G",
+   "v": "choices_0_image",
+   "n": "Image0"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage1"
+  },
+  {
+   "t": "G",
+   "v": "choices_1_image",
+   "n": "Image1"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage2"
+  },
+  {
+   "t": "G",
+   "v": "choices_2_image",
+   "n": "Image2"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage3"
+  },
+  {
+   "t": "G",
+   "v": "choices_3_image",
+   "n": "Image3"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage4"
+  },
+  {
+   "t": "G",
+   "v": "choices_4_image",
+   "n": "Image4"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage5"
+  },
+  {
+   "t": "G",
+   "v": "choices_5_image",
+   "n": "Image5"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage6"
+  },
+  {
+   "t": "G",
+   "v": "choices_6_image",
+   "n": "Image6"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage7"
+  },
+  {
+   "t": "G",
+   "v": "choices_7_image",
+   "n": "Image7"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage8"
+  },
+  {
+   "t": "G",
+   "v": "choices_8_image",
+   "n": "Image8"
+  },
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasImage9"
+  },
+  {
+   "t": "G",
+   "v": "choices_9_image",
+   "n": "Image9"
+  }
+ ]
+}

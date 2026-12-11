@@ -1,0 +1,519 @@
+{
+ "content": [
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "choiceLimit": 4,
+   "choices": [
+    "Vampiros",
+    "Zumbis",
+    "Lobisomens",
+    "Múmias"
+   ],
+   "evidence": "Lutando contra monstros, o suspeito escolheria enfrentar {{SELECTION-1}} primeiro e {{SELECTION-3}} por último.",
+   "familiarity": "FRIENDS",
+   "id": "107564",
+   "interrogations": [
+    "Qual o seu plano pra lutar contra monstros?",
+    "Na sua opinião, qual é o monstro mais forte de todos?",
+    "Você acha que sobreviveria a alguma dessas lutas?"
+   ],
+   "question": "Ponha estes monstros na ordem em que você toparia enfrentá-los:",
+   "reminder": "Luta Contra Monstros",
+   "summary": "LUTA: {{SELECTION-1}} PRIMEIRO, {{SELECTION-4}} POR ÚLTIMO"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "choiceLimit": 3,
+   "choices": [
+    "Ciclismo",
+    "Natação",
+    "Corrida"
+   ],
+   "evidence": "O meliante acredita que, num triatlo, seria melhor em {{SELECTION-1}} e pior em {{SELECTION-3}}.",
+   "familiarity": "FRIENDS",
+   "id": "107570",
+   "interrogations": [
+    "Explica pra gente como você encararia as provas de um triatlo.",
+    "Quando foi a última vez que você nadou? Pedalou?"
+   ],
+   "question": "Classifique estas provas do triatlo pelo quão bem você acha que se sairia, da melhor pra pior.",
+   "reminder": "Triatlo",
+   "starterContent": true,
+   "summary": "TRI: MELHOR {{SELECTION-1}}, PIOR {{SELECTION-3}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "FORENSICS",
+   "choiceLimit": 4,
+   "choices": [
+    "Chaves",
+    "Carteira",
+    "Fones",
+    "Celular"
+   ],
+   "evidence": "Ao sair de casa, o alvo dá mais importância a {{SELECTION-1}} do que a {{SELECTION-4}}.",
+   "familiarity": "STRANGERS",
+   "id": "107592",
+   "interrogations": [
+    "Qual destes itens você esqueceu mais recentemente?",
+    "Você anda de bolsa ou vai tudo no bolso?"
+   ],
+   "question": "Em que ordem você confere se está com estes itens antes de sair de casa?",
+   "reminder": "Saindo de Casa",
+   "summary": "Saindo de Casa: {{SELECTION-1}} ANTES DE {{SELECTION-4}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "choiceLimit": 4,
+   "choices": [
+    "Cozinhar 10 refeições",
+    "Conversar por 5 horas",
+    "Limpar calhas mofadas",
+    "Dirigir 90 minutos até o aeroporto"
+   ],
+   "evidence": "O meliante preferiria {{SELECTION-1}} pro vizinho do que {{SELECTION-4}}.",
+   "familiarity": "FRIENDS",
+   "id": "107597",
+   "interrogations": [
+    "Então... você tem vizinhos?",
+    "Conversas longas te deixam cheio de energia?"
+   ],
+   "question": "Seu vizinho precisa de ajuda em casa. Classifique de \"mais provável de fazer\" a \"menos provável de fazer\":",
+   "reminder": "Ajudando Vizinhos",
+   "summary": "{{SELECTION-1}} ANTES DE {{SELECTION-4}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "choiceLimit": 5,
+   "choices": [
+    "Carro Novo",
+    "Casa",
+    "Estudos",
+    "Ajudar os Outros",
+    "Quitar Dívidas"
+   ],
+   "evidence": "O meliante que ganhou na loteria priorizaria {{SELECTION-1}} em vez de {{SELECTION-4}}.",
+   "familiarity": "FRIENDS",
+   "id": "107598",
+   "interrogations": [
+    "Tá de olho em alguma coisa legal ultimamente?"
+   ],
+   "question": "Se você ganhasse na loteria, o que faria com o dinheiro, e em que ordem?",
+   "reminder": "Escolhas da Loteria",
+   "summary": "{{SELECTION-1}} EM VEZ DE {{SELECTION-4}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "FORENSICS",
+   "choiceLimit": 3,
+   "choices": [
+    "Pé",
+    "Pum",
+    "Peixe"
+   ],
+   "evidence": "O meliante prefere o cheiro de {{SELECTION-1}} ao cheiro de {{SELECTION-3}}.",
+   "familiarity": "FRIENDS",
+   "id": "108165",
+   "interrogations": [
+    "Grande fã de cheiro de pezinho, hein?",
+    "Você já deu uma cheiradinha depois de soltar um pum?",
+    "Você gosta de sushi?"
+   ],
+   "question": "Classifique estes cheiros do melhor pro pior!",
+   "reminder": "Cheiros Nojentos",
+   "starterContent": true,
+   "summary": "CHEIRO DE {{SELECTION-1}} > CHEIRO DE {{SELECTION-3}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "choiceLimit": 5,
+   "choices": [
+    "Quebra-Cabeça",
+    "Palavras Cruzadas",
+    "Sudoku",
+    "Lógica",
+    "Caça-Palavras"
+   ],
+   "evidence": "O meliante curte um bom passatempo de {{SELECTION-1}}, mas não sente amor nenhum por {{SELECTION-5}}.",
+   "familiarity": "FRIENDS",
+   "id": "108183",
+   "interrogations": [
+    "Você é mais de matemática ou de linguagens?",
+    "Você já fez as palavras cruzadas da revista Coquetel?"
+   ],
+   "question": "É dia de passatempo! Classifique estes do mais divertido pro menos divertido.",
+   "reminder": "Passatempos Preferidos",
+   "summary": "PASSATEMPO: SIM {{SELECTION-1}}, ARGH {{SELECTION-5}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 5,
+   "choices": [
+    "Estilista",
+    "Sushiman",
+    "Técnico em Saúde Bucal",
+    "Técnico de Basquete Profissional",
+    "Professor de Cálculo"
+   ],
+   "evidence": "O suspeito acha que está mais preparado pra ser {{SELECTION-1}} do que {{SELECTION-5}}.",
+   "familiarity": "FRIENDS",
+   "id": "108666",
+   "interrogations": [
+    "Você tem alguma experiência como treinador esportivo?",
+    "Qual a sua relação com o mundo da moda?",
+    "Que notas você tirava em matemática na escola?"
+   ],
+   "question": "Numa escala de \"Mandou Bem!\" a \"Demitido!\", classifique estas profissões pelo quão bem você se sairia nelas sem preparo.",
+   "reminder": "Profissões Difíceis",
+   "starterContent": false,
+   "summary": "MELHOR COMO {{SELECTION-1}} DO QUE {{SELECTION-5}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 5,
+   "choices": [
+    "Anos 70",
+    "Anos 80",
+    "Anos 90",
+    "Anos 2000",
+    "Anos 2010"
+   ],
+   "evidence": "O meliante ama mais a música dos {{SELECTION-1}} e menos a música dos {{SELECTION-5}}.",
+   "familiarity": "FRIENDS",
+   "id": "108796",
+   "interrogations": [
+    "Qual época de boy band é sua favorita?",
+    "Qual foi a primeira banda de que você gostou?",
+    "Qual foi um dos seus shows favoritos?"
+   ],
+   "question": "Classifique estas épocas pelo quanto você gosta da música delas.",
+   "reminder": "Preferências Musicais",
+   "starterContent": false,
+   "summary": "AMA MÚSICA DOS {{SELECTION-1}}, NÃO DOS {{SELECTION-5}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "choiceLimit": 6,
+   "choices": [
+    "Força",
+    "Destreza",
+    "Constituição",
+    "Inteligência",
+    "Sabedoria",
+    "Carisma"
+   ],
+   "evidence": "Em D&D, o meliante seria um personagem com {{SELECTION-1}} alta e {{SELECTION-6}} baixa.",
+   "familiarity": "FRIENDS",
+   "id": "108798",
+   "interrogations": [
+    "Você precisa passar por um guarda, o que faz?",
+    "Você é bom em procurar armadilhas?"
+   ],
+   "question": "Se você fosse um personagem de Dungeons & Dragons, classifique estes seus atributos principais do melhor pro pior:",
+   "reminder": "Atributos de D&D",
+   "starterContent": true,
+   "summary": "{{SELECTION-1}} ALTA, {{SELECTION-6}} BAIXA"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 5,
+   "choices": [
+    "Ryan Gosling",
+    "Rayssa Leal",
+    "Ariana Grande",
+    "Greta Thunberg",
+    "{{PLAYER}}"
+   ],
+   "evidence": "O meliante supostamente acha {{SELECTION-1}} mais descolado(a) que {{SELECTION-5}}.",
+   "familiarity": "FRIENDS",
+   "id": "109029",
+   "interrogations": [
+    "Quem você acha que é a celebridade mais descolada?",
+    "Qual a coisa mais descolada em {{PLAYER}}?"
+   ],
+   "question": "Classifique estas pessoas pelo quanto você as acha descoladas.",
+   "reminder": "Gente Descolada",
+   "starterContent": true,
+   "summary": "{{SELECTION-1}} > {{SELECTION-5}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "choiceLimit": 4,
+   "choices": [
+    "Show do Milhão",
+    "Roda a Roda",
+    "MasterChef",
+    "No Limite"
+   ],
+   "evidence": "O meliante acha que arrasaria no {{SELECTION-1}}, mas perderia no {{SELECTION-4}}.",
+   "familiarity": "FRIENDS",
+   "id": "109030",
+   "interrogations": [
+    "Qual a sua estratégia pra ganhar programas de auditório?",
+    "Como estão seus conhecimentos gerais comparados às suas habilidades na cozinha?"
+   ],
+   "question": "Classifique estes programas pelo quão bem você se sairia em cada um.",
+   "reminder": "Vencedores de Reality",
+   "starterContent": true,
+   "summary": "GANHA {{SELECTION-1}}, PERDE {{SELECTION-4}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "choiceLimit": 6,
+   "choices": [
+    "A Segunda Guerra Mundial",
+    "A Guerra Infinita",
+    "A Guerra de Troia",
+    "A Guerra dos Consoles",
+    "A Guerra dos Bolos",
+    "A Guerra dos Clones"
+   ],
+   "evidence": "O alvo sabe muuuuito mais sobre {{SELECTION-1}} do que sobre {{SELECTION-6}}.",
+   "familiarity": "FRIENDS",
+   "id": "109660",
+   "interrogations": [
+    "Você é fã de história?",
+    "Você viu todos os filmes dos Vingadores?",
+    "Você assiste programa de confeitaria?"
+   ],
+   "question": "Classifique estas guerras pelo quanto você sabe sobre elas (da que mais sabe pra que menos sabe).",
+   "reminder": "A Arte das \"Guerras\"",
+   "starterContent": true,
+   "summary": "SABE {{SELECTION-1}}, NÃO {{SELECTION-6}}",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "choiceLimit": 3,
+   "choices": [
+    "O Espaço",
+    "Orlando",
+    "O Habib's"
+   ],
+   "countrySpecific": true,
+   "evidence": "O sujeito iria pra {{SELECTION-1}} antes de ir pra {{SELECTION-3}}.",
+   "familiarity": "STRANGERS",
+   "id": "114000",
+   "interrogations": [
+    "Conta pra gente o que você acha de Orlando.",
+    "Quando foi sua última refeição no Habib's?",
+    "O que você acha de viagem espacial?"
+   ],
+   "question": "Classifique estes lugares na ordem de onde você mais gostaria de ir:",
+   "reminder": "Vai Pra Onde?",
+   "summary": "VAI PRA {{SELECTION-1}} ANTES DE {{SELECTION-3}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "FORENSICS",
+   "choiceLimit": 3,
+   "choices": [
+    "Burning Man",
+    "Antártida",
+    "Praia Grande no Feriadão"
+   ],
+   "evidence": "O suspeito iria pra {{SELECTION-1}} antes de ir pra {{SELECTION-3}}.",
+   "familiarity": "STRANGERS",
+   "id": "114005",
+   "interrogations": [
+    "O que faz uma viagem ser boa pra você?",
+    "O que você acha de desertos congelados?",
+    "Você gosta de multidão? E de experiências de arte no deserto?"
+   ],
+   "question": "Classifique estes lugares na ordem de quanto você gostaria de visitar:",
+   "reminder": "Vai Pra Onde?",
+   "summary": "VIAGEM: {{SELECTION-1}} ANTES DE {{SELECTION-3}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "choiceLimit": 5,
+   "choices": [
+    "Um Mapa",
+    "Uma Motosserra",
+    "Remédios",
+    "Um Cavalo",
+    "Fósforos"
+   ],
+   "evidence": "Se preparando pro apocalipse zumbi, o suspeito quer mais do que tudo {{SELECTION-1}} e, menos que tudo, {{SELECTION-5}}.",
+   "familiarity": "STRANGERS",
+   "id": "114022",
+   "interrogations": [
+    "Explica pra gente como você encara a sobrevivência.",
+    "Você acha que conseguiria usar uma motosserra?",
+    ""
+   ],
+   "question": "É o apocalipse zumbi. Classifique pelo quanto você ia querer ter isto à mão:",
+   "reminder": "Suprimentos pra Guerra Zumbi",
+   "summary": "Guerra Zumbi: {{SELECTION-1}} Primeiro, {{SELECTION-5}} Por Último"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 5,
+   "choices": [
+    "Uma Caminhada",
+    "Uma Soneca",
+    "Filmes/TV",
+    "Um Banho de Banheira",
+    "Leitura"
+   ],
+   "evidence": "Na hora de recarregar as energias, o suspeito prefere {{SELECTION-1}}, mas só escolheria {{SELECTION-5}} como última opção.",
+   "familiarity": "STRANGERS",
+   "id": "114046",
+   "interrogations": [
+    "Descreva o que \"tempo livre\" significa pra você.",
+    "Você pega no sono fácil?",
+    "Onde você gosta de caminhar?"
+   ],
+   "question": "Hora de recarregar as energias. Classifique estas atividades na ordem em que você as consideraria:",
+   "reminder": "Opções pra Recarregar",
+   "summary": "RECARREGAR: {{SELECTION-1}} Primeiro, {{SELECTION-5}} Por Último"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 5,
+   "choices": [
+    "Limpo",
+    "Rápido",
+    "Simpático",
+    "Famoso",
+    "Perto"
+   ],
+   "evidence": "Na hora de escolher um restaurante, o suspeito quer que seja {{SELECTION-1}}, não liga se é {{SELECTION-5}}.",
+   "familiarity": "STRANGERS",
+   "id": "114079",
+   "interrogations": [
+    "Conta pra gente do seu restaurante favorito.",
+    "Quão importante é limpeza pra você?",
+    "Até onde você vai pra experimentar um lugar novo?"
+   ],
+   "question": "Classifique estas qualidades de restaurante na ordem de importância pra você.",
+   "reminder": "Preferências de Restaurante",
+   "summary": "RESTAURANTE: QUER {{SELECTION-1}} MAIS QUE {{SELECTION-5}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 4,
+   "choices": [
+    "Trânsito",
+    "Pernilongos",
+    "Impostos",
+    "Redes sociais"
+   ],
+   "evidence": "Se pudesse escolher, o suspeito acabaria de vez com {{SELECTION-1}} primeiro e com {{SELECTION-4}} por último.",
+   "familiarity": "STRANGERS",
+   "id": "114118",
+   "interrogations": [
+    "O que te incomoda no dia a dia?",
+    "O quanto você pensa em finanças?",
+    "Você se preocupa em abalar o delicado equilíbrio da vida?"
+   ],
+   "question": "Se você pudesse eliminar coisas da vida moderna, classifique estas na ordem em que você faria elas sumirem:",
+   "reminder": "Faz Isso Sumir",
+   "summary": "ACABAR COM: {{SELECTION-1}} PRIMEIRO, {{SELECTION-4}} POR ÚLTIMO"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "choiceLimit": 4,
+   "choices": [
+    "Praia",
+    "Sofá",
+    "Floresta",
+    "Livraria"
+   ],
+   "evidence": "Procurando seu \"lugar feliz\", o suspeito iria primeiro pra(o) {{SELECTION-1}} e por último pra(o) {{SELECTION-4}}.",
+   "familiarity": "STRANGERS",
+   "id": "114238",
+   "interrogations": [
+    "Conta mais do seu lugar feliz.",
+    "Como é uma ida típica sua à praia?",
+    "O que você procura num lugar feliz?"
+   ],
+   "question": "Classifique estes lugares felizes na sua ordem de preferência:",
+   "reminder": "Lugar Feliz",
+   "summary": "LUGAR FELIZ: {{SELECTION-1}} PRIMEIRO, {{SELECTION-4}} POR ÚLTIMO"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "choiceLimit": 4,
+   "choices": [
+    "Celular",
+    "Calça",
+    "Lanchinhos",
+    "Sabonete"
+   ],
+   "evidence": "O suspeito acharia mais difícil viver sem \"{{SELECTION-1}}\", mas não acharia difícil viver sem \"{{SELECTION-4}}\"",
+   "familiarity": "STRANGERS",
+   "id": "114373",
+   "interrogations": [
+    "Qual a sua relação com calças?",
+    "Explica pra gente como você ordenou as coisas sem as quais viveria.",
+    "Tem algum lanchinho favorito?"
+   ],
+   "question": "Ponha estes na ordem de quão difícil seria viver sem eles.",
+   "reminder": "Não Vivo Sem",
+   "summary": "NÃO VIVE SEM: {{SELECTION-1}} PRIMEIRO, {{SELECTION-4}} POR ÚLTIMO"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "choiceLimit": 4,
+   "choices": [
+    "Filhote de Cachorro",
+    "Lenha",
+    "Seda",
+    "Algodão-Doce"
+   ],
+   "evidence": "O suspeito declarou oficialmente que {{SELECTION-1}} é melhor de tocar que {{SELECTION-4}}.",
+   "familiarity": "STRANGERS",
+   "id": "114419",
+   "interrogations": [
+    "Na sua opinião, o que torna uma coisa gostosa de tocar?",
+    "Compartilhe o que você acha de algodão-doce.",
+    "Quando foi a última vez que você encontrou algum destes itens?"
+   ],
+   "question": "Ponha estes na ordem do que é mais gostoso de tocar.",
+   "reminder": "Toques Gostosos",
+   "summary": "TOQUE: {{SELECTION-1}} MELHOR QUE {{SELECTION-4}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "choiceLimit": 4,
+   "choices": [
+    "Bacon",
+    "Rosas",
+    "Fazenda",
+    "Gasolina"
+   ],
+   "evidence": "O suspeito curte o cheiro de {{SELECTION-1}} muito mais que o cheiro de {{SELECTION-4}}.",
+   "familiarity": "STRANGERS",
+   "id": "114562",
+   "interrogations": [
+    "Que coisas têm cheiro bom pra você no geral?",
+    "Você é muito de colônia ou perfume?",
+    "Finja que está sentindo cheiro de gasolina agora. Vai."
+   ],
+   "question": "Ponha estes na ordem do que tem o melhor cheiro pro que tem o pior.",
+   "reminder": "Classificando Cheiros",
+   "summary": "CHEIROS: {{SELECTION-1}} PRIMEIRO, {{SELECTION-4}} POR ÚLTIMO"
+  }
+ ]
+}

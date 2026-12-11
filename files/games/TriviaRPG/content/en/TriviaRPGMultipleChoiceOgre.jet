@@ -1,0 +1,2045 @@
+{
+ "content": [
+  {
+   "category": "Filmes de Terror",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]A Hora do Pesadelo[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Uma Hora do Pesadelo[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]As Horas do Pesadelo[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Hora do Pesadelo[/i]"
+    }
+   ],
+   "clue": "Resposta nota A!",
+   "id": "106881",
+   "isEasy": false,
+   "question": "AHHH! EU NÃO GOSTA de SONHO ASSUSTADOR! Porque em 1984 eu viu HOMEM DO SONHO ASSUSTADOR em...",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Impressionistas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "O cara da Noite Estrelada"
+    },
+    {
+     "correct": false,
+     "text": "O cara da Capela Sistina"
+    },
+    {
+     "correct": false,
+     "text": "O cara do relógio derretendo"
+    },
+    {
+     "correct": false,
+     "text": "A moça com o macaco"
+    }
+   ],
+   "clue": "Flores borradas, estrelas borradas",
+   "id": "108025",
+   "isEasy": false,
+   "question": "Eu ama figura bonita de GIRASSÓIS! QUEM é famoso por PINTAR figura bonita de GIRASSÓIS?!?!",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Nomes no Esporte",
+   "choices": [
+    {
+     "correct": false,
+     "text": "O Grêmio"
+    },
+    {
+     "correct": false,
+     "text": "O Vasco"
+    },
+    {
+     "correct": false,
+     "text": "O Corinthians"
+    },
+    {
+     "correct": true,
+     "text": "O Internacional"
+    }
+   ],
+   "clue": "Colorado de coração",
+   "countrySpecific": true,
+   "id": "108045",
+   "isEasy": false,
+   "question": "EU é ROLO COMPRESSOR de GENTE! Mas qual TIME era chamado de “Rolo Compressor” nos anos 1940?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Conhecimento Bíblico",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Aquele com o dilúvio"
+    },
+    {
+     "correct": false,
+     "text": "Aquele com os Mandamentos"
+    },
+    {
+     "correct": false,
+     "text": "Aquele com a besta de 7 cabeças"
+    },
+    {
+     "correct": false,
+     "text": "Aquele em que Davi lutou com um grandalhão"
+    }
+   ],
+   "clue": "A resposta tá toda molhada",
+   "id": "109726",
+   "isEasy": false,
+   "question": "COSTELA de humano é gostosa! Em QUAL LIVRO da Bíblia Eva foi criada de costela gostosa?",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Filmes de Quadrinhos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Hum... aquele que o Tom Hardy fez"
+    },
+    {
+     "correct": false,
+     "text": "Acho que... aquele que o Paul Dano fez"
+    },
+    {
+     "correct": false,
+     "text": "Talvez... aquele que o Heath Ledger fez"
+    },
+    {
+     "correct": false,
+     "text": "Todas as anteriores"
+    }
+   ],
+   "clue": "Essa tá HARD?",
+   "id": "109742",
+   "isEasy": false,
+   "question": "Franquia muito comprida! Eu gosta de TRILOGIA!! Quem é vilão em [i]Batman: O Cavaleiro das Trevas Ressurge[/i], de 2012?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Constelações",
+   "choices": [
+    {
+     "correct": false,
+     "text": "A que parece um caçador"
+    },
+    {
+     "correct": true,
+     "text": "A que parece um “W”"
+    },
+    {
+     "correct": false,
+     "text": "A que parece um urso"
+    },
+    {
+     "correct": false,
+     "text": "A que parece um “R”"
+    }
+   ],
+   "clue": "É uma das letras",
+   "id": "111870",
+   "isEasy": false,
+   "question": "Estrela tão bonita... Caçarola tão gostosa. Qual constelação é Cassiopeia?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Filmes Modernos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Hum... [i]Reino Jurássico[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "Talvez... [i]Uma Aventura LEGO 2[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "Será [i]Guardiões da Galáxia Vol. 2[/i]?"
+    },
+    {
+     "correct": true,
+     "text": "[i]Super Mario Bros.: O Filme[/i]?"
+    }
+   ],
+   "clue": "Fala sério, Bro!",
+   "id": "112591",
+   "isEasy": false,
+   "question": "Qual aquele filme que eu ama? Monstro grande... Chris Pratt... bicho que fala... 2023?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Culinária",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Se você gosta de PÃO SÍRIO, então provavelmente!"
+    },
+    {
+     "correct": false,
+     "text": "Se você gosta de BABA GANOUSH, gosta sim!"
+    },
+    {
+     "correct": true,
+     "text": "Se você gosta de HOMUS, então sim!"
+    },
+    {
+     "correct": false,
+     "text": "Se você gosta de TZATZIKI, gosta, mano!"
+    }
+   ],
+   "clue": "É só cantarolar: hum, hum...",
+   "id": "112592",
+   "isEasy": false,
+   "question": "Eu gosta de grão-de-bico? Eu sente que eu gosta de grão-de-bico.",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Sistema Esquelético",
+   "choices": [
+    {
+     "correct": true,
+     "text": "A MAXILA?"
+    },
+    {
+     "correct": false,
+     "text": "A CLAVÍCULA?"
+    },
+    {
+     "correct": false,
+     "text": "O CÓCCIX?"
+    },
+    {
+     "correct": false,
+     "text": "A ULNA?"
+    }
+   ],
+   "clue": "Rima com Godzilla",
+   "id": "112593",
+   "isEasy": false,
+   "question": "EU BRAVO! EU QUEBRA SEU... SEU... hum, aquele osso... logo abaixo do nariz... sabe?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Aula de Culinária",
+   "choices": [
+    {
+     "correct": false,
+     "text": "46 a 52 °C"
+    },
+    {
+     "correct": true,
+     "text": "54 a 60 °C"
+    },
+    {
+     "correct": false,
+     "text": "63 a 68 °C"
+    },
+    {
+     "correct": false,
+     "text": "68 a 71 °C"
+    }
+   ],
+   "clue": "Começa nos cinquenta e poucos",
+   "countrySpecific": true,
+   "id": "112594",
+   "isEasy": false,
+   "question": "EU VAI COMER SUA CARNE!!! AO PONTO PRA MAL PASSADO IGUAL BIFE!!! E... e... em que temperatura eu cozinha você?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Por Que Isso Faz Sucesso",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Isso... Privadas Más lutam contra Cameramen Bons?"
+    },
+    {
+     "correct": false,
+     "text": "Hum... Privadas Boas lutam contra Homens-Lagarto Maus?"
+    },
+    {
+     "correct": false,
+     "text": "Acho que... Privadas Más lutam contra Homens-Doce Bons?"
+    },
+    {
+     "correct": false,
+     "text": "É Privadas Boas contra Cuecas Sujas, né?"
+    }
+   ],
+   "clue": "E também TVs e caixas de som.",
+   "id": "112595",
+   "isEasy": false,
+   "question": "HAHAHAHAHAHAHA! EU VIU SKIBIDI TOILET HOJE! VOCÊ CONHECE?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Destinos de Férias",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Relaxa. Fica perto de NÁPOLES"
+    },
+    {
+     "correct": false,
+     "text": "Tranquilo. É só ir para NICE"
+    },
+    {
+     "correct": false,
+     "text": "De boa. Fica do lado de ATENAS"
+    },
+    {
+     "correct": false,
+     "text": "Calma, grandão. Fica perto de BARCELONA"
+    }
+   ],
+   "clue": "Parece o começo de “Napoleão”",
+   "id": "112596",
+   "isEasy": false,
+   "question": "Eu ANIMADO. Férias mês que vem. Costa Amalfitana. MAS EU NÃO SABE ONDE ISSO FICA!!!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Universidades",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É uma cidade com universidade em Santa Catarina"
+    },
+    {
+     "correct": false,
+     "text": "É uma cidade com universidade no Paraná"
+    },
+    {
+     "correct": false,
+     "text": "É uma cidade com universidade em Minas Gerais"
+    },
+    {
+     "correct": true,
+     "text": "É uma cidade com universidade no Rio Grande do Sul"
+    }
+   ],
+   "clue": "Terra dos doces e do chimarrão",
+   "countrySpecific": true,
+   "id": "112631",
+   "isEasy": false,
+   "question": "Semana passada eu pisoteia cara que disse “Eu estudei em Pelotas!!!” Que bobo!!! Pelota é bola!!! Ele quer dizer o quê?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Música do Verão",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Talvez “YOU BELONG WITH ME”?"
+    },
+    {
+     "correct": false,
+     "text": "Pode ser “ROLLING IN THE DEEP”, acho"
+    },
+    {
+     "correct": true,
+     "text": "Você tá falando de “UPTOWN FUNK”?"
+    },
+    {
+     "correct": false,
+     "text": "É “GET LUCKY”?"
+    }
+   ],
+   "clue": "Não é no centro da cidade",
+   "id": "112636",
+   "isEasy": false,
+   "question": "Qual aquela música? Faz assim: “Doh, doh, doh... Michelle Pfeiffer... doh doh doh... fresh jar of Skippy?” Você conhece?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Problemas Médicos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Relaxa. É UNHA ENCRAVADA"
+    },
+    {
+     "correct": false,
+     "text": "Tá tudo bem. É só MAU HÁLITO"
+    },
+    {
+     "correct": false,
+     "text": "Vai ficar tudo bem. É CERA DE OUVIDO DEMAIS"
+    },
+    {
+     "correct": false,
+     "text": "Fica frio. Quer dizer RINITE ALÉRGICA"
+    }
+   ],
+   "clue": "Tá difícil cravar a resposta?",
+   "id": "112639",
+   "isEasy": false,
+   "question": "Ah, não! Meu médico diz que eu tem ONICOCRIPTOSE!!! O que eu faz?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Música Infantil",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É COCOMELON. Respira."
+    },
+    {
+     "correct": false,
+     "text": "É música do BLIPPI. Relaxa."
+    },
+    {
+     "correct": true,
+     "text": "Tá no PINKFONG, parceiro"
+    },
+    {
+     "correct": false,
+     "text": "Procura no RYAN’S WORLD?"
+    }
+   ],
+   "clue": "Essa música deixa a gente todo cor-de-rosa de alegria",
+   "id": "112678",
+   "isEasy": false,
+   "question": "AH!!! EU MUITO BRAVO!!! PRECISA ACALMAR! PRECISA “BABY SHARK”!!! A MUITO FAMOSA. ONDE ACHA ISSO?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Séries da Disney",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É [i]Only Murders in the Building[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "Você quer dizer [i]iCarly[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "Você tá falando de [i]Lizzie McGuire[/i]?"
+    },
+    {
+     "correct": true,
+     "text": "Talvez [i]Os Feiticeiros de Waverly Place[/i]?"
+    }
+   ],
+   "clue": "No título original, tem dois “W”",
+   "id": "112680",
+   "isEasy": false,
+   "question": "Qual aquela série que eu vê? Tem, hum, Selena Gomez... em NOVA YORK... mas DISNEY CHANNEL? Você conhece?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "TV Histórica",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Foi onde hoje é a Ucrânia"
+    },
+    {
+     "correct": false,
+     "text": "Foi onde hoje é Belarus"
+    },
+    {
+     "correct": false,
+     "text": "Foi onde hoje é a Moldávia"
+    },
+    {
+     "correct": false,
+     "text": "Foi onde hoje é a Estônia"
+    }
+   ],
+   "clue": "A resposta é com U",
+   "id": "112681",
+   "isEasy": false,
+   "question": "Você viu série [i]Chernobyl[/i]? Coisa doida. Onde isso aconteceu?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Música Pop",
+   "choices": [
+    {
+     "correct": false,
+     "text": "“Birds of a Feather”, da Billie Eilish?"
+    },
+    {
+     "correct": true,
+     "text": "“Kill Bill”, da SZA?"
+    },
+    {
+     "correct": false,
+     "text": "“Diet Pepsi”, da Addison Rae?"
+    },
+    {
+     "correct": false,
+     "text": "“Pink Pony Club”, da Chappell Roan?"
+    }
+   ],
+   "clue": "Dirigido por Quentin Tarantino",
+   "id": "112682",
+   "isEasy": false,
+   "question": "Qual aquela música? Faz assim: “Me so mature... Me so mature...” Eu esquece o resto!",
+   "theme": "FOREST",
+   "x": true
+  },
+  {
+   "category": "Voo",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Lei de Kepler"
+    },
+    {
+     "correct": false,
+     "text": "Princípios de Arquimedes"
+    },
+    {
+     "correct": false,
+     "text": "Quarta lei de Newton"
+    },
+    {
+     "correct": true,
+     "text": "Princípio de Bernoulli"
+    }
+   ],
+   "clue": "Só um princípio na escola de aviação",
+   "id": "112683",
+   "isEasy": false,
+   "question": "Resolve aposta pra nós! Meu burro diz que avião voa por mágica. Eu diz que diferença de pressão cria sustentação, também chamado...",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Espécies de Desenho",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Boiadeiros australianos engraçados"
+    },
+    {
+     "correct": false,
+     "text": "Beagles engraçados"
+    },
+    {
+     "correct": false,
+     "text": "Retrievers engraçados"
+    },
+    {
+     "correct": false,
+     "text": "Buldogues engraçados"
+    }
+   ],
+   "clue": "Essas crianças de Brisbane são bem australianas",
+   "id": "112684",
+   "isEasy": false,
+   "question": "Eu quer conhecer [i]Bluey[/i] e Bingo! Elas são cachorras engraçadas!!! Mais exatamente, elas são...",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Encontros Mitológicos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Eles têm CABEÇA e ASAS DE ÁGUIA e CORPO DE LEÃO"
+    },
+    {
+     "correct": false,
+     "text": "Eles têm TRONCO HUMANO e PERNAS DE CAVALO"
+    },
+    {
+     "correct": false,
+     "text": "Eles têm CORPO DE DRAGÃO e CABEÇA DE LOBO"
+    },
+    {
+     "correct": false,
+     "text": "Eles têm CABEÇA DE LOBO e CORPO DE COBRA"
+    }
+   ],
+   "clue": "Esse troll comeria a parte do leão das asinhas apimentadas",
+   "id": "112686",
+   "isEasy": false,
+   "question": "Eu deu match no app de namoro com GRIFO mas ele não pôs foto!!! Como ele é?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Atores",
+   "choices": [
+    {
+     "correct": false,
+     "text": "O cara que fica grande e pequeno"
+    },
+    {
+     "correct": true,
+     "text": "O cara mágico que faz portais"
+    },
+    {
+     "correct": false,
+     "text": "A árvore com o pessoal do espaço"
+    },
+    {
+     "correct": false,
+     "text": "O gato… Sabe, o cara da roupa de gato!"
+    }
+   ],
+   "clue": "Qual ator estava fingindo sotaque americano?",
+   "id": "112757",
+   "isEasy": false,
+   "question": "Atuação tão CONFUSA! Qual SUPER-HERÓI DA MARVEL também esperto DETETIVE HOLMES em série da BBC?!",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Coisas Minúsculas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Um isótopo"
+    },
+    {
+     "correct": false,
+     "text": "Um lantanídeo"
+    },
+    {
+     "correct": false,
+     "text": "Um íon"
+    },
+    {
+     "correct": true,
+     "text": "Um lépton"
+    }
+   ],
+   "clue": "A certa não tem “i”",
+   "id": "112901",
+   "isEasy": false,
+   "question": "Eu vai esmagar você em PEDACINHOS!! Menor que MOLÉCULA ou ÁTOMO!!! Hum, o que é menor que isso?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Paródias Musicais",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Word Crimes[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]I Love Rocky Road[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Albuquerque[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Lasagna[/i]"
+    }
+   ],
+   "clue": "Seja alérgico a comida",
+   "id": "112902",
+   "isEasy": false,
+   "question": "Eu AMA o “Weird Al”, mas é MALDADE quando ele TIRA SARRO de outras músicas. Qual música não é maldade?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Ciência do Cérebro",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É seu BULBO RAQUIDIANO!"
+    },
+    {
+     "correct": true,
+     "text": "É sua AMÍGDALA!"
+    },
+    {
+     "correct": false,
+     "text": "É seu LOBO OCCIPITAL!"
+    },
+    {
+     "correct": false,
+     "text": "É seu TÁLAMO!!!"
+    }
+   ],
+   "clue": "Na dúvida, escolha uma curta",
+   "id": "112903",
+   "isEasy": false,
+   "question": "EU MUITO BRAVO!!! QUE PARTE DO MEU CÉREBRO FAZ RAIVA?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Criação de Animais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Com JUMENTO MACHO e ÉGUA"
+    },
+    {
+     "correct": false,
+     "text": "Com CAVALO e uma BURRA"
+    },
+    {
+     "correct": false,
+     "text": "Com CAVALO e uma JUMENTA"
+    },
+    {
+     "correct": false,
+     "text": "Com JUMENTO MACHO e uma BURRA"
+    }
+   ],
+   "clue": "Ajuda brincar um pouco de cavalinho",
+   "id": "112904",
+   "isEasy": false,
+   "question": "Eu e burro discute. Ele diz que gente faz MULA... elas é híbrida. Como faz mula?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "História Antiga",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Alexandre, o Grande?"
+    },
+    {
+     "correct": false,
+     "text": "Tutancâmon?"
+    },
+    {
+     "correct": false,
+     "text": "Gengis Khan?"
+    },
+    {
+     "correct": true,
+     "text": "Carlos Magno?"
+    }
+   ],
+   "clue": "Essa pergunta é uma dor de cabeça real",
+   "id": "112905",
+   "isEasy": false,
+   "question": "Eu orgulhoso Millennial!!! Eu nasceu no PRIMEIRO MILÊNIO d.C.!!! Quem mais é Millennial igual eu?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Antiguinhas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "As garotas do Norte"
+    },
+    {
+     "correct": true,
+     "text": "As filhas dos fazendeiros do Meio-Oeste"
+    },
+    {
+     "correct": false,
+     "text": "As garotas da Costa Leste"
+    },
+    {
+     "correct": false,
+     "text": "As garotas do Sul"
+    }
+   ],
+   "clue": "Essa pergunta é bem caipira",
+   "id": "112906",
+   "isEasy": false,
+   "question": "Eu sempre esquece letra de [i]California Girls[/i]... a dos BEACH BOYS!!! Que garotas fazem você “feel alright”?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Anatomia Humana",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Fica no lado SUPERIOR DIREITO do meu abdômen"
+    },
+    {
+     "correct": true,
+     "text": "Morde o lado INFERIOR DIREITO"
+    },
+    {
+     "correct": false,
+     "text": "Tem que ir no INFERIOR ESQUERDO"
+    },
+    {
+     "correct": false,
+     "text": "O lado SUPERIOR ESQUERDO é a “Cidade do Apêndice”"
+    }
+   ],
+   "clue": "O lado direito é o certo!",
+   "id": "113249",
+   "isEasy": false,
+   "question": "Eu come seu apêndice de AMUSE-BOUCHE! Mas... onde eu morde sua barriga pra achar?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Testes de Personalidade",
+   "choices": [
+    {
+     "correct": true,
+     "text": "É um teste Myers-Briggs"
+    },
+    {
+     "correct": false,
+     "text": "Esse é um teste de eneagrama"
+    },
+    {
+     "correct": false,
+     "text": "Você fez o teste DiSC, grandalhão"
+    },
+    {
+     "correct": false,
+     "text": "Você fez o ENEM?!"
+    }
+   ],
+   "clue": "O teste com NOVE resultados possíveis está ERRADO.",
+   "id": "113252",
+   "isEasy": false,
+   "question": "Eu fez teste difícil faz pouco tempo e descobriu que eu TOTAL INFP! Teste chamava… hã…",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Animais da Disney",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Robin Hood[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "[i]Pinóquio[/i]?"
+    },
+    {
+     "correct": true,
+     "text": "[i]Pocahontas[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "[i]Zootopia[/i]?"
+    }
+   ],
+   "clue": "Tente pintar com todas as cores do vento",
+   "id": "113295",
+   "isEasy": false,
+   "question": "Grrr, eu ODEIA raposa! Eu quer filme da Disney SEM RAPOSA!!",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Geografia das Cavernas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Você podia morar na França"
+    },
+    {
+     "correct": false,
+     "text": "Você podia morar no México"
+    },
+    {
+     "correct": true,
+     "text": "Você podia morar nos Estados Unidos"
+    },
+    {
+     "correct": false,
+     "text": "Você podia morar na China"
+    }
+   ],
+   "clue": "É a Mammoth Cave, então mamutes moraram lá",
+   "id": "113296",
+   "isEasy": false,
+   "question": "AI, AI. Eu só quer fugir e morar no país com a MAIOR CAVERNA DO MUNDO!",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Tipos de Arma",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Isso é um dao"
+    },
+    {
+     "correct": true,
+     "text": "Isso é uma katana"
+    },
+    {
+     "correct": false,
+     "text": "Isso é um jian"
+    },
+    {
+     "correct": false,
+     "text": "Isso é um shotel"
+    }
+   ],
+   "clue": "A palavra termina em vogal.",
+   "id": "113298",
+   "isEasy": false,
+   "question": "Hm... O que é ISSO no meu vômito? Parece... ESPADA CURVA? do Japão?!?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Casas de Moda",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Calça GUCCI maneira!"
+    },
+    {
+     "correct": false,
+     "text": "Calça DIOR linda!"
+    },
+    {
+     "correct": false,
+     "text": "Calça DOLCE & GABBANA fofa!"
+    },
+    {
+     "correct": false,
+     "text": "Calça PRADA irada!"
+    }
+   ],
+   "clue": "Me dá dois CCs de moda!",
+   "id": "113299",
+   "isEasy": false,
+   "question": "Ninguém elogia minha calça de Ogro maneira?! Mas ela feita por grande empresa de moda de Florença!!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Habilidades Animais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Isso, a CORUJA-DAS-TORRES também não usa"
+    },
+    {
+     "correct": false,
+     "text": "É, a BALEIA-BELUGA também não usa"
+    },
+    {
+     "correct": false,
+     "text": "Sim, o MORCEGO-ORELHUDO também não usa"
+    },
+    {
+     "correct": false,
+     "text": "Claro, o GOLFINHO-ROTADOR também não usa"
+    }
+   ],
+   "clue": "Uma criatura com penas",
+   "id": "113300",
+   "isEasy": false,
+   "question": "TÁ BOM, eu NÃO usa ecolocalização pra caçar. E DAÍ?! Eu não é o único!",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Música Pop",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É, é música do One Direction"
+    },
+    {
+     "correct": false,
+     "text": "Isso, é música dos Jonas Brothers"
+    },
+    {
+     "correct": true,
+     "text": "Aham, é música do BTS"
+    },
+    {
+     "correct": false,
+     "text": "Relaxa, é música da Sabrina Carpenter"
+    }
+   ],
+   "clue": "Faça a manteiga descer com um pouco de K-pop.",
+   "id": "113301",
+   "isEasy": false,
+   "question": "Eu confuso! Eu sabe que manteiga vem da VACA! Mas dizem que “Butter” é feita por BARDO?!?!",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Times Esportivos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Porque o fundador se chamava Palmeira!"
+    },
+    {
+     "correct": true,
+     "text": "Porque antes se chamava Palestra Itália e teve que mudar de nome!"
+    },
+    {
+     "correct": false,
+     "text": "Porque foi fundado por imigrantes de Palma de Maiorca!"
+    },
+    {
+     "correct": false,
+     "text": "Porque o primeiro uniforme tinha palmeiras desenhadas!"
+    }
+   ],
+   "clue": "Tem a ver com a Segunda Guerra.",
+   "countrySpecific": true,
+   "id": "113302",
+   "isEasy": false,
+   "question": "Por que time de São Paulo se chama “Palmeiras”? EU NÃO VÊ PALMEIRA NO ESTÁDIO!!!",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "História do Basquete",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Você quer dizer Oscar?"
+    },
+    {
+     "correct": false,
+     "text": "Você quer dizer Huertas?"
+    },
+    {
+     "correct": false,
+     "text": "Você quer dizer Nenê?"
+    },
+    {
+     "correct": true,
+     "text": "Você quer dizer Leandrinho?"
+    }
+   ],
+   "clue": "Chamavam ele de “Brazilian Blur”, de tão rápido.",
+   "countrySpecific": true,
+   "id": "113303",
+   "isEasy": false,
+   "question": "Eu não lembra! Qual homem do basquete brasileiro ganhou anel da NBA com o Golden State em 2015?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "História da Comida",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É uma camada de MORANGO"
+    },
+    {
+     "correct": false,
+     "text": "É uma camada de ABACAXI"
+    },
+    {
+     "correct": false,
+     "text": "É um monte de FATIAS DE MAÇÃ"
+    },
+    {
+     "correct": true,
+     "text": "É COCO, COCO RALADO"
+    }
+   ],
+   "clue": "Na verdade, tem dois tipos de “castanha”",
+   "id": "113305",
+   "isEasy": false,
+   "question": "Eu ama bolo de chocolate alemão... mas ele não tem gosto de alemão! ENTÃO QUE FRUTA É AQUELA EM CIMA!?!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Nouvelle Vague",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Ooh, Agnès Varda!"
+    },
+    {
+     "correct": false,
+     "text": "Esse é o Jacques Cousteau!"
+    },
+    {
+     "correct": false,
+     "text": "Você tá pensando no Denis Villeneuve!"
+    },
+    {
+     "correct": false,
+     "text": "Adorei que você é fã da Jane Campion."
+    }
+   ],
+   "clue": "C’est une femme!",
+   "id": "113307",
+   "isEasy": false,
+   "question": "Eu admira rejeição das técnicas convencionais de cinema da NOUVELLE VAGUE. Principalmente de cineasta... nome era... hã...",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Diagnósticos Dentários",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Halitose. Você tem halitose."
+    },
+    {
+     "correct": false,
+     "text": "É periodontite, meu amigo."
+    },
+    {
+     "correct": false,
+     "text": "Hiperdontia quer dizer “mau hálito”."
+    },
+    {
+     "correct": false,
+     "text": "Isso é bruxismo!"
+    }
+   ],
+   "clue": "“Hiperdontia” quer dizer dentes demais!",
+   "id": "113310",
+   "isEasy": false,
+   "question": "Eu fui avisado que meu hálito tem cheiro “RUIM”. Mas dentista usou palavra inteligente... palavra era... arghhh...",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Pop do Começo dos Anos 2000",
+   "choices": [
+    {
+     "correct": false,
+     "text": "“No Rain”, do Blind Melon. Boa escolha."
+    },
+    {
+     "correct": false,
+     "text": "“Bubbly”, da Colbie Caillat!"
+    },
+    {
+     "correct": true,
+     "text": "“Unwritten”, da Natasha Bedingfield!"
+    },
+    {
+     "correct": false,
+     "text": "“Soak Up the Sun”, da Sheryl Crow! Um clássico!"
+    }
+   ],
+   "clue": "Não é “No Rain” e também não tem “Sun” no nome!",
+   "id": "113428",
+   "isEasy": false,
+   "question": "Na minha música preferida do karaokê, eu berra com raiva “FEEL ME RAIN ON ME SKIN!!” Qual nome da música mesmo?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Peças de Carro",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Resfria o motor do carro"
+    },
+    {
+     "correct": true,
+     "text": "Reduz as emissões tóxicas do carro"
+    },
+    {
+     "correct": false,
+     "text": "Guarda o fluido de freio do carro"
+    },
+    {
+     "correct": false,
+     "text": "Converte energia química em energia elétrica"
+    }
+   ],
+   "clue": "Graças a isso, seu carro não vai ser cancelado.",
+   "countrySpecific": false,
+   "id": "113452",
+   "isEasy": false,
+   "question": "Uma vez, cavaleiro real foi mandado em missão pra roubar meu CATALISADOR! GRAH! Mas... ele faz o quê??",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Aulas para Casais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Parto... parabéns!"
+    },
+    {
+     "correct": false,
+     "text": "Ioga para casais... mandou bem!"
+    },
+    {
+     "correct": false,
+     "text": "Dança de salão... que chique!"
+    },
+    {
+     "correct": false,
+     "text": "Juntar as finanças do casal... esperto!"
+    }
+   ],
+   "clue": "Não é dança nem finança!",
+   "id": "113456",
+   "isEasy": false,
+   "question": "Eu e minha esposa se inscreveu na AULA DE LAMAZE! Nós aprende... hã... o que nós aprende...?",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Cadê a Carne?",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Wagyu é do Japão."
+    },
+    {
+     "correct": false,
+     "text": "Wagyu é da China!"
+    },
+    {
+     "correct": false,
+     "text": "Wagyu vem da Coreia."
+    },
+    {
+     "correct": false,
+     "text": "Wagyu é carne da Tailândia!"
+    }
+   ],
+   "clue": "A bandeira do país certo tem um círculo!",
+   "id": "113464",
+   "isEasy": false,
+   "question": "Minhas carnes favoritas é HUMANO e WAGYU! Vai comer humano agora... mas onde eu acha wagyu?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Apelidos do Jazz",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Miles Davis!"
+    },
+    {
+     "correct": false,
+     "text": "Bill Evans!"
+    },
+    {
+     "correct": true,
+     "text": "Charlie Parker!"
+    },
+    {
+     "correct": false,
+     "text": "John Coltrane!"
+    }
+   ],
+   "clue": "Tem passarinho no parque (park)",
+   "id": "113465",
+   "isEasy": false,
+   "question": "Eu come passarinho e eu come MÚSICO DE JAZZ! Quê—você conhece MÚSICO DE JAZZ com apelido de PÁSSARO?! QUEM!?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Grandes da História",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Ela governou a Suécia"
+    },
+    {
+     "correct": false,
+     "text": "Ela governou a França"
+    },
+    {
+     "correct": true,
+     "text": "Ela governou a Rússia"
+    },
+    {
+     "correct": false,
+     "text": "Ela governou o Império Britânico"
+    }
+   ],
+   "clue": "Ela nasceu na Alemanha, mas governou a leste da terra natal",
+   "id": "113478",
+   "isEasy": false,
+   "question": "Sinceramente, eu troll BOM, não grande! Mas por que Catarina, a Grande, era TÃÃÃO Grande?!?!",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Cores de Estilo",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Você é PRIMAVERA"
+    },
+    {
+     "correct": false,
+     "text": "Você é VERÃO"
+    },
+    {
+     "correct": true,
+     "text": "Você é OUTONO"
+    },
+    {
+     "correct": false,
+     "text": "Você é INVERNO"
+    }
+   ],
+   "clue": "Não deixe a resposta cair como folha seca",
+   "id": "113510",
+   "isEasy": false,
+   "question": "Meu burro é GURU DA MODA e ÍCONE DE ESTILO! Ele diz que meus traços são quentes, suaves E de baixo contraste... O QUE ISSO QUER DIZER?!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Ciência",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Vitamina A"
+    },
+    {
+     "correct": false,
+     "text": "Vitamina B"
+    },
+    {
+     "correct": true,
+     "text": "Vitamina D"
+    },
+    {
+     "correct": false,
+     "text": "Vitamina K"
+    }
+   ],
+   "clue": "Claro que você sabe essa, não seja Bobo",
+   "id": "113531",
+   "isEasy": false,
+   "question": "Sol muito QUENTE! Mas eu precisa da VITAMINA dele! Qual vitamina!?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Termos Náuticos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Sim, se chama “cozinha de bordo”"
+    },
+    {
+     "correct": false,
+     "text": "Claro, se chama “beliche”"
+    },
+    {
+     "correct": false,
+     "text": "Normalmente se chama “prancha de embarque”"
+    },
+    {
+     "correct": false,
+     "text": "Marinheiro chama de “tombadilho”"
+    }
+   ],
+   "clue": "Começa com “C”",
+   "id": "113532",
+   "isEasy": false,
+   "question": "Oceano me dá FOME! Se eu fizer cruzeiro, barco vai ter cozinha?!?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Mitologia Grega",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Sim, o pai de Zeus era Poseidon."
+    },
+    {
+     "correct": true,
+     "text": "Claro, o pai de Zeus era Cronos."
+    },
+    {
+     "correct": false,
+     "text": "Isso, o pai de Zeus era Urano."
+    },
+    {
+     "correct": false,
+     "text": "Acertou, o pai de Zeus era Gaia."
+    }
+   ],
+   "clue": "Poseidon era irmão dele",
+   "id": "113533",
+   "isEasy": false,
+   "question": "Zeus é PAIZÃO dos deuses gregos! Mas Zeus também teve PAIZÃO?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Comida Saudável",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Acho que... no macarrão?"
+    },
+    {
+     "correct": false,
+     "text": "Acho que... na carne de veado?"
+    },
+    {
+     "correct": false,
+     "text": "Acho que... nos frutos do mar?"
+    },
+    {
+     "correct": true,
+     "text": "Acho que... no iogurte?"
+    }
+   ],
+   "clue": "A bactéria do bem vem da fermentação",
+   "id": "113575",
+   "isEasy": false,
+   "question": "Doutor Troll diz que eu deve comer Lactobacillus pra barriga ficar boa. ONDE ACHA ISSO?!",
+   "theme": ""
+  },
+  {
+   "category": "Pintores",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Você quer dizer da Vinci?"
+    },
+    {
+     "correct": false,
+     "text": "Você quer dizer Dalí?"
+    },
+    {
+     "correct": false,
+     "text": "Você quer dizer Rembrandt?"
+    },
+    {
+     "correct": true,
+     "text": "Você quer dizer van Gogh?"
+    }
+   ],
+   "clue": "A combinação vencedora é duas orelhas e um nome em duas partes",
+   "id": "113576",
+   "isEasy": false,
+   "question": "Eu odeia minhas ORELHAS FEIAS! Igual PINTOR HOLANDÊS que cortou a orelha!",
+   "theme": ""
+  },
+  {
+   "category": "Física da Comida",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Você consegue quebrar uma macadâmia?"
+    },
+    {
+     "correct": false,
+     "text": "Você consegue quebrar uma avelã?"
+    },
+    {
+     "correct": false,
+     "text": "Você consegue quebrar uma amêndoa?"
+    },
+    {
+     "correct": false,
+     "text": "Você consegue quebrar uma noz?"
+    }
+   ],
+   "clue": "Não é a da Nutella.",
+   "id": "113585",
+   "isEasy": false,
+   "question": "Eu MUITO forte, eu quebra até a castanha comestível de casca MAIS DURA com os dedos do pé!!!",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Revistas Impressas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Us Weekly[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Time[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]People[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Cosmopolitan[/i]"
+    }
+   ],
+   "clue": "Lembra da fonte azul do logo?",
+   "id": "113587",
+   "isEasy": false,
+   "question": "Então tem “Homem Mais Sexy do Mundo”, mas não tem “Ogro Mais Sexy do Mundo”?! Eu DESTRÓI essa revista! ...hã...",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Reflexões Filosóficas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Isso é... quase uma frase de DESCARTES!"
+    },
+    {
+     "correct": false,
+     "text": "Você tá pensando no KANT!"
+    },
+    {
+     "correct": false,
+     "text": "Eu acho... que isso é ARISTÓTELES!"
+    },
+    {
+     "correct": false,
+     "text": "Isso é basicamente uma frase de Platão!"
+    }
+   ],
+   "clue": "Esse filósofo NÃO é grego!",
+   "id": "113796",
+   "isEasy": false,
+   "question": "Meu filósofo favorito sempre diz “EU PENSA, LOGO EU EXISTE.” Ele era... urgh... quem ele?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Unidade da Física",
+   "choices": [
+    {
+     "correct": false,
+     "text": "É uma unidade microscópica de comprimento!"
+    },
+    {
+     "correct": false,
+     "text": "É uma unidade de tempo!"
+    },
+    {
+     "correct": false,
+     "text": "Ergs são medidas de peso!"
+    },
+    {
+     "correct": true,
+     "text": "Erg é uma unidade de energia!"
+    }
+   ],
+   "clue": "Desta vez, não é “tempo”",
+   "id": "113798",
+   "isEasy": false,
+   "question": "Minha unidade de medida favorita é “ERG.” Fácil de falar! Mas erg mede... erg....",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Ciclopes Famosos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Conheço sim, é Teseu."
+    },
+    {
+     "correct": false,
+     "text": "Seu primo foi enganado por Perseu."
+    },
+    {
+     "correct": true,
+     "text": "Só pode ser Odisseu."
+    },
+    {
+     "correct": false,
+     "text": "Ah, na verdade é Hércules."
+    }
+   ],
+   "clue": "Esse herói encontrou o ciclope numa looonga viagem de volta pra casa.",
+   "id": "113801",
+   "isEasy": false,
+   "question": "Meu primo, ciclope grandão, cara gente boa, foi ferido por herói grego chamado NINGUÉM. Você conhece NINGUÉM?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Personagens de Desenho",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Você ia amar o Fred Flintstone."
+    },
+    {
+     "correct": false,
+     "text": "Você ia amar o Popeye."
+    },
+    {
+     "correct": false,
+     "text": "Você ia amar o Bob Esponja."
+    },
+    {
+     "correct": false,
+     "text": "Você ia amar a Betty Boop."
+    }
+   ],
+   "clue": "Afinal, era a era pré-industrial.",
+   "id": "113854",
+   "isEasy": false,
+   "question": "Eu odeia usar sapato! Ogro gosta de PÉ DESCALÇO!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Introduções Musicais",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Toca “Somebody Told Me”, do The Killers!"
+    },
+    {
+     "correct": false,
+     "text": "Escuta “Sweet Child O’ Mine”, do Guns N’ Roses!"
+    },
+    {
+     "correct": false,
+     "text": "Coloca “Losing My Religion”, do R.E.M.!"
+    },
+    {
+     "correct": true,
+     "text": "Leva um rickroll com “Never Gonna Give You Up”, do Rick Astley!"
+    }
+   ],
+   "clue": "Não é pra te trollar, mas...",
+   "id": "113855",
+   "isEasy": false,
+   "question": "Ba dum dum dum, eu quer ouvir bateria!!! Melhores músicas COMEÇA com solo de bateria!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Culinária Italiana",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Sim, isso se chama espaguete."
+    },
+    {
+     "correct": false,
+     "text": "Isso, isso se chama cabelo de anjo."
+    },
+    {
+     "correct": false,
+     "text": "É, isso se chama linguine."
+    },
+    {
+     "correct": true,
+     "text": "Claro, isso se chama bucatini."
+    }
+   ],
+   "clue": "Cabelo de anjo seria fino demais.",
+   "id": "113862",
+   "isEasy": false,
+   "question": "Eu comeu macarrão com molho DENTRO! Ele oco igual canudo!!!",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Carnes",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Não tem PAIO na feijoada"
+    },
+    {
+     "correct": true,
+     "text": "Não tem FRANGO na feijoada"
+    },
+    {
+     "correct": false,
+     "text": "Não tem CARNE-SECA na feijoada"
+    },
+    {
+     "correct": false,
+     "text": "Não tem COSTELINHA DE PORCO na feijoada"
+    }
+   ],
+   "clue": "Feijoada é de porco e de boi; ave não entra.",
+   "countrySpecific": true,
+   "id": "113863",
+   "isEasy": false,
+   "question": "Eu checa alergia! Que carne NÃO vai na feijoada tradicional?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Equipamento Esportivo",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Isso, a “peteca de penas” é usada na bocha."
+    },
+    {
+     "correct": false,
+     "text": "Isso, a “peteca de penas” é usada no tênis de mesa."
+    },
+    {
+     "correct": true,
+     "text": "Isso, a “peteca de penas” é usada no badminton."
+    },
+    {
+     "correct": false,
+     "text": "Isso, a “peteca de penas” é usada nos dardos."
+    }
+   ],
+   "clue": "Ela voa pra lá e pra cá, igual passarinho.",
+   "countrySpecific": true,
+   "id": "113865",
+   "isEasy": false,
+   "question": "Eu gosta de passarinho bonito, mas ouvi que tem bolinha com PENA de passarinho em esporte?!?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Cardápio do Bar",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Calma, isso se chama NEGRONI!"
+    },
+    {
+     "correct": false,
+     "text": "Relaxa, isso se chama SEA BREEZE!"
+    },
+    {
+     "correct": false,
+     "text": "Shhhh, isso se chama MANHATTAN!"
+    },
+    {
+     "correct": true,
+     "text": "Sossega, isso se chama SUBMARINO!"
+    }
+   ],
+   "clue": "Não é nome de bairro de Nova York!",
+   "id": "113866",
+   "isEasy": false,
+   "question": "Ahhhh! EU joga dose de uísque dentro da cerveja! Que coisa é ESSA?!?",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Notação Musical",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Sobe esse bardo pro FORTE, meu bem!"
+    },
+    {
+     "correct": true,
+     "text": "FORTISSISSIMO é o mais alto!"
+    },
+    {
+     "correct": false,
+     "text": "Toca esse alaúde em MEZZO PIANO!"
+    },
+    {
+     "correct": false,
+     "text": "Vão ouvir a dois feudos daqui se for FORTISSIMO!"
+    }
+   ],
+   "clue": "A resposta certa tem DOIS pares de letras dobradas!",
+   "id": "113872",
+   "isEasy": false,
+   "question": "EU BARULHENTO, e EU gosta de música ALTA. EU aumenta bardo NO TALO. Mas... qual palavra de música é a MAIS ALTA?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Ciência de Foguete",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Ernst Mach era cientista de foguetes!"
+    },
+    {
+     "correct": false,
+     "text": "Dmitri Mendeleev curtia foguetes."
+    },
+    {
+     "correct": false,
+     "text": "Christian Doppler era o cara dos foguetes."
+    },
+    {
+     "correct": true,
+     "text": "Por favor, não esmague o crânio de Robert Goddard."
+    }
+   ],
+   "clue": "Mach estudou ondas de choque, mas não foguetes!",
+   "id": "113874",
+   "isEasy": false,
+   "question": "Esmagar crânio é FÁCIL! Não é CIÊNCIA DE FOGUETE! Não é como área estudada por... é... aghhh...",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Anatomia do Ouvido",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Ai, minha córnea!"
+    },
+    {
+     "correct": true,
+     "text": "Não, minha cóclea não!"
+    },
+    {
+     "correct": false,
+     "text": "Ui, minha clavícula!"
+    },
+    {
+     "correct": false,
+     "text": "Ai, meu cóccix!"
+    }
+   ],
+   "clue": "A córnea fica no olho",
+   "id": "113891",
+   "isEasy": false,
+   "question": "RAAAAR. EU grita tão alto que destrói parte do SEU OUVIDO que deixa você ESCUTAR!",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Origem dos Bichos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Originalmente, do JAPÃO"
+    },
+    {
+     "correct": false,
+     "text": "Começaram na ÍNDIA"
+    },
+    {
+     "correct": true,
+     "text": "Foram criados na CHINA"
+    },
+    {
+     "correct": false,
+     "text": "Acho que em algum lugar do CARIBE?"
+    }
+   ],
+   "clue": "O primeiro registro é da Dinastia Song",
+   "id": "113978",
+   "isEasy": false,
+   "question": "EU quer peixinho dourado! Mas não tem peixe DOURADO no tesouro? DE ONDE VEM PEIXINHO DOURADO?!?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Mídia Assustadora",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]It: A Coisa[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "[i]Calafrio[/i]?"
+    },
+    {
+     "correct": false,
+     "text": "[i]Stranger Things[/i]?"
+    },
+    {
+     "correct": true,
+     "text": "[i]Ghostbusters: Mais Além[/i]?"
+    }
+   ],
+   "clue": "É o 4º filme",
+   "id": "114161",
+   "isEasy": false,
+   "question": "EU odeia COISA ASSUSTADORA. EU OK com FINN WOLFHARD. Onde EU vê FINN lutar com COISA ASSUSTADORA em OKLAHOMA?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Classificação Psicológica",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Sim, você é NATURALISTA"
+    },
+    {
+     "correct": false,
+     "text": "Você é mesmo MUSICAL"
+    },
+    {
+     "correct": true,
+     "text": "Sinto que você é COSMOLÓGICO"
+    },
+    {
+     "correct": false,
+     "text": "Você é muito LÓGICO-MATEMÁTICO"
+    }
+   ],
+   "clue": "Isso é um Cosmo-NÃO",
+   "id": "114162",
+   "isEasy": false,
+   "question": "EU não muito LINGUÍSTICO, mas EU ESPERTO. EU tem todas as outras INTELIGÊNCIAS do Howard Gardner... menos essa FALSA!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Videoclipes",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Come no Tim Hortons"
+    },
+    {
+     "correct": true,
+     "text": "Dirige uma Zamboni"
+    },
+    {
+     "correct": false,
+     "text": "Joga molho na batata frita"
+    },
+    {
+     "correct": false,
+     "text": "Se veste de Wolverine"
+    }
+   ],
+   "clue": "Não é poutine nem Wolverine!",
+   "id": "114163",
+   "isEasy": false,
+   "question": "OGRO ODEIA ESTEREÓTIPO!!! ...Mas EU sabia que Tate McRae era canadense, porque no clipe de “Greedy” ela...",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Geologia é Rocha",
+   "choices": [
+    {
+     "correct": false,
+     "text": "MÁRMORE não se mexe!"
+    },
+    {
+     "correct": true,
+     "text": "CALCÁRIO não se mexe!"
+    },
+    {
+     "correct": false,
+     "text": "GRANITO não se mexe!"
+    },
+    {
+     "correct": false,
+     "text": "OBSIDIANA não se mexe!"
+    }
+   ],
+   "clue": "É o que lembra o cálcio",
+   "id": "114164",
+   "isEasy": false,
+   "question": "Se EU não monta meu Burro, EU fica SEDENTÁRIO! Não SEDIMENTAR! Essa ROCHA é SEDIMENTAR!!! (E sedentária, EU acha.)",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Fantasmas de Desenho",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Um [i]Kim Possible[/i] arrepiante"
+    },
+    {
+     "correct": false,
+     "text": "Um [i]Jovens Titãs[/i] aterrorizante"
+    },
+    {
+     "correct": true,
+     "text": "Um [i]Bob Esponja Calça Quadrada[/i] assustador"
+    },
+    {
+     "correct": false,
+     "text": "Um [i]Os Padrinhos Mágicos[/i] apavorante"
+    }
+   ],
+   "clue": "O Holandês Voador navega no mar... quem mora no fundo do mar?",
+   "id": "114173",
+   "isEasy": false,
+   "question": "EU VÊ FANTASMA! Um FANTASMA verde chamado HOLANDÊS VOADOR! O que EU tava ASSISTINDO?!?!",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Geografia dos Continentes",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Hã... ÁSIA"
+    },
+    {
+     "correct": false,
+     "text": "Acho que... EUROPA"
+    },
+    {
+     "correct": false,
+     "text": "Quase toda na EUROPA, mas um pouco na ÁSIA"
+    },
+    {
+     "correct": true,
+     "text": "Quase toda na ÁSIA, mas um pouco na EUROPA"
+    }
+   ],
+   "clue": "Pouco mais de 3/4 dela fica na Ásia",
+   "id": "114174",
+   "isEasy": false,
+   "question": "ONDE FICA RÚSSIA?!??! RESPONDE EU?!?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Participações Históricas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Napoleão Bonaparte"
+    },
+    {
+     "correct": false,
+     "text": "Maria, Rainha da Escócia"
+    },
+    {
+     "correct": false,
+     "text": "Vladimir Lênin"
+    },
+    {
+     "correct": false,
+     "text": "Jack, o Estripador"
+    }
+   ],
+   "clue": "A resposta não é complexa... mas tem um complexo.",
+   "id": "114176",
+   "isEasy": false,
+   "question": "Peraí! MINIONS não é de verdade! Mas eles servem PESSOA DE VERDADE?!?! Qual pessoa de verdade eles servem no filme [i]Minions[/i]?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Autores Prolíficos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Agatha Christie"
+    },
+    {
+     "correct": true,
+     "text": "Isaac Asimov"
+    },
+    {
+     "correct": false,
+     "text": "Toni Morrison"
+    },
+    {
+     "correct": false,
+     "text": "Michael Crichton"
+    }
+   ],
+   "clue": "É um dos autores de ficção científica",
+   "id": "114178",
+   "isEasy": false,
+   "question": "EU lê muito! EU leu MAIS LIVROS!!! Mas qual dessas pessoas ESCREVEU MAIS LIVROS?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Fatos de Coruja",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Tá montando um ninho"
+    },
+    {
+     "correct": false,
+     "text": "Tá botando vários ovos"
+    },
+    {
+     "correct": false,
+     "text": "Tá caçando de dia"
+    },
+    {
+     "correct": true,
+     "text": "Tá aquecendo os filhotes com as penas"
+    }
+   ],
+   "clue": "Se pensou no ninho, tá esfriando; vai pro outro lado.",
+   "id": "114191",
+   "isEasy": false,
+   "question": "Quando EU fica CHOCADO, EU tá ASSUSTADO! Mas quando meu VIZINHO — QUE É CORUJA — fica CHOCANDO, o que ele tá FAZENDO?!?!?",
+   "theme": "FOREST"
+  }
+ ]
+}

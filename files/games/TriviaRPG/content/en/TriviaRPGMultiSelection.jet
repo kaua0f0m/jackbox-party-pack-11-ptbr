@@ -1,0 +1,3172 @@
+{
+ "content": [
+  {
+   "category": "Livros do King",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]As Ruínas[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]The Summer People[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]À Espera de um Milagre[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]O Dia das Trífides[/i]"
+    }
+   ],
+   "clue": "Arruína a sequência dele",
+   "id": "107966",
+   "isEasy": false,
+   "question": "Quais dois livros têm plantas que comem gente?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Maravilhas da Vida Real",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Incêndios"
+    },
+    {
+     "correct": true,
+     "text": "Terremotos"
+    },
+    {
+     "correct": false,
+     "text": "Tempestades"
+    },
+    {
+     "correct": false,
+     "text": "Guerras"
+    }
+   ],
+   "clue": "Seus abates antes eram quentes, agora estão tremidos",
+   "id": "109328",
+   "isEasy": false,
+   "question": "*Crunch**Crunch*.... Quais foram as duas coisas que destruíram a maioria das Sete Maravilhas do Mundo?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Metalurgia",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Cobre"
+    },
+    {
+     "correct": false,
+     "text": "Ferro"
+    },
+    {
+     "correct": false,
+     "text": "Ouro"
+    },
+    {
+     "correct": true,
+     "text": "Estanho"
+    }
+   ],
+   "clue": "Copos costumam ser feitos com esses dois metais",
+   "id": "109673",
+   "isEasy": false,
+   "question": "Minhas panelas de bronze são uma liga feita principalmente de quais dois metais?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Coisas do Espaço",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Mercúrio"
+    },
+    {
+     "correct": true,
+     "text": "Vênus"
+    },
+    {
+     "correct": false,
+     "text": "Marte"
+    },
+    {
+     "correct": false,
+     "text": "Saturno"
+    }
+   ],
+   "clue": "Metal líquido e lâmina de barbear",
+   "id": "109674",
+   "isEasy": false,
+   "question": "Quais dois planetas NÃO têm luas?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Teste da Natureza",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Egito"
+    },
+    {
+     "correct": true,
+     "text": "Os Estados Unidos"
+    },
+    {
+     "correct": false,
+     "text": "Austrália"
+    },
+    {
+     "correct": true,
+     "text": "China"
+    }
+   ],
+   "clue": "Os outros dois têm crocodilos",
+   "id": "109871",
+   "isEasy": false,
+   "question": "Os aligátores só são nativos de quais dois países?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Reality Shows",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]A Fazenda[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Big Brother Brasil[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]No Limite[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]The Voice Brasil[/i]"
+    }
+   ],
+   "clue": "Os dois que terminam com “Brasil”",
+   "countrySpecific": true,
+   "id": "109872",
+   "isEasy": false,
+   "question": "Tiago Leifert foi o apresentador titular de quais dois reality shows?",
+   "theme": "CEMETERY",
+   "x": true
+  },
+  {
+   "category": "Brasão de Armas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Coala"
+    },
+    {
+     "correct": true,
+     "text": "Canguru"
+    },
+    {
+     "correct": true,
+     "text": "Emu"
+    },
+    {
+     "correct": false,
+     "text": "Equidna"
+    }
+   ],
+   "clue": "Os dois rimam com “Scooby-Doo”",
+   "id": "109873",
+   "isEasy": false,
+   "question": "O brasão de armas da Austrália tem um escudo segurado por quais dois animais?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Cinema dos Anos 2000",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Shrek 2[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]X-Men 2[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]+Velozes +Furiosos[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Homem-Aranha 2[/i]"
+    }
+   ],
+   "clue": "Um ogro e um aracnídeo entram num cinema...",
+   "id": "109874",
+   "isEasy": false,
+   "question": "Quais dois dos filmes abaixo foram lançados em 2004?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Mixologia",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Gim"
+    },
+    {
+     "correct": true,
+     "text": "Drambuie"
+    },
+    {
+     "correct": false,
+     "text": "Amaro"
+    },
+    {
+     "correct": true,
+     "text": "Uísque escocês"
+    }
+   ],
+   "clue": "Tudo coisa de escocês",
+   "id": "109875",
+   "isEasy": false,
+   "question": "Quais são os dois ingredientes de um Rusty Nail?",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Clientes de Cerveja",
+   "choices": [
+    {
+     "correct": true,
+     "text": "O Reino Unido"
+    },
+    {
+     "correct": false,
+     "text": "Irlanda"
+    },
+    {
+     "correct": true,
+     "text": "Nigéria"
+    },
+    {
+     "correct": false,
+     "text": "Os Estados Unidos"
+    }
+   ],
+   "clue": "Não são os que você pensa... bom, um deles é",
+   "id": "109876",
+   "isEasy": false,
+   "question": "Quais duas nações são as maiores consumidoras da cerveja stout Guinness?",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Geografia do Sul",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Austrália Meridional"
+    },
+    {
+     "correct": true,
+     "text": "Austrália Ocidental"
+    },
+    {
+     "correct": false,
+     "text": "Nova Gales do Sul"
+    },
+    {
+     "correct": true,
+     "text": "Vitória"
+    }
+   ],
+   "clue": "É meio irônico... de um jeito ocidental",
+   "id": "109933",
+   "isEasy": false,
+   "question": "Quais estados australianos NÃO fazem fronteira com Queensland?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "MORTOS-VIVOS",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Terror a Bordo[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Fome Animal[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Gritos Mortais[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Terra dos Mortos[/i]"
+    }
+   ],
+   "clue": "Pouse na Terra e sinta Fome",
+   "id": "110092",
+   "isEasy": false,
+   "question": "Quais dois destes filmes têm zumbis?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "BUGIGANGAS",
+   "choices": [
+    {
+     "correct": false,
+     "text": "iPod"
+    },
+    {
+     "correct": false,
+     "text": "Xbox"
+    },
+    {
+     "correct": true,
+     "text": "Tamagotchi"
+    },
+    {
+     "correct": true,
+     "text": "Furby"
+    }
+   ],
+   "clue": "Um bichinho virtual e um bichinho tagarela",
+   "id": "110094",
+   "isEasy": false,
+   "question": "Quais dois produtos foram criados antes do ano 2000?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "A FORJA",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Aço"
+    },
+    {
+     "correct": false,
+     "text": "Ferro"
+    },
+    {
+     "correct": false,
+     "text": "Chumbo"
+    },
+    {
+     "correct": true,
+     "text": "Bronze"
+    }
+   ],
+   "clue": "Roube a medalha de terceiro lugar",
+   "id": "110095",
+   "isEasy": false,
+   "question": "*Munch*.... Quais destes dois petiscos crocantes são ligas metálicas?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Doenças Comuns",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Raiva"
+    },
+    {
+     "correct": false,
+     "text": "Amigdalite bacteriana"
+    },
+    {
+     "correct": true,
+     "text": "Catapora"
+    },
+    {
+     "correct": false,
+     "text": "Pé de atleta"
+    }
+   ],
+   "clue": "As que têm parte do corpo no nome estão erradas.",
+   "id": "110096",
+   "isEasy": false,
+   "question": "Quais duas destas doenças são causadas por vírus?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Bardos Clássicos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "“Time”"
+    },
+    {
+     "correct": true,
+     "text": "“Money”"
+    },
+    {
+     "correct": false,
+     "text": "“Death”"
+    },
+    {
+     "correct": false,
+     "text": "“Happiness”"
+    }
+   ],
+   "clue": "Música 1 = Música 2",
+   "id": "110097",
+   "isEasy": false,
+   "question": "Escolha as duas músicas do [i]The Dark Side of the Moon[/i], do Pink Floyd.",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Mortes em Desenhos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Gaston em [i]A Bela e a Fera[/i]"
+    },
+    {
+     "correct": false,
+     "text": "Scar em [i]O Rei Leão[/i]"
+    },
+    {
+     "correct": false,
+     "text": "Síndrome em [i]Os Incríveis[/i]"
+    },
+    {
+     "correct": true,
+     "text": "Muntz em [i]Up: Altas Aventuras[/i]"
+    }
+   ],
+   "clue": "Ninguém despenca igual ao Gaston!",
+   "id": "110113",
+   "isEasy": false,
+   "question": "Quais dois vilões morrem caindo de uma altura?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Música de Cinema",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Superman: O Filme[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]O Exterminador do Futuro[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]De Volta para o Futuro[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Star Wars: O Despertar da Força[/i]"
+    }
+   ],
+   "clue": "Ele é um Super Star",
+   "id": "110116",
+   "isEasy": false,
+   "question": "Selecione os dois filmes com trilha de John Williams.",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "MONTANHAS VULCÂNICAS",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Monte Everest"
+    },
+    {
+     "correct": false,
+     "text": "Monte Olimpo"
+    },
+    {
+     "correct": true,
+     "text": "Monte Fuji"
+    },
+    {
+     "correct": true,
+     "text": "Monte Kilimanjaro"
+    }
+   ],
+   "clue": "Os deuses gregos nunca tiveram problema com vulcões",
+   "id": "111657",
+   "isEasy": false,
+   "question": "Quais duas destas montanhas também são vulcões?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Períodos Pré-Históricos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Jurássico"
+    },
+    {
+     "correct": false,
+     "text": "Cenozoico"
+    },
+    {
+     "correct": true,
+     "text": "Triássico"
+    },
+    {
+     "correct": false,
+     "text": "Paleozoico"
+    }
+   ],
+   "clue": "Jura que é seu primeiro instinto? Tria certeza?",
+   "id": "111662",
+   "isEasy": false,
+   "question": "Em quais duas eras você poderia ter feito carinho (ou comido) um dinossauro?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Cultura da Academia",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Seu quadríceps"
+    },
+    {
+     "correct": false,
+     "text": "Seu dorsal"
+    },
+    {
+     "correct": false,
+     "text": "Seu deltoide"
+    },
+    {
+     "correct": true,
+     "text": "Seu posterior de coxa"
+    }
+   ],
+   "clue": "Um tem quatro cabeças na frente da coxa, o outro fica atrás dela",
+   "id": "111663",
+   "isEasy": false,
+   "question": "Quais dois músculos você treina no dia de perna?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Filmes de Terror",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Não falar palavrão"
+    },
+    {
+     "correct": true,
+     "text": "Não beber"
+    },
+    {
+     "correct": true,
+     "text": "Não transar"
+    },
+    {
+     "correct": false,
+     "text": "Achar que o assassino não está morto"
+    }
+   ],
+   "clue": "Celibatário E sóbrio?!",
+   "id": "111665",
+   "isEasy": false,
+   "question": "Selecione as duas regras para sobreviver a um filme de terror em [i]Pânico[/i].",
+   "theme": "CEMETERY",
+   "x": true
+  },
+  {
+   "category": "Figuras Famosas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Tutancâmon"
+    },
+    {
+     "correct": true,
+     "text": "Joana d’Arc"
+    },
+    {
+     "correct": false,
+     "text": "Rainha Elizabeth I"
+    },
+    {
+     "correct": false,
+     "text": "Wolfgang Amadeus Mozart"
+    }
+   ],
+   "clue": "O menino rei e a menina guerreira",
+   "id": "111666",
+   "isEasy": false,
+   "question": "Escolha as duas figuras históricas que não chegaram aos 30.",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Gibis Modernos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Cebolinha Moço[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Cascão Jovem[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Turma da Mônica Jovem[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Chico Bento Moço[/i]"
+    }
+   ],
+   "clue": "Um é da turma toda; o outro, só do caipira.",
+   "countrySpecific": true,
+   "id": "111686",
+   "isEasy": false,
+   "question": "Quais são as duas séries derivadas de [i]Turma da Mônica[/i] que mostram os personagens crescidos?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "FATOS DE ARACNÍDEOS",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Aranha-saltadora"
+    },
+    {
+     "correct": false,
+     "text": "Tarântula"
+    },
+    {
+     "correct": true,
+     "text": "Aranha-lobo"
+    },
+    {
+     "correct": false,
+     "text": "Viúva-negra"
+    }
+   ],
+   "clue": "Ocupadas demais pulando e uivando, talvez?",
+   "id": "111687",
+   "isEasy": false,
+   "question": "Quais aranhas não fazem teias?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "CALENDÁRIO DO ZODÍACO",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Dia de Natal"
+    },
+    {
+     "correct": false,
+     "text": "Dia dos Namorados"
+    },
+    {
+     "correct": false,
+     "text": "Dia da Marmota"
+    },
+    {
+     "correct": true,
+     "text": "Dia de Ano-Novo"
+    }
+   ],
+   "clue": "A temporada de Capricórnio termina em 19 de janeiro.",
+   "id": "111688",
+   "isEasy": false,
+   "question": "Quais datas caem bem no meio da “temporada de Capricórnio”?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "PERSONAGENS DE LIVROS",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Condessa Begar"
+    },
+    {
+     "correct": true,
+     "text": "Esmé Squalor"
+    },
+    {
+     "correct": true,
+     "text": "Sr. Poe"
+    },
+    {
+     "correct": false,
+     "text": "Dr. Dalí"
+    }
+   ],
+   "clue": "O poeta sim, o artista não",
+   "id": "111689",
+   "isEasy": false,
+   "question": "Quais são dois nomes de personagens de [i]Desventuras em Série[/i]?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Legados do Esporte",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Internacional"
+    },
+    {
+     "correct": false,
+     "text": "Fluminense"
+    },
+    {
+     "correct": true,
+     "text": "Santos"
+    },
+    {
+     "correct": true,
+     "text": "Cruzeiro"
+    }
+   ],
+   "clue": "Um tinha o Rei; o outro, a Raposa.",
+   "countrySpecific": true,
+   "id": "111750",
+   "isEasy": false,
+   "question": "Escolha os dois clubes que ganharam a Libertadores antes de 1980.",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Fatos de Aracnídeos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Aranha-marrom-reclusa"
+    },
+    {
+     "correct": true,
+     "text": "Viúva-de-dorso-vermelho"
+    },
+    {
+     "correct": false,
+     "text": "Ponta-laranja"
+    },
+    {
+     "correct": false,
+     "text": "Almirante-branco"
+    }
+   ],
+   "clue": "Talvez um marrom meio avermelhado?",
+   "id": "111751",
+   "isEasy": false,
+   "question": "Quais duas destas são aranhas venenosas de verdade?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Medidas Marinhas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Peixe-lua"
+    },
+    {
+     "correct": false,
+     "text": "Linguado-de-verão"
+    },
+    {
+     "correct": true,
+     "text": "Esturjão-beluga"
+    },
+    {
+     "correct": false,
+     "text": "Tubarão-gato-leopardo"
+    }
+   ],
+   "clue": "Um mora na lua, o outro dá caviar.",
+   "id": "111752",
+   "isEasy": false,
+   "question": "Quais dois peixes são maiores (mais compridos/pesados/nutritivos) que você?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Blaxploitation",
+   "choices": [
+    {
+     "correct": false,
+     "text": "“O detetive das ruas atrás da verdade”"
+    },
+    {
+     "correct": true,
+     "text": "“O gato que não amarela”"
+    },
+    {
+     "correct": false,
+     "text": "“Esse brutamontes não teme pivete”"
+    },
+    {
+     "correct": true,
+     "text": "“Ele é um homem complicado”"
+    }
+   ],
+   "clue": "Ele é gato e é homem.",
+   "id": "111757",
+   "isEasy": false,
+   "question": "Quais são duas formas como Shaft é descrito na “Theme From Shaft”, vencedora do Oscar?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Problemas de Protagonista",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Bravura Indômita[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Mad Max[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Menina de Ouro[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Como Treinar o Seu Dragão[/i]"
+    }
+   ],
+   "clue": "Bravura e dragões: que dupla",
+   "id": "111823",
+   "isEasy": false,
+   "question": "Selecione os dois filmes em que o jovem protagonista perde um membro.",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Pseudociência",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Criptônio"
+    },
+    {
+     "correct": false,
+     "text": "Adamantium"
+    },
+    {
+     "correct": false,
+     "text": "Vibranium"
+    },
+    {
+     "correct": true,
+     "text": "Einstênio"
+    }
+   ],
+   "clue": "Um dos reais parece coisa do Super-Homem, mas o nome só significa “escondido” em grego",
+   "id": "111825",
+   "isEasy": false,
+   "question": "Quais dois elementos são reais? (Eu sei, já comi os dois)",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Poetisas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "“Porque eu não pude parar para a Morte”"
+    },
+    {
+     "correct": false,
+     "text": "“Vamos Fingir que Isso Nunca Aconteceu”"
+    },
+    {
+     "correct": false,
+     "text": "“O Último Unicórnio Negro”"
+    },
+    {
+     "correct": true,
+     "text": "“Não sou Ninguém! Quem é você?”"
+    }
+   ],
+   "clue": "Não pare para ninguém!",
+   "id": "111845",
+   "isEasy": false,
+   "question": "Escolha os dois títulos de poemas de Emily Dickinson.",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Pais Fundadores",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Para-raios"
+    },
+    {
+     "correct": true,
+     "text": "Nadadeiras de natação"
+    },
+    {
+     "correct": false,
+     "text": "Harmônica"
+    },
+    {
+     "correct": false,
+     "text": "Sífilis"
+    }
+   ],
+   "clue": "Ninguém “inventou” a sífilis, e se inventou, foi uma péssima ideia.",
+   "id": "111859",
+   "isEasy": false,
+   "question": "Quais duas invenções são atribuídas a Ben Franklin, fã da culinária francesa?",
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "category": "Lemas Nacionais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Igualdade"
+    },
+    {
+     "correct": false,
+     "text": "Democracia"
+    },
+    {
+     "correct": false,
+     "text": "Integridade"
+    },
+    {
+     "correct": true,
+     "text": "Fraternidade"
+    }
+   ],
+   "clue": "Uma das respostas certas lembra as “fraternidades” das faculdades americanas, não a vida francesa.",
+   "id": "111861",
+   "isEasy": false,
+   "question": "Quais duas palavras estão no lema nacional da França? Terra natal do croissant! Hmm!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Jogada Dupla",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Michael Jordan"
+    },
+    {
+     "correct": false,
+     "text": "Pelé"
+    },
+    {
+     "correct": true,
+     "text": "Anderson Silva"
+    },
+    {
+     "correct": false,
+     "text": "Guga"
+    }
+   ],
+   "clue": "Um jogou pelos Bulls; o outro lutou no UFC e no boxe",
+   "countrySpecific": true,
+   "id": "111862",
+   "isEasy": false,
+   "question": "Quais dois atletas foram profissionais em dois esportes diferentes?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Territórios Canadenses",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Glosette"
+    },
+    {
+     "correct": true,
+     "text": "Yukon"
+    },
+    {
+     "correct": true,
+     "text": "Nunavut"
+    },
+    {
+     "correct": false,
+     "text": "Território da Baía de Jervis"
+    }
+   ],
+   "clue": "Repare: as certas têm “u”",
+   "countrySpecific": false,
+   "id": "111873",
+   "isEasy": false,
+   "question": "Quais dois territórios são territórios canadenses?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Fabricantes de Doces",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Sonho de Valsa"
+    },
+    {
+     "correct": true,
+     "text": "Ouro Branco"
+    },
+    {
+     "correct": false,
+     "text": "Kit Kat"
+    },
+    {
+     "correct": false,
+     "text": "Prestígio"
+    }
+   ],
+   "clue": "Um deles dança valsa; o outro vale ouro",
+   "id": "111874",
+   "isEasy": false,
+   "question": "Quais dois tipos de chocolate.....hmmm chocolate.... são da Lacta?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Papéis do Chalamet",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Paul Atreides"
+    },
+    {
+     "correct": false,
+     "text": "Abacus Crunch"
+    },
+    {
+     "correct": true,
+     "text": "Theodore “Laurie” Laurence"
+    },
+    {
+     "correct": false,
+     "text": "Duncan Idaho"
+    }
+   ],
+   "clue": "Não é hora de mastigar o “crunch”",
+   "id": "111875",
+   "isEasy": false,
+   "question": "Quais dois nomes são de personagens que Timothée Chalamet já interpretou?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Números Musicais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "The Black Keys"
+    },
+    {
+     "correct": false,
+     "text": "Imagine Dragons"
+    },
+    {
+     "correct": false,
+     "text": "Florence + the Machine"
+    },
+    {
+     "correct": true,
+     "text": "Silk Sonic"
+    }
+   ],
+   "clue": "“The Machine” é mais de uma pessoa",
+   "id": "111876",
+   "isEasy": false,
+   "question": "Quais duas bandas são duplas?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Personagens Literários",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Irene Adler"
+    },
+    {
+     "correct": false,
+     "text": "Lady Rose MacClare"
+    },
+    {
+     "correct": false,
+     "text": "Henry Talbot"
+    },
+    {
+     "correct": true,
+     "text": "James Moriarty"
+    }
+   ],
+   "clue": "Fuja da resposta com espinhos",
+   "id": "111877",
+   "isEasy": false,
+   "question": "Quais dois destes são personagens de [i]Sherlock Holmes[/i]?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Bocas de Animais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Ornitorrinco"
+    },
+    {
+     "correct": false,
+     "text": "Porco-da-terra"
+    },
+    {
+     "correct": true,
+     "text": "Tamanduá"
+    },
+    {
+     "correct": false,
+     "text": "Sonic, o Ouriço"
+    }
+   ],
+   "clue": "Um tem bico de pato, o outro só come formiga",
+   "id": "111899",
+   "isEasy": false,
+   "question": "Escolha os dois animais que NÃO têm dentes.",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Música de Fundo",
+   "choices": [
+    {
+     "correct": false,
+     "text": "“Into You”, de Ariana Grande"
+    },
+    {
+     "correct": false,
+     "text": "“Rolling in the Deep”, de Adele"
+    },
+    {
+     "correct": true,
+     "text": "“The Edge of Glory”, de Lady Gaga"
+    },
+    {
+     "correct": true,
+     "text": "“Last Friday Night”, de Katy Perry"
+    }
+   ],
+   "clue": "Que noite gloriosa!",
+   "id": "111915",
+   "isEasy": false,
+   "question": "Quais duas músicas pop têm um solo de saxofone delicioso?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "O Fundo da Arte",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Uma ponte"
+    },
+    {
+     "correct": true,
+     "text": "Um lago"
+    },
+    {
+     "correct": false,
+     "text": "Um livro"
+    },
+    {
+     "correct": false,
+     "text": "Um pássaro"
+    }
+   ],
+   "clue": "Não muito longe da [i]Mona Lisa[/i] fica a “Pont des Arts”, um exemplo famoso de uma das respostas certas.",
+   "id": "111927",
+   "isEasy": false,
+   "question": "Além de uma moça meio que sorrindo, quais duas coisas dá para ver no quadro [i]Mona Lisa[/i]?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Matemática Básica",
+   "choices": [
+    {
+     "correct": true,
+     "text": "5(5/-5) ="
+    },
+    {
+     "correct": false,
+     "text": "-1(10/-2) ="
+    },
+    {
+     "correct": true,
+     "text": "-1(10 - 5) ="
+    },
+    {
+     "correct": false,
+     "text": "2(5 -10) +15 ="
+    }
+   ],
+   "clue": "Se tem um “2”... está errada.",
+   "id": "111929",
+   "isEasy": false,
+   "question": "Quais duas equações têm “-5” como resultado?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Cores Chiques",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Turqueza"
+    },
+    {
+     "correct": true,
+     "text": "Cerúleo"
+    },
+    {
+     "correct": false,
+     "text": "Bordôu"
+    },
+    {
+     "correct": true,
+     "text": "Malva"
+    }
+   ],
+   "clue": "Avisa a Malvina que acabou a tinta da inpressora",
+   "id": "111973",
+   "isEasy": false,
+   "question": "Quais duas cores estão escritas corretamente?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Adaptações Musicais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]A Morte Lhe Cai Bem[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Jovens Bruxas[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Ghost: Do Outro Lado da Vida[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Da Magia à Sedução[/i]"
+    }
+   ],
+   "clue": "Eles encontraram uma vida após a morte nos palcos",
+   "id": "111981",
+   "isEasy": false,
+   "question": "Até 2025, quais dois filmes assustadores dos anos 90 viraram musicais da Broadway?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Passos de Dança",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Hip step"
+    },
+    {
+     "correct": true,
+     "text": "Ball change"
+    },
+    {
+     "correct": true,
+     "text": "Cramp roll"
+    },
+    {
+     "correct": false,
+     "text": "Thrust pound"
+    }
+   ],
+   "clue": "Sabia que “balls” (bolas) podem “roll” (rolar)?",
+   "id": "111984",
+   "isEasy": false,
+   "question": "Escolha os dois passos reais de sapateado... que eu com certeza sei fazer!",
+   "theme": "CEMETERY",
+   "x": true
+  },
+  {
+   "category": "Biologia Romântica",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Átrio direito"
+    },
+    {
+     "correct": false,
+     "text": "Medial direito"
+    },
+    {
+     "correct": false,
+     "text": "Cátaro esquerdo"
+    },
+    {
+     "correct": true,
+     "text": "Ventrículo esquerdo"
+    }
+   ],
+   "clue": "Às vezes você só precisa desabafar... ventilar",
+   "id": "111986",
+   "isEasy": false,
+   "question": "Se você ama este jogo de todo o coração, ele inclui quais dois destes?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Ciência do Tempero",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Sódio"
+    },
+    {
+     "correct": false,
+     "text": "Carbono"
+    },
+    {
+     "correct": false,
+     "text": "Enxofre"
+    },
+    {
+     "correct": true,
+     "text": "Cloro"
+    }
+   ],
+   "clue": "Um descongela estradas, o outro desinfeta piscinas",
+   "id": "111988",
+   "isEasy": false,
+   "question": "O sal de cozinha, também conhecido como o sal que vou salpicar em você, é feito de quais dois elementos?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Jogos de Azar",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Ludo"
+    },
+    {
+     "correct": true,
+     "text": "Jogo da Vida"
+    },
+    {
+     "correct": true,
+     "text": "Sorry!"
+    },
+    {
+     "correct": false,
+     "text": "Gamão"
+    }
+   ],
+   "clue": "Um é a vida; o outro, uma música do Justin Bieber",
+   "id": "112001",
+   "isEasy": false,
+   "question": "Eu comi todos os dados... então quais destes jogos ainda dá para jogar, já que não precisam de dado?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Locais Históricos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Descoberta da penicilina"
+    },
+    {
+     "correct": true,
+     "text": "O Dia D"
+    },
+    {
+     "correct": false,
+     "text": "A queda do Hindenburg"
+    },
+    {
+     "correct": false,
+     "text": "Nascimento de George Washington"
+    }
+   ],
+   "clue": "D de descoberta",
+   "id": "112002",
+   "isEasy": false,
+   "question": "Quais dois acontecimentos históricos aconteceram na Europa?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Produtos Batizados",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Saxofone"
+    },
+    {
+     "correct": true,
+     "text": "Sistema Braille"
+    },
+    {
+     "correct": false,
+     "text": "Chocolate Snickers"
+    },
+    {
+     "correct": false,
+     "text": "Biscoito Maria"
+    }
+   ],
+   "clue": "Um você toca com a boca, o outro lê com os dedos",
+   "id": "112008",
+   "isEasy": false,
+   "question": "Escolha as duas invenções que levam o nome de quem as criou.",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Comportamento Astronômico",
+   "choices": [
+    {
+     "correct": true,
+     "text": "A força gravitacional"
+    },
+    {
+     "correct": false,
+     "text": "A Força de Aceleração"
+    },
+    {
+     "correct": false,
+     "text": "A força do calor"
+    },
+    {
+     "correct": true,
+     "text": "A força eletromagnética"
+    }
+   ],
+   "clue": "Elas puxam coisas para baixo e atraem outras coisas",
+   "id": "112009",
+   "isEasy": false,
+   "question": "Quais são duas das forças fundamentais do universo? (Ou: por que as coisas fazem o que fazem?)",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Matemática no Cinema",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]A Prova[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Uma Mente Brilhante[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Estrelas Além do Tempo[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Cubo[/i]"
+    }
+   ],
+   "clue": "Uma mente brilhante enxerga além do tempo",
+   "id": "112012",
+   "isEasy": false,
+   "question": "Quais dois filmes são sobre matemáticos reais?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Chris Nada Famosos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "John Legend"
+    },
+    {
+     "correct": true,
+     "text": "Frank Ocean"
+    },
+    {
+     "correct": true,
+     "text": "Ludacris"
+    },
+    {
+     "correct": false,
+     "text": "Drake"
+    }
+   ],
+   "clue": "Sendo franco, não é o Drake.",
+   "id": "112172",
+   "isEasy": false,
+   "question": "Duas destas pessoas se chamam Christopher de verdade. Coma-as! Quer dizer... identifique-as!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Agenda Dupla",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Orgulho e Preconceito[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Guerra e Paz[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Franny e Zooey[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Razão e Sensibilidade[/i]"
+    }
+   ],
+   "clue": "A autora é Jane Austen",
+   "id": "112191",
+   "isEasy": false,
+   "question": "Quais dois livros são do mesmo autor?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Bandeiras do Mundo",
+   "choices": [
+    {
+     "correct": true,
+     "text": "México"
+    },
+    {
+     "correct": false,
+     "text": "Uganda"
+    },
+    {
+     "correct": true,
+     "text": "Egito"
+    },
+    {
+     "correct": false,
+     "text": "Espanha"
+    }
+   ],
+   "clue": "A bandeira da Espanha tem um leão, não uma águia.",
+   "id": "112261",
+   "isEasy": false,
+   "question": "Quais dois países têm uma deliciosa águia na bandeira?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Peças a Dois",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Os Últimos Cinco Anos[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Esperando Godot[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]A Última Grande Lição[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Quem Tem Medo de Virginia Woolf?[/i]"
+    }
+   ],
+   "clue": "Os papéis com falas em [i]Virginia Woolf[/i] incluem George, Martha, Nick e Honey",
+   "id": "112264",
+   "isEasy": false,
+   "question": "Quais duas peças têm só dois personagens?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "ATORES DE TERROR",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Jogos Mortais[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Jogos Mortais 2[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Jogos Mortais 5[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Jogos Mortais: O Final[/i]"
+    }
+   ],
+   "clue": "Uma vez em 2004, outra em 2010",
+   "id": "112315",
+   "isEasy": false,
+   "question": "Em quais filmes de [i]Jogos Mortais[/i] aparece Cary Elwes, ator de [i]A Princesa Prometida[/i]?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "A Conversa",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Ictiólogo"
+    },
+    {
+     "correct": true,
+     "text": "Melitólogo"
+    },
+    {
+     "correct": true,
+     "text": "Ornitólogo"
+    },
+    {
+     "correct": false,
+     "text": "Dendrólogo"
+    }
+   ],
+   "clue": "Dendrólogos estudam árvores, não abelhas.",
+   "id": "112316",
+   "isEasy": false,
+   "question": "Se precisarmos de especialistas em “abelhinhas e passarinhos”, quais duas pessoas devemos chamar?",
+   "theme": "FOREST",
+   "x": true
+  },
+  {
+   "category": "Significado dos Nomes",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Dunstan"
+    },
+    {
+     "correct": true,
+     "text": "Pedro"
+    },
+    {
+     "correct": false,
+     "text": "Jason"
+    },
+    {
+     "correct": false,
+     "text": "Dwayne"
+    }
+   ],
+   "clue": "Madeira “petrificada” fica bem paradinha",
+   "id": "112354",
+   "isEasy": false,
+   "question": "Quais dois destes nomes significam “rocha” ou “pedra”?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Passos de Frevo",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Tesoura"
+    },
+    {
+     "correct": false,
+     "text": "Furadeira"
+    },
+    {
+     "correct": false,
+     "text": "Serrote"
+    },
+    {
+     "correct": true,
+     "text": "Parafuso"
+    }
+   ],
+   "clue": "Um corta o ar e o outro gira no próprio eixo — e nenhum veio da caixa de ferramentas!",
+   "countrySpecific": true,
+   "id": "112356",
+   "isEasy": false,
+   "question": "Quais destes dois são passos reais do frevo?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Sempre na Moda",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Sereia"
+    },
+    {
+     "correct": false,
+     "text": "Golfinho"
+    },
+    {
+     "correct": false,
+     "text": "Espuma"
+    },
+    {
+     "correct": true,
+     "text": "Balonê"
+    }
+   ],
+   "clue": "Uma das certas parece meio peixe... e a outra parece um balão!",
+   "id": "112357",
+   "isEasy": false,
+   "question": "Quais destes são dois tipos clássicos de saia?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "HISTÓRIA DOS VENENOS",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Cleópatra"
+    },
+    {
+     "correct": false,
+     "text": "Michelangelo"
+    },
+    {
+     "correct": false,
+     "text": "Chaucer"
+    },
+    {
+     "correct": true,
+     "text": "Sócrates"
+    }
+   ],
+   "clue": "Um nome de 4 sílabas e um de 3 sílabas",
+   "id": "112386",
+   "isEasy": false,
+   "question": "Quais duas pessoas famosas morreram envenenadas muito tempo atrás?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "GEOGRAFIA ANIMAL",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Dromedário"
+    },
+    {
+     "correct": false,
+     "text": "Aligátor"
+    },
+    {
+     "correct": true,
+     "text": "Gazela-dorcas"
+    },
+    {
+     "correct": false,
+     "text": "Marmota"
+    }
+   ],
+   "clue": "O habitat é o Deserto do Saara",
+   "id": "112387",
+   "isEasy": false,
+   "question": "Quais duas espécies dividem o mesmo habitat?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "ESPECIARIAS",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Pimenta-da-jamaica"
+    },
+    {
+     "correct": true,
+     "text": "Garam masala"
+    },
+    {
+     "correct": true,
+     "text": "Chili em pó"
+    },
+    {
+     "correct": false,
+     "text": "Grãos-do-paraíso"
+    }
+   ],
+   "clue": "A pimenta-da-jamaica tem cheiro de mistura, mas é uma frutinha só",
+   "id": "112406",
+   "isEasy": false,
+   "question": "Que picante! Quais destas especiarias são na verdade misturas de várias especiarias?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "CELEBRIDADES",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Alexander Skarsgard"
+    },
+    {
+     "correct": true,
+     "text": "Zoe Kravitz"
+    },
+    {
+     "correct": false,
+     "text": "Padma Lakshmi"
+    },
+    {
+     "correct": false,
+     "text": "Ariana Grande"
+    }
+   ],
+   "clue": "não se preocupe com a Padma",
+   "id": "112407",
+   "isEasy": false,
+   "question": "Quais destes nomes de celebridades estão sem os acentos?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Filmes de Espionagem",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Acerto"
+    },
+    {
+     "correct": false,
+     "text": "Spectre"
+    },
+    {
+     "correct": true,
+     "text": "Fantasma"
+    },
+    {
+     "correct": false,
+     "text": "Sombra"
+    }
+   ],
+   "clue": "O 007 enfrenta a Spectre, não o Ethan Hunt",
+   "id": "112408",
+   "isEasy": false,
+   "question": "Quais palavras estão no título de um dos filmes de [i]Missão: Impossível[/i] do *ARROTO* Tom Cruise?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "ANIMAIS",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Iguana"
+    },
+    {
+     "correct": true,
+     "text": "Polvo"
+    },
+    {
+     "correct": false,
+     "text": "Morcego"
+    },
+    {
+     "correct": true,
+     "text": "Límulo"
+    }
+   ],
+   "clue": "Pense nisso da próxima vez que pedir lula à dorê",
+   "id": "112409",
+   "isEasy": false,
+   "question": "Quais dois animais têm um saboroso sangue AZUL?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "VIDEOGAMES",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]The Legend of Zelda: Breath of the Wild[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Hades[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Astro Bot[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]The Legend of Zelda: Tears of the Kingdom[/i]"
+    }
+   ],
+   "clue": "Só cabe um Zelda",
+   "id": "112410",
+   "isEasy": false,
+   "question": "Quais dois jogos ganharam Jogo do Ano no The Game Awards?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Coadjuvantes",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Sideshow Bob"
+    },
+    {
+     "correct": false,
+     "text": "Disco Stu"
+    },
+    {
+     "correct": false,
+     "text": "Cara da Loja de Quadrinhos"
+    },
+    {
+     "correct": true,
+     "text": "“Gengivas Sangrentas” Murphy"
+    }
+   ],
+   "clue": "Sax e ataques",
+   "id": "112569",
+   "isEasy": false,
+   "question": "Quais dois personagens de [i]Os Simpsons[/i] apareceram na primeira temporada? *Arroto!*",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Bandeiras Diferentonas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Suíça"
+    },
+    {
+     "correct": false,
+     "text": "Irlanda"
+    },
+    {
+     "correct": false,
+     "text": "Dinamarca"
+    },
+    {
+     "correct": true,
+     "text": "Vaticano"
+    }
+   ],
+   "clue": "Uma bandeira tem um sinal de mais; a outra, duas chaves cruzadas",
+   "id": "112598",
+   "isEasy": false,
+   "question": "Quais são os dois únicos países com bandeira quadrada?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Nomes Próprios",
+   "choices": [
+    {
+     "correct": true,
+     "text": "O elemento representado por Na"
+    },
+    {
+     "correct": true,
+     "text": "O primeiro nome verdadeiro do Jay-Z"
+    },
+    {
+     "correct": false,
+     "text": "Uma figura de 12 lados"
+    },
+    {
+     "correct": false,
+     "text": "O sobrenome do autor de [i]Ardil-22[/i]"
+    }
+   ],
+   "clue": "Na é o símbolo químico do sódio",
+   "id": "112888",
+   "isEasy": false,
+   "question": "Quais dois nomes começam com a letra “S”?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Locais de Jogos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Austrália"
+    },
+    {
+     "correct": true,
+     "text": "Itália"
+    },
+    {
+     "correct": false,
+     "text": "México"
+    },
+    {
+     "correct": true,
+     "text": "Japão"
+    }
+   ],
+   "clue": "Nunca teve assassinato lá embaixo",
+   "id": "112987",
+   "isEasy": false,
+   "question": "Até 2025, quais dois países já foram cenário de um jogo de [i]Assassin’s Creed[/i]?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Quadrinhos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Electro"
+    },
+    {
+     "correct": false,
+     "text": "Magneto"
+    },
+    {
+     "correct": true,
+     "text": "Mysterio"
+    },
+    {
+     "correct": false,
+     "text": "Bizarro"
+    }
+   ],
+   "clue": "Não tem mistério",
+   "id": "112988",
+   "isEasy": false,
+   "question": "Quais dois vilões dos quadrinhos fazem parte do Sexteto Sinistro?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Classificação Animal",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Peru"
+    },
+    {
+     "correct": true,
+     "text": "Pato"
+    },
+    {
+     "correct": false,
+     "text": "Emu"
+    },
+    {
+     "correct": true,
+     "text": "Ganso"
+    }
+   ],
+   "clue": "Nada de peru de Natal",
+   "id": "112989",
+   "isEasy": false,
+   "question": "Se eu visse uma seção do cardápio chamada “Anseriformes”, quais duas aves eu encontraria nela?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Frutas Molhadas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Melão-cantalupo"
+    },
+    {
+     "correct": false,
+     "text": "Pera"
+    },
+    {
+     "correct": true,
+     "text": "Morangos"
+    },
+    {
+     "correct": false,
+     "text": "Uvas"
+    }
+   ],
+   "clue": "Use o melão (a cabeça, no caso)",
+   "id": "112990",
+   "isEasy": false,
+   "question": "Quais duas frutas são compostas de pelo menos 90% de água?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Reality Shows",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Rihanna"
+    },
+    {
+     "correct": false,
+     "text": "Vin Diesel"
+    },
+    {
+     "correct": true,
+     "text": "Kate Winslet"
+    },
+    {
+     "correct": true,
+     "text": "Barack Obama"
+    }
+   ],
+   "clue": "O Serviço Secreto, sabe-se lá como, deixou",
+   "countrySpecific": true,
+   "id": "112991",
+   "isEasy": false,
+   "question": "Quais duas celebridades sobreviveram a uma aventura de dois dias na natureza selvagem em [i]Running Wild with Bear Grylls[/i]?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Filhotes de Animais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Tubarão-martelo"
+    },
+    {
+     "correct": false,
+     "text": "Águia-americana"
+    },
+    {
+     "correct": false,
+     "text": "Dourado-do-mar"
+    },
+    {
+     "correct": true,
+     "text": "Dragão-de-komodo"
+    }
+   ],
+   "clue": "Martele bem essa ideia antes de responder",
+   "id": "112992",
+   "isEasy": false,
+   "question": "Quais dois animais conseguem gerar filhotes sem um parceiro macho, por um processo chamado partenogênese?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Cardápios de Fast-Food",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Yakisoba"
+    },
+    {
+     "correct": false,
+     "text": "Pizza"
+    },
+    {
+     "correct": true,
+     "text": "Rolinho primavera"
+    },
+    {
+     "correct": false,
+     "text": "Hambúrguer"
+    }
+   ],
+   "clue": "Um vem no macarrão, o outro vem enroladinho",
+   "countrySpecific": true,
+   "id": "112994",
+   "isEasy": false,
+   "question": "Adoro a comida chinesa de caixinha do China in Box! Quais dois itens eu posso pedir lá?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Prêmio Pulitzer",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Ernest Hemingway"
+    },
+    {
+     "correct": false,
+     "text": "Octavia Butler"
+    },
+    {
+     "correct": false,
+     "text": "Karl Marx"
+    },
+    {
+     "correct": true,
+     "text": "Kendrick Lamar"
+    }
+   ],
+   "clue": "O Pulitzer não é só para livros",
+   "countrySpecific": false,
+   "id": "112995",
+   "isEasy": false,
+   "question": "Quais duas pessoas já ganharam um Prêmio Pulitzer?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Animais Canibais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Louva-a-deus"
+    },
+    {
+     "correct": true,
+     "text": "Sucuri"
+    },
+    {
+     "correct": false,
+     "text": "Abelha"
+    },
+    {
+     "correct": false,
+     "text": "Arraia"
+    }
+   ],
+   "clue": "Os zangões morrem pela rainha... mas ela não come eles!",
+   "id": "113013",
+   "isEasy": false,
+   "question": "Em quais duas espécies a fêmea muitas vezes come o parceiro?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Aracnídeos Artísticos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Que Porco"
+    },
+    {
+     "correct": false,
+     "text": "Brilhante"
+    },
+    {
+     "correct": true,
+     "text": "Humilde"
+    },
+    {
+     "correct": false,
+     "text": "Olha Esse Porco Maneiro Que Eu Achei"
+    }
+   ],
+   "clue": "Wilbur era mesmo Que Porco.",
+   "id": "113058",
+   "isEasy": false,
+   "question": "Quais duas mensagens Charlotte escreve na teia em [i]A Teia de Charlotte[/i]?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Ilhas Festivas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Ilha do Carnaval"
+    },
+    {
+     "correct": true,
+     "text": "Ilha de Páscoa"
+    },
+    {
+     "correct": false,
+     "text": "Ilha de Finados"
+    },
+    {
+     "correct": true,
+     "text": "Ilha do Natal"
+    }
+   ],
+   "clue": "O feriado de novembro está errado.",
+   "id": "113062",
+   "isEasy": false,
+   "question": "Quais duas ilhas são territórios reais e reconhecidos?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Dentes de Animais",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Crocodilo-de-água-salgada"
+    },
+    {
+     "correct": true,
+     "text": "Tatu-canastra"
+    },
+    {
+     "correct": false,
+     "text": "Leão"
+    },
+    {
+     "correct": true,
+     "text": "Golfinho-nariz-de-garrafa"
+    }
+   ],
+   "clue": "Só um deles vive na água",
+   "id": "113098",
+   "isEasy": false,
+   "question": "Quais dois animais cheios de dentes têm mais de 80 dentes?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Cães Famosos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Susan"
+    },
+    {
+     "correct": true,
+     "text": "Buzz"
+    },
+    {
+     "correct": false,
+     "text": "Wyatt"
+    },
+    {
+     "correct": false,
+     "text": "Luna"
+    }
+   ],
+   "clue": "Tipo Sarandon e Aldrin",
+   "id": "113099",
+   "isEasy": false,
+   "question": "Quais dois são nomes de verdade dos muitos corgis da Rainha Elizabeth?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Culinária Global",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Somen"
+    },
+    {
+     "correct": false,
+     "text": "Dangmyeon"
+    },
+    {
+     "correct": false,
+     "text": "Spätzle"
+    },
+    {
+     "correct": true,
+     "text": "Tagliatelle"
+    }
+   ],
+   "clue": "Italiano e japonês",
+   "id": "113146",
+   "isEasy": false,
+   "question": "SLUUUURP. Destes macarrões, quais dois são feitos de trigo?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Classificação Indicativa",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Gladiador[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Batman: O Cavaleiro das Trevas Ressurge[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Avatar[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Star Wars: Episódio II – Ataque dos Clones[/i]"
+    }
+   ],
+   "clue": "Um é o primeiro filme de uma franquia",
+   "countrySpecific": true,
+   "id": "113148",
+   "isEasy": false,
+   "question": "Adoro filme pipoca! Quais dois blockbusters receberam classificação 12 anos no Brasil?!",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Velocidade dos Animais",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Avestruz"
+    },
+    {
+     "correct": false,
+     "text": "Cavalo"
+    },
+    {
+     "correct": true,
+     "text": "Bisão"
+    },
+    {
+     "correct": true,
+     "text": "Girafa"
+    }
+   ],
+   "clue": "Não são bichos típicos de fazenda",
+   "id": "113152",
+   "isEasy": false,
+   "question": "Consigo correr até 64 km/h. Quais dois petiscos eu conseguiria pegar na velocidade máxima e devorar?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Jogos Clássicos",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Rosa"
+    },
+    {
+     "correct": true,
+     "text": "Laranja"
+    },
+    {
+     "correct": false,
+     "text": "Vermelho"
+    },
+    {
+     "correct": false,
+     "text": "Roxo"
+    }
+   ],
+   "clue": "Nada de cores primárias aqui",
+   "id": "113153",
+   "isEasy": false,
+   "question": "Quais duas são cores do jogo original dos hipopótamos comilões da Hasbro, o “Hungry Hungry Hippos”?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Ossos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Pitala"
+    },
+    {
+     "correct": false,
+     "text": "Fábula"
+    },
+    {
+     "correct": true,
+     "text": "Tíbia"
+    },
+    {
+     "correct": true,
+     "text": "Fêmur"
+    }
+   ],
+   "clue": "Nada de fábulas nem de pitacos",
+   "id": "113154",
+   "isEasy": false,
+   "question": "Se alguém fosse comer a sua perna, quais dois ossos eu teria que tirar?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "A Península Dourada",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Constance Wu"
+    },
+    {
+     "correct": false,
+     "text": "Jackie Chan"
+    },
+    {
+     "correct": true,
+     "text": "Michelle Yeoh"
+    },
+    {
+     "correct": true,
+     "text": "Ronny Chieng"
+    }
+   ],
+   "clue": "Os dois nomes têm um “y”",
+   "id": "113158",
+   "isEasy": false,
+   "question": "Quais dois atores nasceram na Malásia?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Alquimia Digestiva",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Hidrogênio"
+    },
+    {
+     "correct": true,
+     "text": "Cloro"
+    },
+    {
+     "correct": false,
+     "text": "Sódio"
+    },
+    {
+     "correct": false,
+     "text": "Oxigênio"
+    }
+   ],
+   "clue": "É ácido clorídrico; o ácido do estômago é ácido clorídrico",
+   "id": "113162",
+   "isEasy": false,
+   "question": "Quais dois elementos formam o ácido gástrico que logo vai estar digerindo você?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Poderes Animais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Peixe-lanterna"
+    },
+    {
+     "correct": true,
+     "text": "Peixe-pescador"
+    },
+    {
+     "correct": false,
+     "text": "Peixe-anjo"
+    },
+    {
+     "correct": false,
+     "text": "Peixe-fornalha"
+    }
+   ],
+   "clue": "Um você segura aceso; o outro vai pescar.",
+   "id": "113903",
+   "isEasy": false,
+   "question": "Quais peixes deste bufê de frutos do mar estão brilhando... por serem bioluminescentes?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Filmes de Terror",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Ela[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]GOAT[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Nós[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Them[/i]"
+    }
+   ],
+   "clue": "Um é “nós”; o outro, no original, se chama “ele”",
+   "id": "113904",
+   "isEasy": false,
+   "question": "Quais dois filmes foram dirigidos e/ou produzidos por Jordan Peel... ando você... digo, Peele!?!",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Filmes Mortais",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Cama de bronzeamento"
+    },
+    {
+     "correct": false,
+     "text": "Caça-níquel"
+    },
+    {
+     "correct": false,
+     "text": "Tobogã aquático"
+    },
+    {
+     "correct": true,
+     "text": "Aparelho de ressonância magnética"
+    }
+   ],
+   "clue": "Ímãs e giros: dois adversários imbatíveis",
+   "id": "113906",
+   "isEasy": false,
+   "question": "Quais duas coisas já mataram personagens em um filme de [i]Premonição[/i]?",
+   "theme": "CEMETERY",
+   "x": true
+  },
+  {
+   "category": "Esportes Mundiais",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Espanha"
+    },
+    {
+     "correct": false,
+     "text": "Uruguai"
+    },
+    {
+     "correct": true,
+     "text": "Portugal"
+    },
+    {
+     "correct": true,
+     "text": "Bélgica"
+    }
+   ],
+   "clue": "Vinho do Porto combina com waffle?",
+   "id": "113907",
+   "isEasy": false,
+   "question": "Buu! Taças vazias! Quais dois países NUNCA ganharam a Copa do Mundo?!",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Química Básica",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Carbono"
+    },
+    {
+     "correct": true,
+     "text": "Radônio"
+    },
+    {
+     "correct": false,
+     "text": "Boro"
+    },
+    {
+     "correct": true,
+     "text": "Neônio"
+    }
+   ],
+   "clue": "Cores neon são radicais!",
+   "id": "113908",
+   "isEasy": false,
+   "question": "Quais destes dois elementos são gasosos... *ARROTO* ...quer dizer, são GASES em temperatura ambiente?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Ímãs? Como?!?",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Ferro"
+    },
+    {
+     "correct": true,
+     "text": "Níquel"
+    },
+    {
+     "correct": false,
+     "text": "Prata"
+    },
+    {
+     "correct": false,
+     "text": "Alumínio"
+    }
+   ],
+   "clue": "Tem um niquinho, mas a gente passa o ferro",
+   "id": "113909",
+   "isEasy": false,
+   "question": "Meus ímãs de geladeira decorativos grudariam em quais destes dois metais?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Prêmios de Pipoca",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Melhor Vilão"
+    },
+    {
+     "correct": false,
+     "text": "Melhor Explosão"
+    },
+    {
+     "correct": false,
+     "text": "Melhor Momento LOL"
+    },
+    {
+     "correct": true,
+     "text": "Melhor Performance Sem Camisa"
+    }
+   ],
+   "clue": "Zac Efron ganhou uma das respostas certas duas vezes",
+   "countrySpecific": true,
+   "id": "113910",
+   "isEasy": false,
+   "question": "Quais duas categorias já existiram de verdade no MTV Movie Awards?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Refeições Fictícias",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Torta de Pombo"
+    },
+    {
+     "correct": false,
+     "text": "Mingau de Verão"
+    },
+    {
+     "correct": false,
+     "text": "Muffin de Farelo de Pulga"
+    },
+    {
+     "correct": true,
+     "text": "Tigela de Marrom"
+    }
+   ],
+   "clue": "Use pi para achar a circunferência da tigela",
+   "id": "113911",
+   "isEasy": false,
+   "question": "Quais destas duas refeições de nome delicioso foram servidas na série [i]Game of Thrones[/i]?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Lanches Literários",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Pão lembas"
+    },
+    {
+     "correct": false,
+     "text": "Biscoito de bantha"
+    },
+    {
+     "correct": false,
+     "text": "Ovo de regova"
+    },
+    {
+     "correct": true,
+     "text": "Cram"
+    }
+   ],
+   "clue": "Que comam cram!",
+   "id": "113913",
+   "isEasy": false,
+   "question": "Quais destes dois lanches fictícios, que enchem a barriga, aparecem na série [i]O Senhor dos Anéis[/i]?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Harmonização de Vinhos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Sultana"
+    },
+    {
+     "correct": true,
+     "text": "Malbec"
+    },
+    {
+     "correct": true,
+     "text": "Sangiovese"
+    },
+    {
+     "correct": false,
+     "text": "Riesling"
+    }
+   ],
+   "clue": "Um deles tem “sangue” no nome... e vinho tinto é o sangue dos ogros!",
+   "id": "113916",
+   "isEasy": false,
+   "question": "Acho que vou te devorar com um vinho tinto... então de quais DOIS tipos de uva eu vou precisar?",
+   "theme": "MOUNTAIN",
+   "x": true
+  },
+  {
+   "category": "Animais Ameaçados",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Canguru"
+    },
+    {
+     "correct": true,
+     "text": "Camelo"
+    },
+    {
+     "correct": false,
+     "text": "Coala"
+    },
+    {
+     "correct": false,
+     "text": "Tubarão-martelo"
+    }
+   ],
+   "clue": "Eles podem te dar um soco ou um coice",
+   "id": "113917",
+   "isEasy": false,
+   "question": "Em 2025, quais dois animais eu posso caçar legalmente — e comer! — na Austrália?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Predadores da Natureza",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Foca-leopardo"
+    },
+    {
+     "correct": false,
+     "text": "Raposa-do-ártico"
+    },
+    {
+     "correct": false,
+     "text": "Urso-polar"
+    },
+    {
+     "correct": true,
+     "text": "Orca"
+    }
+   ],
+   "clue": "Raposas-do-ártico e ursos-polares vivem do outro lado do mundo",
+   "id": "113918",
+   "isEasy": false,
+   "question": "Quais destes dois predadores são famosos por comer pinguins saborosos?",
+   "theme": ""
+  },
+  {
+   "category": "Comédias Românticas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Vestida para Casar[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Como Se Fosse a Primeira Vez[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]A Hora da Brutalidade[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]100 Garotas[/i]"
+    }
+   ],
+   "clue": "Um tem vestido; o outro tem garota que não acaba mais",
+   "id": "113920",
+   "isEasy": false,
+   "question": "Não quero babar, mas quais destas duas comédias românticas têm a incomparável Katherine Heigl no elenco?!",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Paródias Engraçadas",
+   "choices": [
+    {
+     "correct": false,
+     "text": "[i]Apertem os Cintos... O Piloto Sumiu![/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]S.O.S. - Tem um Louco Solto no Espaço[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Banzé no Oeste[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Corra que a Polícia Vem Aí![/i]"
+    }
+   ],
+   "clue": "Guarde espaço pra esse banzé",
+   "id": "113922",
+   "isEasy": false,
+   "question": "Escolha os dois filmes engraçados dirigidos por Mel Brooks.",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Receitas com Castanhas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Pad thai"
+    },
+    {
+     "correct": false,
+     "text": "Sopa tom yum"
+    },
+    {
+     "correct": true,
+     "text": "Frango xadrez kung pao"
+    },
+    {
+     "correct": false,
+     "text": "Arroz doce com manga"
+    }
+   ],
+   "clue": "Galinha xadrez e um prato que tem “pad” no nome",
+   "id": "113923",
+   "isEasy": false,
+   "question": "Minhas alergias! Quais destes dois pratos tradicionalmente levam amendoim?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Doces Gostosos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Prestígio"
+    },
+    {
+     "correct": true,
+     "text": "Chokito"
+    },
+    {
+     "correct": false,
+     "text": "Sonho de Valsa"
+    },
+    {
+     "correct": true,
+     "text": "Charge"
+    }
+   ],
+   "clue": "Coco e castanha não grudam no dente feito caramelo!",
+   "countrySpecific": true,
+   "id": "113926",
+   "isEasy": false,
+   "question": "Hummm, docinho! Quais destes dois chocolates têm caramelo?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Álbuns Populares",
+   "choices": [
+    {
+     "correct": true,
+     "text": "[i]Loud[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]Voice It[/i]"
+    },
+    {
+     "correct": false,
+     "text": "[i]I’m Speaking[/i]"
+    },
+    {
+     "correct": true,
+     "text": "[i]Talk that Talk[/i]"
+    }
+   ],
+   "clue": "Bote a boca no trombone! Fale alto, “loud”!!!",
+   "id": "113927",
+   "isEasy": false,
+   "question": "Eu vivo quebrando pratos, igual em “Breakin’ Dishes”! Quais são os dois álbuns da Rihanna?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Música Jovem",
+   "choices": [
+    {
+     "correct": true,
+     "text": "“Water”"
+    },
+    {
+     "correct": false,
+     "text": "“Slide”"
+    },
+    {
+     "correct": true,
+     "text": "“Jump”"
+    },
+    {
+     "correct": false,
+     "text": "“Float”"
+    }
+   ],
+   "clue": "Deslize pelas erradas e dê um pulo numa das certas",
+   "id": "113929",
+   "isEasy": false,
+   "question": "Muito bem, crianças... escolham as duas músicas da Tyla! Sabem, a Tyla? “A Rainha do Popiano”?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Território",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Índia"
+    },
+    {
+     "correct": true,
+     "text": "Brasil"
+    },
+    {
+     "correct": false,
+     "text": "México"
+    },
+    {
+     "correct": true,
+     "text": "Os Estados Unidos"
+    }
+   ],
+   "clue": "Brasil e EUA, mano: os dois grandões das Américas",
+   "id": "113931",
+   "isEasy": false,
+   "question": "Eu tenho um porrete grande, então gosto de país grande... quais destes dois são maiores que a Austrália?",
+   "theme": "MOUNTAIN"
+  },
+  {
+   "category": "Desenhos da Disney",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Namorar um ciborgue"
+    },
+    {
+     "correct": true,
+     "text": "Lutar com uma múmia"
+    },
+    {
+     "correct": true,
+     "text": "Pintar um continente"
+    },
+    {
+     "correct": false,
+     "text": "Dançar em Netuno"
+    }
+   ],
+   "clue": "Lutar é uma arte",
+   "id": "113934",
+   "isEasy": false,
+   "question": "Segundo a música de abertura, quais são duas coisas que [i]Phineas e Ferb[/i] fazem nas férias de verão?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Honrarias Máximas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Química"
+    },
+    {
+     "correct": false,
+     "text": "Engenharia"
+    },
+    {
+     "correct": true,
+     "text": "Literatura"
+    },
+    {
+     "correct": false,
+     "text": "Jornalismo"
+    }
+   ],
+   "clue": "Acenda um bico de Bunsen e abra um bom livro",
+   "id": "113935",
+   "isEasy": false,
+   "question": "Em quais duas categorias dá pra ganhar um Prêmio Nobel?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Celebridades nas Músicas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "“Uptown Funk”, de Mark Ronson e Bruno Mars"
+    },
+    {
+     "correct": false,
+     "text": "“Truth Hurts”, de Lizzo"
+    },
+    {
+     "correct": true,
+     "text": "“Riptide”, de Vance Joy"
+    },
+    {
+     "correct": false,
+     "text": "“Moves Like Jagger”, do Maroon 5"
+    }
+   ],
+   "clue": "RIP, Funk",
+   "id": "113936",
+   "isEasy": false,
+   "question": "Quais duas músicas citam a Michelle Pfeiffer na letra?",
+   "theme": "CEMETERY"
+  },
+  {
+   "category": "Guerras Históricas",
+   "choices": [
+    {
+     "correct": true,
+     "text": "A Guerra dos Cem Anos"
+    },
+    {
+     "correct": false,
+     "text": "A Guerra Franco-Prussiana"
+    },
+    {
+     "correct": false,
+     "text": "A Guerra dos Sete Anos"
+    },
+    {
+     "correct": true,
+     "text": "A Primeira Guerra Mundial"
+    }
+   ],
+   "clue": "Uma durou mais de um século; a outra foi a primeira de uma dupla",
+   "id": "113975",
+   "isEasy": false,
+   "question": "Quais destes dois conflitos foram vitórias francesas?",
+   "theme": "CASTLE"
+  },
+  {
+   "category": "Cantores no Cinema",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Nicki Minaj"
+    },
+    {
+     "correct": true,
+     "text": "Bad Bunny"
+    },
+    {
+     "correct": true,
+     "text": "Ja Rule"
+    },
+    {
+     "correct": false,
+     "text": "Eminem"
+    }
+   ],
+   "clue": "Esses pilotos são “bad” em seguir as “rules” do trânsito",
+   "id": "113979",
+   "isEasy": false,
+   "question": "Quais destes dois artistas musicais já apareceram num filme de [i]Velozes & Furiosos[/i]?",
+   "theme": "DESERT"
+  },
+  {
+   "category": "Pop Art",
+   "choices": [
+    {
+     "correct": true,
+     "text": "Corn Flakes da Kellogg’s"
+    },
+    {
+     "correct": false,
+     "text": "Milk-shake do McDonald’s"
+    },
+    {
+     "correct": true,
+     "text": "Sopa Campbell’s"
+    },
+    {
+     "correct": false,
+     "text": "Gelatina de limão"
+    }
+   ],
+   "clue": "As respostas são refeições, não sobremesas",
+   "id": "113983",
+   "isEasy": false,
+   "question": "Quais destes dois alimentos foram tema de obras de pop art de Andy Warhol?",
+   "theme": "FOREST"
+  },
+  {
+   "category": "Sorvetes Curiosos",
+   "choices": [
+    {
+     "correct": false,
+     "text": "Hip Hop Honeycomb"
+    },
+    {
+     "correct": false,
+     "text": "Super Marshmallow Bros."
+    },
+    {
+     "correct": true,
+     "text": "The Tonight Dough"
+    },
+    {
+     "correct": true,
+     "text": "Lights! Caramel! Action!"
+    }
+   ],
+   "clue": "As duas certas têm uma palavra que rima com “right” (em inglês)",
+   "id": "113995",
+   "isEasy": false,
+   "question": "Sorvete! Quais destes dois são sabores reais da Ben & Jerry’s?",
+   "theme": "CASTLE"
+  }
+ ]
+}

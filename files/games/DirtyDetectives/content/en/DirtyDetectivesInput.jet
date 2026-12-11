@@ -1,0 +1,1169 @@
+{
+ "content": [
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "Em uma ou duas palavras, o meliante descreve os pais como \"{{SELECTION}}\".",
+   "familiarity": "FRIENDS",
+   "id": "107175",
+   "interrogations": [
+    "O que família significa pra você?",
+    "Você cresceu com muitas regras?"
+   ],
+   "question": "Em uma ou duas palavras, descreva seus pais.",
+   "reminder": "Meus Pais São...",
+   "summary": "PAIS: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O alvo acredita que o melhor ano da vida foi {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "107176",
+   "interrogations": [
+    "Entããão... quantos anos você tem?",
+    "O que você acha do começo dos anos 2000?"
+   ],
+   "question": "Que ano você diria que foi o MELHOR da sua vida até agora?",
+   "reminder": "Seu Melhor Ano",
+   "summary": "MELHOR ANO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "A cidade natal do meliante, numa palavra só: \"{{SELECTION}}\"",
+   "familiarity": "STRANGERS",
+   "id": "107178",
+   "interrogations": [
+    "Sua cidade natal era famosa por alguma coisa?",
+    "Que emoção você associa à sua cidade natal?"
+   ],
+   "question": "Que adjetivo descreve sua cidade natal?",
+   "reminder": "Descreva Sua Cidade Natal",
+   "summary": "CIDADE NATAL: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "Se o suspeito tivesse que tatuar uma palavra só, ela seria: \"{{SELECTION}}\"",
+   "familiarity": "FRIENDS",
+   "id": "107196",
+   "interrogations": [
+    "O que você acha de tatuagem?",
+    "Alguma tatuagem que você viu em outra pessoa e admirou?",
+    "O que você ia querer que uma tatuagem comunicasse?"
+   ],
+   "question": "Se você tivesse que fazer uma tatuagem de uma palavra só, que palavra poria no corpo?",
+   "reminder": "Tattoo de Uma Palavra",
+   "summary": "TATTOO DE 1 PALAVRA: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "O alvo acha que fica melhor com roupa da cor {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "107324",
+   "interrogations": [
+    "Qual é a sua \"estação\" de coloração pessoal?",
+    "Que cor realça seus olhos?"
+   ],
+   "question": "Que cor de roupa você usa quando quer ficar bonito?",
+   "reminder": "Vestido de Que Cor?",
+   "summary": "MELHOR COR: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O animal interior do meliante: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107327",
+   "interrogations": [
+    "Mamífero, réptil, peixe ou ave?",
+    "Seu animal tem rabo?"
+   ],
+   "question": "No fundo do seu coração, que tipo de animal você acha que é?",
+   "reminder": "Que Animal?",
+   "starterContent": true,
+   "summary": "ANIMAL: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "O último lugar com água onde o meliante molhou os pezinhos foi: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107328",
+   "interrogations": [
+    "A água estava fria ou quente?",
+    "O lugar era artificial ou natural?"
+   ],
+   "question": "Qual foi o último lugar com água onde você pôs os pés?",
+   "reminder": "Molhando os Pezinhos",
+   "summary": "ÁGUA: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O alvo ama {{SELECTION}}, mas admite que é um filme muito ruim.",
+   "familiarity": "STRANGERS",
+   "id": "107331",
+   "interrogations": [
+    "Qual o gênero do filme que você ama?",
+    "Em que ano o filme saiu?"
+   ],
+   "question": "Qual filme você sabe que é ruim, mas ama mesmo assim?",
+   "reminder": "Filmes Ruins Que Você Ama",
+   "summary": "FILME RUIM: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "A primeira música/álbum que o meliante comprou pra si: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107332",
+   "interrogations": [
+    "Em que ano você comprou esse álbum?",
+    "Que gênero de música você curtia na época?"
+   ],
+   "question": "Qual foi a primeira música ou álbum que você comprou ou baixou pra si mesmo?",
+   "reminder": "Primeira Música/Álbum",
+   "summary": "PRIMEIRA MÚSICA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "Último item na boca do alvo: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "107452",
+   "interrogations": [
+    "Você comeu alguma coisa recentemente?",
+    "Você sofre de picamalácia, uma condição em que a pessoa põe coisas não comestíveis na boca?"
+   ],
+   "question": "Qual foi a última coisa que você pôs na boca?",
+   "reminder": "Na Sua Boca",
+   "starterContent": false,
+   "summary": "NA BOCA: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "O suspeito acredita que as pessoas só usam a palavra \"{{SELECTION}}\" pra parecer inteligentes.",
+   "familiarity": "STRANGERS",
+   "id": "107612",
+   "interrogations": [
+    "Você é uma das pessoas que usam essa palavra?",
+    "Como você descreveria seu vocabulário?",
+    "Me fala três sinônimos de \"legal\" agora."
+   ],
+   "question": "Qual palavra as pessoas usam pra parecer inteligentes?",
+   "reminder": "Parecendo Inteligente",
+   "summary": "PALAVRA CHIQUE: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O meliante sabe a letra inteira de \"{{SELECTION}}\".",
+   "familiarity": "STRANGERS",
+   "id": "107725",
+   "interrogations": [
+    "Mostra pra gente suas \"mais ouvidas\" no celular.",
+    "Você conseguiria cantar no karaokê sem a letra na tela?"
+   ],
+   "question": "Qual música você tem certeza que sabe a letra inteira?",
+   "reminder": "Sabe a Letra Inteira de...",
+   "summary": "DECOROU: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O suspeito acha que conseguiria convencer as pessoas a chamarem ele de \"{{SELECTION}}\".",
+   "familiarity": "STRANGERS",
+   "id": "107727",
+   "interrogations": [
+    "O que você espera de um apelido?",
+    "Qual apelido de outra pessoa você já admirou?",
+    "Inventa um apelido pra mim, agora."
+   ],
+   "question": "Que apelido você acha que conseguiria emplacar?",
+   "reminder": "Apelido?",
+   "starterContent": true,
+   "summary": "APELIDO: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante é muito fiel à marca: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "107730",
+   "interrogations": [
+    "Tem algum produto que você jura que é o melhor?",
+    "Você compra marca famosa ou genérico?",
+    "Qual sua marca de roupa favorita?"
+   ],
+   "question": "Qual o nome de uma marca a que você é especialmente fiel?",
+   "reminder": "Fidelidade à Marca",
+   "starterContent": true,
+   "summary": "MARCA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O primeiro crush famoso do meliante apaixonadinho foi: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "107732",
+   "interrogations": [
+    "Qual a área do seu crush? Ator? Músico?"
+   ],
+   "question": "Quem foi seu primeiro crush famoso?",
+   "reminder": "Primeiro Crush Famoso",
+   "starterContent": true,
+   "summary": "CRUSH: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O show ao vivo mais recente do meliante: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "107733",
+   "interrogations": [
+    "Quem é seu artista favorito?",
+    "Qual foi o melhor show que você já foi?"
+   ],
+   "question": "Qual foi a última banda ou artista que você viu ao vivo?",
+   "reminder": "Último Show ao Vivo",
+   "summary": "SHOW AO VIVO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "FORENSICS",
+   "evidence": "Quando pediram pra descrever um presente favorito, o suspeito disse: \"{{SELECTION}}\"",
+   "familiarity": "FRIENDS",
+   "id": "107734",
+   "interrogations": [
+    "Por que você valoriza tanto esse presente?",
+    "O que importa mais, valor financeiro ou sentimental?",
+    "Que tipo de coisa você costuma pedir de presente?"
+   ],
+   "question": "Numa palavra, descreva um presente favorito que você ganhou.",
+   "reminder": "Melhor Presente",
+   "starterContent": true,
+   "summary": "MELHOR PRESENTE: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O alvo descreve o bairro onde mora como: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107736",
+   "interrogations": [
+    "Você gosta de onde mora?",
+    "Você conhece bem seus vizinhos?",
+    "Há quanto tempo você está onde mora agora?"
+   ],
+   "question": "Que palavra descreve o bairro onde você mora?",
+   "reminder": "Descreva o Bairro",
+   "summary": "BAIRRO ATUAL: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O suspeito admite que seu Muppet favorito é {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "107738",
+   "interrogations": [
+    "Qual seu filme favorito dos Muppets?",
+    "Você se considera mais Caco ou Miss Piggy?"
+   ],
+   "question": "Qual Muppet é seu favorito?",
+   "reminder": "Muppet Favorito",
+   "summary": "MUPPET: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "Eca! O suspeito não suporta a ideia de comer isto: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "107743",
+   "interrogations": [
+    "Você tem alergia a alguma coisa?",
+    "Qual foi a pior refeição que você já comeu?"
+   ],
+   "question": "Que comida você simplesmente não suporta?",
+   "reminder": "Comidas Nojentas",
+   "starterContent": false,
+   "summary": "\"ECA! {{SELECTION}}!\""
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "A primeira experiência de trabalho do meliante foi: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "107745",
+   "interrogations": [
+    "Onde você trabalhou no ensino médio ou na faculdade?"
+   ],
+   "question": "Qual foi seu primeiro emprego?",
+   "reminder": "Primeiro Emprego",
+   "summary": "PRIMEIRO EMPREGO: {{SELECTION}}",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "Quando criança, o suspeito sonhava em ser: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107746",
+   "interrogations": [
+    "Quais eram seus brinquedos favoritos quando criança?",
+    "Com o que você era obcecado quando criança?"
+   ],
+   "question": "Quando criança, o que você queria ser quando crescesse?",
+   "reminder": "Sonho de Criança",
+   "summary": "EMPREGO DOS SONHOS: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "Sem nenhum aviso, o meliante conseguiria fazer um discurso agora sobre: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107747",
+   "interrogations": [
+    "Alguma obsessão recente com cultura pop?",
+    "Tem algo em que você ficou viciado demais na adolescência?"
+   ],
+   "question": "Sobre que assunto, sem aviso prévio, você conseguiria fazer um discurso de 15 minutos?",
+   "reminder": "DISCURSO SURPRESA",
+   "starterContent": true,
+   "summary": "DISCURSO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "Se o meliante pudesse ser atleta profissional de qualquer esporte, seria de: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107748",
+   "interrogations": [
+    "Que esportes você praticava quando criança?",
+    "Qual seu esporte favorito de assistir?"
+   ],
+   "question": "Se você pudesse ser atleta profissional de qualquer esporte, qual seria?",
+   "reminder": "Atleta Profissional?",
+   "starterContent": false,
+   "summary": "ESPORTE PRO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O meliante queria ter anos de experiência em: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "107757",
+   "interrogations": [
+    "Se você tivesse uma máquina do tempo, o que incentivaria seu eu jovem a fazer?",
+    "Em que você queria ser especialista?"
+   ],
+   "question": "Qual habilidade você queria já ter ANOS de experiência a esta altura?",
+   "reminder": "Habilidades Desejadas",
+   "starterContent": true,
+   "summary": "HABILIDADE DESEJADA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "A última ligação feita pelo meliante foi supostamente para: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "107764",
+   "interrogations": [
+    "Você ligou pros seus pais recentemente?",
+    "Com que frequência você fala no telefone?",
+    "Você marcou alguma consulta recentemente?"
+   ],
+   "question": "Sem dizer o nome de verdade, pra quem foi a última ligação que você fez?",
+   "reminder": "Última Ligação Feita",
+   "starterContent": true,
+   "summary": "ÚLTIMA LIGAÇÃO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "FORENSICS",
+   "evidence": "O meliante exibe com orgulho {{SELECTION}} numa das paredes.",
+   "familiarity": "STRANGERS",
+   "id": "107768",
+   "interrogations": [
+    "Você emoldura as obras de arte ou só prega na parede?",
+    "Descreva a estética da sua casa.",
+    "Alguma banda que você já viu em show?"
+   ],
+   "question": "O que está pendurado num lugar de destaque nas paredes da sua casa?",
+   "reminder": "Coisas na Parede",
+   "starterContent": false,
+   "summary": "NA PAREDE: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "FORENSICS",
+   "evidence": "O meliante tem {{SELECTION}}, logo isso! Que exclusivo!",
+   "familiarity": "STRANGERS",
+   "id": "107947",
+   "interrogations": [
+    "Qual é o seu bem mais precioso?",
+    "Qual a coisa mais esquisita na sua sala agora?"
+   ],
+   "question": "O que você tem que quase com certeza ninguém mais aqui tem?",
+   "reminder": "Objeto Exclusivo",
+   "starterContent": false,
+   "summary": "TEM ALGO EXCLUSIVO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O suspeito descreve a própria personalidade como: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "108006",
+   "interrogations": [
+    "Qual sua visão geral da vida?",
+    "Como as pessoas reagem a você?"
+   ],
+   "question": "Que palavra você usaria pra descrever sua personalidade?",
+   "reminder": "Personalidade?",
+   "starterContent": false,
+   "summary": "PERSONALIDADE: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O alvo acredita que o melhor app em forma de gente seria: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "108142",
+   "interrogations": [
+    "Com que tipo de coisa você trabalha?",
+    "Qual ferramenta você usa todo dia?"
+   ],
+   "question": "Se todos os seus apps de repente ganhassem vida e virassem gente, com qual você acha que seria melhor sair?",
+   "reminder": "Apps, Mas GENTE",
+   "starterContent": false,
+   "summary": "APP EM PESSOA: {{SELECTION}}",
+   "x": false
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O cargo do primeiro emprego do alvo: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "108145",
+   "interrogations": [
+    "Quanto tempo você ficou nesse emprego?",
+    "Você continuou trabalhando nessa área?"
+   ],
+   "question": "Qual era o seu cargo no seu primeiríssimo emprego?",
+   "reminder": "Cargo do Primeiro Emprego",
+   "starterContent": true,
+   "summary": "CARGO: {{SELECTION}}",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O sujeito que distorce o espaço queria se teletransportar para: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "108146",
+   "interrogations": [
+    "Você queria estar num lugar mais confortável agora?"
+   ],
+   "question": "Se você pudesse se teletransportar pra qualquer lugar neste segundo, pra onde iria?",
+   "reminder": "Teletransporte",
+   "starterContent": false,
+   "summary": "TELETRANSPORTE: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "A descrição do alvo da região onde nasceu: \"{{SELECTION}}.\"",
+   "familiarity": "STRANGERS",
+   "id": "108148",
+   "interrogations": [
+    "De que rio, lago ou mar você morava mais perto?",
+    "Algum ponto turístico famoso perto de você?"
+   ],
+   "question": "Em poucas palavras, como você chamaria a região onde cresceu?",
+   "reminder": "REGIÃO DA INFÂNCIA",
+   "summary": "REGIÃO: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O meliante acha que consegue fazer {{SELECTION}} flexões em um minuto.",
+   "familiarity": "FRIENDS",
+   "id": "108151",
+   "interrogations": [
+    "Hoje é dia de perna ou de superiores?",
+    "Tá a fim de trabalhar o peitoral?"
+   ],
+   "question": "Quantas flexões você acha que conseguiria fazer em um minuto?",
+   "reminder": "FLEXÕES",
+   "starterContent": true,
+   "summary": "FLEXÕES: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O que aparece na foto mais recente da galeria do meliante: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "108185",
+   "interrogations": [
+    "Tira muita selfie?",
+    "Você tem gato ou cachorro, né?",
+    "O que você acha de tirar foto de comida?"
+   ],
+   "question": "Em uma ou duas palavras, descreva a foto mais recente da sua galeria.",
+   "reminder": "Última Foto Tirada",
+   "starterContent": true,
+   "summary": "ÚLTIMA FOTO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O novo nome do meliante, se ele quisesse: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "108488",
+   "interrogations": [
+    "É um apelido?",
+    "Você quer um nome mais legal, ou só um diferente?"
+   ],
+   "question": "Se você não se chamasse como se chama, que nome ia querer ter?",
+   "reminder": "Nome Novo!",
+   "summary": "NOME NOVO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O meliante associa a palavra \"nojento\" a: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "108688",
+   "interrogations": [
+    "O que te dá um nojo absurdo?",
+    "Consegue pensar em algo que te dá ânsia de vômito?"
+   ],
+   "question": "Quando você pensa na palavra \"nojento\", que imagem vem à cabeça?",
+   "reminder": "\"Nojento\"?",
+   "starterContent": false,
+   "summary": "\"NOJENTO\": {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O traço tóxico do nosso suspeito? {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "108755",
+   "interrogations": [
+    "Qual é a sua maior red flag?",
+    "Que crítica amigável você já recebeu de amigos próximos ou da família?"
+   ],
+   "question": "Em uma ou duas palavras, qual é o seu traço tóxico?",
+   "reminder": "TRAÇO TÓXICO",
+   "starterContent": true,
+   "summary": "TRAÇO TÓXICO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O suspeito sonha em comandar uma embarcação chamada \"{{SELECTION}}.\"",
+   "familiarity": "FRIENDS",
+   "id": "108756",
+   "interrogations": [
+    "O que faz um nome de barco ser bom?",
+    "Você curte um bom trocadilho náutico?"
+   ],
+   "question": "Se você tivesse um barco, que nome daria?",
+   "reminder": "NOME DO BARCO",
+   "starterContent": false,
+   "summary": "NOME DO BARCO: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "A palavra \"segredo\" lembra o meliante de: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "108783",
+   "interrogations": [
+    "Então, o que você acha que seu subconsciente está tentando te dizer (ou dizer pra GENTE)?",
+    "Foi mesmo seu PRIMEIRO pensamento, ou o que você acha que a gente queria ouvir?"
+   ],
+   "question": "Qual a primeira coisa que vem à cabeça quando você ouve a palavra \"segredo\"?",
+   "reminder": "Palavra \"Segredo\"",
+   "starterContent": false,
+   "summary": "SEGREDO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "Se o meliante tivesse que mudar de religião, tentaria: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "108790",
+   "interrogations": [
+    "Você acredita em reencarnação?",
+    "Você se descreveria mais como religioso ou espiritualizado?"
+   ],
+   "question": "Se você tivesse que se converter a uma nova religião, com qual acha que teria afinidade?",
+   "reminder": "Nova Religião",
+   "summary": "CONVERTER PARA: {{SELECTION}}",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O suspeito alega não saber nada sobre a série {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "108837",
+   "interrogations": [
+    "Sobre que série você sabe MUITO?",
+    "Quando uma série faz sucesso, você embarca?"
+   ],
+   "question": "Que série famosa você não conhece nada?",
+   "reminder": "Conhecimento de TV",
+   "summary": "NÃO SABE NADA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O suspeito acredita que a foto dele estaria ao lado de \"{{SELECTION}}\" no dicionário.",
+   "familiarity": "FRIENDS",
+   "id": "108839",
+   "interrogations": [
+    "Por que sua foto NÃO estaria ao lado dessa palavra?"
+   ],
+   "question": "Que palavra, se você procurasse no dicionário, teria uma foto sua ao lado?",
+   "reminder": "FOTO NO DICIONÁRIO",
+   "starterContent": false,
+   "summary": "DEFINIÇÃO DE: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "Resposta do meliante sobre há quanto tempo conhece {{PLAYER}}: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "108917",
+   "interrogations": [
+    "Quer contar a história de como vocês dois se conheceram?"
+   ],
+   "question": "Em uma ou duas palavras, há quanto tempo você conhece {{PLAYER}}?",
+   "reminder": "Se Conhecem Há Quanto Tempo?",
+   "starterContent": false,
+   "summary": "CONHECE {{PLAYER}}: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "Como o meliante usaria uma hora a mais no dia: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "108993",
+   "interrogations": [
+    "É isso mesmo que você faria, ou é só o que você gostaria de achar que faria?"
+   ],
+   "question": "Se o dia tivesse 25 horas em vez de 24, como você usaria a hora extra?",
+   "reminder": "Hora Extra",
+   "starterContent": false,
+   "summary": "HORA EXTRA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "Se o meliante fosse chefão de videogame, seu ponto fraco seria: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109037",
+   "interrogations": [
+    "Você já se machucou? Onde?",
+    "Você tem estômago fraco?"
+   ],
+   "question": "Se você fosse chefão de videogame, onde ficaria seu ponto fraco vermelho brilhante?",
+   "reminder": "Ponto Fraco?",
+   "starterContent": false,
+   "summary": "PONTO FRACO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O suspeito gostaria de ser \"Santo Padroeiro de {{SELECTION}}\"",
+   "familiarity": "STRANGERS",
+   "id": "109040",
+   "interrogations": [
+    "Quem ou o que por aí precisa de ajuda divina?",
+    "Como você trataria seus fiéis?",
+    "Tem algum santo favorito?"
+   ],
+   "question": "Do que você gostaria de ser o santo padroeiro?",
+   "reminder": "Santo Padroeiro?",
+   "starterContent": false,
+   "summary": "Santo Padroeiro: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "Pessoa que o alvo acha que se sairia bem numa crise: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109043",
+   "interrogations": [
+    "Por que você conseguiria lidar bem com uma situação caótica?",
+    "Você já passou por uma situação de crise de verdade?",
+    "Lutar, fugir ou congelar?"
+   ],
+   "question": "De todo mundo que está jogando, quem você acha que seria bom ter por perto numa crise?",
+   "reminder": "Melhor Numa Crise",
+   "starterContent": false,
+   "summary": "MELHOR NA CRISE: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O número de telefone que o suspeito sabe de cor é de: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "109045",
+   "interrogations": [
+    "Disca aí pra gente!",
+    "Já decorou algum número de telefone por causa de um jingle chiclete?"
+   ],
+   "question": "Sem dizer o nome completo, tem o telefone de alguma pessoa ou lugar que você sabe de cor? De quem?",
+   "reminder": "Telefone Decorado",
+   "starterContent": false,
+   "summary": "TELEFONE: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante está com {{SELECTION}} no bolso!! Agora mesmo!!!",
+   "familiarity": "FRIENDS",
+   "id": "109049",
+   "interrogations": [
+    "Esvazia os bolsos!",
+    "Você tem chiclete aí?",
+    "Qual o tamanho da sua bolsa?"
+   ],
+   "question": "O que tem na sua bolsa ou nos seus bolsos agora?",
+   "reminder": "Nos Seus Bolsos",
+   "starterContent": false,
+   "summary": "NO BOLSO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante tem muito pra mostrar (e contar!) sobre: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "109050",
+   "interrogations": [
+    "Vamos ouvir sua apresentação de mostra-e-conta.",
+    "Você é uma pessoa sentimental?",
+    "Você guarda relíquias de família?",
+    "Você costuma comprar lembrancinhas de viagem?"
+   ],
+   "question": "Hora do mostra-e-conta pra adultos! Que item você adoraria apresentar pra gente?",
+   "reminder": "Objeto de Mostra-e-Conta",
+   "starterContent": false,
+   "summary": "MOSTRA-E-CONTA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O suspeito toparia lamber o corrimão do metrô por R$ {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109315",
+   "interrogations": [
+    "Você é germofóbico ou germólatra?",
+    "Você fica doente fácil?",
+    "Você gosta de fazer desafios malucos?"
+   ],
+   "question": "Quanto alguém teria que te pagar pra lamber o corrimão de um trem de subúrbio?",
+   "reminder": "R$ Pra Lamber",
+   "starterContent": false,
+   "summary": "LAMBIDA NO CORRIMÃO: R$ {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O último livro que o meliante alega ter lido: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "109443",
+   "interrogations": [
+    "Você é mais de ficção ou de não ficção?",
+    "Faz quanto tempo que você terminou esse livro?"
+   ],
+   "question": "Qual foi o título do último livro que você leu?",
+   "reminder": "Último Livro Lido",
+   "summary": "ÚLTIMO LIVRO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "Quanto dinheiro vivo o meliante tem neste exato minuto: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "109444",
+   "interrogations": [
+    "E aí?? Mostra as notas!",
+    "O que tem na sua carteira agora?"
+   ],
+   "question": "Quanto dinheiro vivo você tem aí agora?",
+   "reminder": "Dinheiro Vivo",
+   "starterContent": false,
+   "summary": "DINHEIRO R$: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante não faz ISTO tanto quanto fazia antes: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "109476",
+   "interrogations": [
+    "Você mudou muito sua alimentação nos últimos anos?",
+    "Você já foi atleta?"
+   ],
+   "question": "O que você fazia com frequência, mas não faz mais?",
+   "reminder": "Não Faz Mais ____",
+   "summary": "FAZIA ANTES: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante se conhece o bastante pra saber que é viciado demais em: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "109521",
+   "interrogations": [
+    "Você costuma estar por dentro das notícias?",
+    "Fala das coisas que mais te irritam.",
+    "Quanto tempo você aguenta numa conversa sem falar do seu trabalho?"
+   ],
+   "question": "Em que coisa (hobby, time, fandom) você é um pouco viciado DEMAIS?",
+   "reminder": "Viciado Demais em ____",
+   "summary": "AFUNDADO EM: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O meliante acha que a vibe que passa é: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109757",
+   "interrogations": [
+    "Como você descreveria seu jeito?",
+    "Como você GOSTARIA de ser visto?"
+   ],
+   "question": "Em uma ou duas palavras, que vibe você acha que as pessoas sentem de você?",
+   "reminder": "VIBES",
+   "starterContent": true,
+   "summary": "VIBE: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O talento oculto do meliante, real ou desejado: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "109758",
+   "interrogations": [
+    "O que você sabe fazer que pode surpreender as pessoas?",
+    "Você está escondendo seu brilho debaixo do tapete?",
+    "Como você adquiriu seu talento oculto?"
+   ],
+   "question": "Qual talento oculto você tem? (Ou queria ter?)",
+   "reminder": "Talento Oculto",
+   "summary": "TALENTO OCULTO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O modelo a seguir do alvo na juventude: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "109760",
+   "interrogations": [
+    "Quem mais te influenciou na vida?",
+    "Você se espelhava nos colegas ou em figuras de autoridade?"
+   ],
+   "question": "Quem foi um modelo a seguir enquanto você crescia?",
+   "reminder": "Modelo a Seguir",
+   "starterContent": false,
+   "summary": "MODELO A SEGUIR: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante admite que odeia o som de: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109762",
+   "interrogations": [
+    "Você se incomoda fácil?",
+    "Você mora com alguém que ronca? E com uma criança pequena?",
+    "Como está sua audição?"
+   ],
+   "question": "Em uma ou duas palavras, qual som você não suporta?",
+   "reminder": "Sons Ruins",
+   "summary": "PIOR SOM: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "TESTIMONY",
+   "evidence": "Na escola, o meliante odiava assistir às aulas de {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109765",
+   "interrogations": [
+    "Você era uma daquelas crianças que amavam ir pra escola todo dia?",
+    "Quer me explicar a ordem das operações na matemática?"
+   ],
+   "question": "De que matéria você menos gostava na escola?",
+   "reminder": "Pior Matéria",
+   "starterContent": true,
+   "summary": "PIOR MATÉRIA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O alvo diz o seguinte: \"Quando criança, eu era {{SELECTION}}.\"",
+   "familiarity": "STRANGERS",
+   "id": "109766",
+   "interrogations": [
+    "Conta pra gente da sua infância.",
+    "Consegue imitar você mesmo criança?",
+    "Como era um dia típico da sua infância?"
+   ],
+   "question": "Em uma ou duas palavras, complete a frase: \"Quando criança, eu era...\"",
+   "reminder": "\"Quando Criança...\"",
+   "starterContent": true,
+   "summary": "QUANDO CRIANÇA: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "Uma teoria da conspiração em que o meliante meio que acredita: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "109768",
+   "interrogations": [
+    "O governo é meio doido, né? O que você acha??",
+    "Você diria que é influenciável?"
+   ],
+   "question": "Em poucas palavras, qual teoria da conspiração você meio que acredita que pode ser verdade?",
+   "reminder": "Teoria da Conspiração",
+   "starterContent": false,
+   "summary": "CONSPIRAÇÃO: {{SELECTION}}"
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "Um brinquedo com que o meliante lembra de brincar na infância: {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "110104",
+   "interrogations": [
+    "O que vem à cabeça quando você ouve a palavra \"brincadeira\"?"
+   ],
+   "question": "Em uma ou duas palavras, descreva um brinquedo favorito da sua infância.",
+   "reminder": "Brinquedo Favorito da Infância",
+   "summary": "BRINQUEDO FAVORITO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "countrySpecific": false,
+   "evidence": "Uma palavra que descreve a opinião do meliante sobre a própria vida: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "112433",
+   "interrogations": [
+    "Você está melhor ou pior do que há cinco anos?",
+    "Você acha que seu futuro vai ser mais feliz ou mais triste?"
+   ],
+   "question": "Dê uma palavra que descreva como você se sente sobre sua vida agora.",
+   "reminder": "Sentimentos Sobre a Vida",
+   "summary": "MINHA VIDA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O meliante está pronto pra entrar na faca por: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "112434",
+   "interrogations": [
+    "O que você acha de cirurgia plástica?",
+    "O que te deixaria mais confiante no dia a dia?",
+    "Qual sua opinião sobre piercings extremos?"
+   ],
+   "question": "Se você pudesse fazer qualquer cirurgia eletiva agora, qual seria?",
+   "reminder": "Cirurgia Eletiva",
+   "summary": "CIRURGIA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O meliante envergonhado agradeceria se a gente não contasse isto pra ninguém: {{SELECTION}}",
+   "familiarity": "FRIENDS",
+   "id": "112437",
+   "interrogations": [
+    "Lembranças vergonhosas costumam ficar com você por muito tempo?",
+    "Você aprende alguma coisa passando vergonha?",
+    "Você se considera uma pessoa cheia de vergonha?"
+   ],
+   "question": "Em uma ou duas palavras, resuma a coisa mais vergonhosa que você já fez.",
+   "reminder": "Momento Vergonhoso",
+   "summary": "VERGONHA: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O meliante pão-duro acha que {{SELECTION}} está caro demais hoje em dia.",
+   "familiarity": "FRIENDS",
+   "id": "112439",
+   "interrogations": [
+    "Algo de que você gosta subiu de preço inesperadamente nos últimos anos?",
+    "Tem algum produto que você acha que está superestimado agora?",
+    "Tem algum aumento de preço que afeta seu dia a dia?"
+   ],
+   "question": "O que você acha que está caro DEMAIS hoje em dia?",
+   "reminder": "Coisas Caras!",
+   "starterContent": true,
+   "summary": "CARO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "A ideia do alvo de uma palavra que vai deixar todo mundo aflito: \"{{SELECTION}}\"",
+   "familiarity": "FRIENDS",
+   "id": "112440",
+   "interrogations": [
+    "Qual a sua associação pessoal com essa palavra?",
+    "Você acha que essa palavra é feita pra dar nojo ou pra deixar as pessoas desconfortáveis?",
+    "Você falaria essa palavra pra sua mãe?"
+   ],
+   "question": "Que palavra que não é palavrão você acha que deixaria todo mundo aqui aflito?",
+   "reminder": "Palavra Que Não É Palavrão",
+   "starterContent": true,
+   "summary": "PALAVRA FEIA: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O suspeito já sentiu admiração pelo personagem fictício {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "113177",
+   "interrogations": [
+    "O que você considera qualidades heroicas?",
+    "Me diga três heróis seus, agora, sem pensar.",
+    "Você admira algum personagem fictício hoje? Quem é?"
+   ],
+   "question": "Qual o nome de um personagem fictício (TV, cinema, livros) que você já admirou?",
+   "reminder": "Herói Fictício",
+   "summary": "HERÓI FICTÍCIO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "Se pudesse ouvir um só grupo musical pelo resto da vida, o suspeito escolheria {{SELECTION}}.",
+   "familiarity": "FRIENDS",
+   "id": "113279",
+   "interrogations": [
+    "Diga três músicas favoritas, agora.",
+    "O que faz uma banda virar sua favorita?",
+    "Qual banda você odeia?"
+   ],
+   "question": "Você só pode ouvir um grupo musical pelo resto da vida. Qual vai ser?",
+   "reminder": "MÚSICA PRA VIDA TODA",
+   "starterContent": true,
+   "summary": "MÚSICA PRA SEMPRE: {{SELECTION}}",
+   "x": false
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O suspeito acha que os outros descreveriam a voz dele como \"{{SELECTION}}.\"",
+   "familiarity": "STRANGERS",
+   "id": "113517",
+   "interrogations": [
+    "Só fala um pouquinho.",
+    "Com que animal você acha que sua voz parece?",
+    "Com que famoso sua voz parece?"
+   ],
+   "question": "Que palavra as pessoas usariam pra descrever sua voz?",
+   "reminder": "Som da Voz",
+   "summary": "VOZ: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "LATE",
+   "category": "FORENSICS",
+   "evidence": "O meliante descreve seu emoji mais usado como: {{SELECTION}}",
+   "familiarity": "STRANGERS",
+   "id": "113659",
+   "interrogations": [
+    "Com que frequência você usa emoji?",
+    "Você tende a depender demais de emoji pra se comunicar?"
+   ],
+   "question": "Só com palavras, descreva seu emoji mais usado.",
+   "reminder": "Emoji Mais Usado",
+   "starterContent": true,
+   "summary": "EMOJI: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "Quando pediram pra descrever o emprego de que menos gostou, o sujeito disse \"{{SELECTION}}.\"",
+   "familiarity": "STRANGERS",
+   "id": "113666",
+   "interrogations": [
+    "O que faz você não gostar de um emprego?",
+    "Fala das pessoas de um emprego de que você não gostava.",
+    "Pisca se você não pode falar do seu pior emprego porque está nele agora."
+   ],
+   "question": "Em uma ou duas palavras, qual foi o emprego de que você menos gostou?",
+   "reminder": "Pior Emprego",
+   "summary": "PIOR EMPREGO: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "O suspeito (como aranha) chamaria a atenção do país inteiro tecendo \"{{SELECTION}}\" na teia.",
+   "familiarity": "STRANGERS",
+   "id": "113827",
+   "interrogations": [
+    "Qual o efeito desejado do que você escreveu na teia?",
+    "Me dê outras duas opções que você pensou em escrever na teia.",
+    "Conhece o livro A Menina e o Porquinho? Alguma opinião?"
+   ],
+   "question": "Como aranha, que palavra ou frase curta você teceria na teia pra chamar a atenção do país inteiro?",
+   "reminder": "ESCRITA NA TEIA",
+   "summary": "Teia: \"{{SELECTION}}\""
+  },
+  {
+   "appearance": "EARLY",
+   "category": "PROFILE",
+   "evidence": "O primeiro filme que o suspeito viu no cinema era sobre {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "114006",
+   "interrogations": [
+    "Conta mais da sua primeira ida ao cinema.",
+    "Esse primeiro filme que você viu, você assistiu de novo?",
+    "Como foi seu primeiro filme? Você ficou com medo?"
+   ],
+   "question": "Lembra do primeiro filme que você viu no cinema? Em uma ou duas palavras, era sobre o quê?",
+   "reminder": "Primeiro Filme",
+   "summary": "PRIMEIRO FILME: SOBRE {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "PROFILE",
+   "evidence": "Quando perguntado sobre um prazer simples, o suspeito respondeu \"{{SELECTION}}\".",
+   "familiarity": "FRIENDS",
+   "id": "114417",
+   "interrogations": [
+    "O que te leva pro seu lugar feliz?",
+    "Você é uma pessoa de prazeres simples no geral?",
+    "Descreva outros dois prazeres simples seus, agora."
+   ],
+   "question": "Em uma ou duas palavras, qual prazer simples sempre te deixa de bom humor?",
+   "reminder": "Prazer Simples",
+   "summary": "PRAZER SIMPLES: {{SELECTION}}"
+  },
+  {
+   "appearance": "LATE",
+   "category": "TESTIMONY",
+   "evidence": "O suspeito toparia beber um copo da água do Rio Bravo do parque por: {{SELECTION}}.",
+   "familiarity": "STRANGERS",
+   "id": "114452",
+   "interrogations": [
+    "O que você acha de brinquedos de tronco na água em geral?",
+    "É um copinho só, né? Que mal pode fazer?",
+    "Com que frequência você acha que trocam a água do brinquedo de tronco?"
+   ],
+   "question": "Quanto dinheiro teria que te pagarem pra beber um copo da água do brinquedo de tronco?",
+   "reminder": "Beber Água do Brinquedo de Tronco",
+   "summary": "Água do Tronco: {{SELECTION}}"
+  }
+ ]
+}

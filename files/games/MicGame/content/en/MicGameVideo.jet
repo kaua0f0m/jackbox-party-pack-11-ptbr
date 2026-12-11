@@ -1,0 +1,916 @@
+{
+ "content": [
+  {
+   "backingTrack": "VIDEO/singlePrompt/DroneAttack",
+   "durations": [
+    4.501
+   ],
+   "id": "109174",
+   "name": "droneAttack",
+   "textDescription": "Um drone persegue um homem numa estrada."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/AlarmClockMan",
+   "durations": [
+    2.5
+   ],
+   "id": "109293",
+   "name": "alarmClockMan",
+   "textDescription": "Um despertador barulhento acorda um homem dormindo."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MysticalGirl",
+   "durations": [
+    6.501
+   ],
+   "id": "109294",
+   "name": "mysticalGirl",
+   "textDescription": "Uma figura encapuzada segurando uma vela anda pela floresta."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/GraveDig",
+   "durations": [
+    4.667
+   ],
+   "id": "109433",
+   "name": "graveDig",
+   "textDescription": "Um homem joga terra num buraco com uma pá, enterrando algo."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MegaphoneOnCliff",
+   "durations": [
+    5
+   ],
+   "id": "109601",
+   "name": "megaphoneOnCliff",
+   "textDescription": "Um homem num penhasco grita num megafone."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/UnityHands",
+   "durations": [
+    2.267
+   ],
+   "id": "109602",
+   "name": "unityHands",
+   "textDescription": "Um grupo de pessoas junta as mãos numa roda."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/CornOnTheCob",
+   "durations": [
+    6
+   ],
+   "id": "109609",
+   "name": "cornOnTheCob",
+   "textDescription": "Um garfo espalha manteiga num milho na espiga."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ChristmasWish",
+   "durations": [
+    7.234
+   ],
+   "id": "109610",
+   "name": "christmasWish",
+   "textDescription": "Uma menininha sussurra no ouvido do Papai Noel."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ElderlyRadio",
+   "durations": [
+    2
+   ],
+   "id": "109612",
+   "name": "elderlyRadio",
+   "textDescription": "Uma senhora idosa segura um rádio junto ao ouvido."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/TechnoDj",
+   "durations": [
+    3
+   ],
+   "id": "109784",
+   "name": "technoDj",
+   "textDescription": "Um DJ dançando gira os botões da mesa de som."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/SkydivingMan",
+   "durations": [
+    5
+   ],
+   "id": "109785",
+   "name": "skydivingMan",
+   "textDescription": "Um paraquedista pula de um avião."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/WomanJamming",
+   "durations": [
+    6.434
+   ],
+   "id": "109787",
+   "name": "womanJamming",
+   "textDescription": "Uma mulher de fones de ouvido dança ao som de música."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/VoicemailMessage",
+   "durations": [
+    5.25
+   ],
+   "id": "109788",
+   "name": "voicemailMessage",
+   "textDescription": "Uma secretária eletrônica toca."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/NoComment",
+   "durations": [
+    5
+   ],
+   "id": "109789",
+   "name": "noComment",
+   "textDescription": "Um homem de terno afasta os microfones dos jornalistas."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ConcertCrowd",
+   "durations": [
+    5.801
+   ],
+   "id": "109790",
+   "name": "concertCrowd",
+   "textDescription": "Uma plateia de show pula e comemora durante uma apresentação."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Carolers",
+   "durations": [
+    5
+   ],
+   "id": "109795",
+   "name": "carolers",
+   "textDescription": "Uma mulher abre a porta para cantores de Natal e depois fecha."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ParadeBand",
+   "durations": [
+    6.3
+   ],
+   "id": "109796",
+   "name": "paradeBand",
+   "textDescription": "Um homem assiste a uma banda marcial da janela."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MusicalCard",
+   "durations": [
+    5
+   ],
+   "id": "109797",
+   "name": "musicalCard",
+   "textDescription": "Uma mulher abre um cartão comemorativo e sorri."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/DoctorDiagnosis",
+   "durations": [
+    6
+   ],
+   "id": "109798",
+   "name": "doctorDiagnosis",
+   "textDescription": "Um médico fala e dá tapinhas leves no ombro de um paciente idoso."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Cheers",
+   "durations": [
+    3
+   ],
+   "id": "109799",
+   "name": "cheers",
+   "textDescription": "Amigos brindam com cervejas e taças de vinho."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Unboxing",
+   "durations": [
+    4
+   ],
+   "id": "110099",
+   "name": "unboxing",
+   "textDescription": "Um homem abre uma caixa e pega o que tem dentro."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MusicBox",
+   "durations": [
+    5
+   ],
+   "id": "111206",
+   "name": "musicBox",
+   "textDescription": "Uma caixinha de música aberta com bonequinhos de noivos toca uma melodia."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/GospelChoir",
+   "durations": [
+    3.25
+   ],
+   "id": "111207",
+   "name": "gospelChoir",
+   "textDescription": "Um coral gospel bate palmas e canta com alegria."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/BigProtest",
+   "durations": [
+    4
+   ],
+   "id": "111213",
+   "name": "bigProtest",
+   "textDescription": "Um grupo de pessoas marcha e entoa palavras de ordem num protesto."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Loudspeakers",
+   "durations": [
+    5
+   ],
+   "id": "111317",
+   "name": "loudspeakers",
+   "textDescription": "Um sistema de alto-falantes antigo berra num estacionamento."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/VolumeDown",
+   "durations": [
+    4.8
+   ],
+   "id": "111320",
+   "name": "volumeDown",
+   "textDescription": "Um motorista abaixa o volume do rádio."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ClownTyping",
+   "durations": [
+    6
+   ],
+   "id": "111322",
+   "name": "clownTyping",
+   "textDescription": "Um palhaço digita num notebook e levanta uma sobrancelha."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/WitnessProtection",
+   "durations": [
+    6
+   ],
+   "id": "111324",
+   "name": "witnessProtection",
+   "textDescription": "Um homem em silhueta é entrevistado numa sala escura."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/TortoiseFight",
+   "durations": [
+    4
+   ],
+   "id": "111326",
+   "name": "tortoiseFight",
+   "textDescription": "Duas tartarugas abrem a boca com raiva uma para a outra."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/FootballGame",
+   "durations": [
+    5,
+    4,
+    3
+   ],
+   "id": "111755",
+   "name": "footballGame",
+   "textDescription": "Um time de futebol americano se reúne. Um quarterback passa a bola para um recebedor. A torcida vibra nas arquibancadas."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/RomanticNight",
+   "durations": [
+    5.5,
+    2,
+    4
+   ],
+   "id": "111756",
+   "name": "romanticNight",
+   "textDescription": "Uma mão acende uma vela com um fósforo. Alguém liga uma vitrola. Um homem sorridente guia o par de olhos vendados. O homem põe fruta na boca do par com uma colher, de modo sedutor. Um disco gira na vitrola. O casal dança junto romanticamente."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/BlowdryingHair",
+   "durations": [
+    4.2
+   ],
+   "id": "111801",
+   "name": "blowdryingHair",
+   "textDescription": "Uma mulher seca o cabelo com secador no banheiro."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/DigitalFinger",
+   "durations": [
+    4
+   ],
+   "id": "111803",
+   "name": "digitalFinger",
+   "textDescription": "Um computador futurista com IA escaneia um dedo."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/NoiseMakerFamily",
+   "durations": [
+    3
+   ],
+   "id": "111804",
+   "name": "noiseMakerFamily",
+   "textDescription": "Uma família comemorando um aniversário assopra línguas de sogra."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ElkBugling",
+   "durations": [
+    3.3
+   ],
+   "id": "111810",
+   "name": "elkBugling",
+   "textDescription": "Um alce brame na natureza."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/EavesDropping",
+   "durations": [
+    5
+   ],
+   "id": "111811",
+   "name": "eavesDropping",
+   "textDescription": "Uma mulher bisbilhota ouvindo através da parede."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/TwoFencers",
+   "durations": [
+    5.5
+   ],
+   "id": "111812",
+   "name": "twoFencers",
+   "textDescription": "Dois esgrimistas lutam."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/HonkingHorn",
+   "durations": [
+    2
+   ],
+   "id": "111814",
+   "name": "honkingHorn",
+   "textDescription": "Uma mulher irritada buzina no trânsito."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MovieCouple",
+   "durations": [
+    4
+   ],
+   "id": "111815",
+   "name": "movieCouple",
+   "textDescription": "Dois espectadores levam um susto com algo na tela e derrubam a pipoca."
+  },
+  {
+   "backingTrack": "VIDEO/series/criminalDog/CriminalDog_Car",
+   "durations": [
+    2.8
+   ],
+   "id": "111958",
+   "name": "criminalDogCar",
+   "textDescription": "Um salsicha aperta um botão vermelho e faz um carro explodir."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/BadFlight",
+   "durations": [
+    3,
+    3.2,
+    4
+   ],
+   "id": "112548",
+   "name": "badFlight",
+   "textDescription": "Um avião voa entre as nuvens. Um passageiro está gritando. Um controlador de tráfego aéreo faz contato. O piloto dá um aviso."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/EasterBunny",
+   "durations": [
+    6
+   ],
+   "id": "112610",
+   "name": "easterBunny",
+   "textDescription": "Um coelho gigante pega uma cenoura da geladeira."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/PuppetBusinessman",
+   "durations": [
+    5.5
+   ],
+   "id": "112615",
+   "name": "puppetBusinessman",
+   "textDescription": "Um fantoche azul de camisa e gravata fala."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/NutcrackersInShock",
+   "durations": [
+    2.85
+   ],
+   "id": "112616",
+   "name": "nutcrackersInShock",
+   "textDescription": "Quebra-nozes de Natal abrem a boca em choque, em sincronia."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Bagpipe",
+   "durations": [
+    3.2
+   ],
+   "id": "112618",
+   "name": "bagpipePlayer",
+   "textDescription": "Um homem toca gaita de foles numa ponte."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/HeadInSand",
+   "durations": [
+    4
+   ],
+   "id": "112621",
+   "name": "headInTheSand",
+   "textDescription": "Um homem enfia a cabeça num buraco no chão."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/AlienAbduction",
+   "durations": [
+    5.5
+   ],
+   "id": "112624",
+   "name": "alienAbduction",
+   "textDescription": "Uma vaca é abduzida por uma nave alienígena."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/DinosaurBeach",
+   "durations": [
+    3.7
+   ],
+   "id": "112625",
+   "name": "dinosaurBeach",
+   "textDescription": "Um tiranossauro inflável corre na praia."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/SurpriseParty",
+   "durations": [
+    3
+   ],
+   "id": "112627",
+   "name": "surpriseParty",
+   "textDescription": "Uma mulher entra numa festa surpresa enquanto os convidados comemoram."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Courtroom",
+   "durations": [
+    4.8,
+    2,
+    3
+   ],
+   "id": "112651",
+   "name": "courtroomv3",
+   "textDescription": "Uma advogada se apresenta ao júri no tribunal. Uma juíza bate o martelo. Um cachorro salsicha está preso numa cela."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Meditation",
+   "durations": [
+    2,
+    4.8,
+    2
+   ],
+   "id": "112675",
+   "name": "meditation",
+   "textDescription": "Um ancinho desenha linhas suaves na areia de um jardim zen. Uma professora de ioga fala com a turma. Um aluno de ioga sentado se concentra de olhos fechados. A professora de ioga gesticula para a turma. Pessoas sentadas de pernas cruzadas em tapetes de ioga, de olhos fechados."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/TennisCourt",
+   "durations": [
+    2
+   ],
+   "id": "112693",
+   "name": "tennisCourt",
+   "textDescription": "Vista de cima de duas pessoas jogando tênis."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/LookUp",
+   "durations": [
+    3.7,
+    2.5,
+    4.8
+   ],
+   "id": "112706",
+   "name": "lookUp",
+   "textDescription": "Uma criança puxa a mão do pai. Uma mulher na multidão aponta para o céu. Uma baleia-jubarte nada entre as nuvens. Um homem de óculos encara a baleia."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/GameShow",
+   "durations": [
+    2,
+    2,
+    2.5
+   ],
+   "id": "112707",
+   "name": "gameShow",
+   "textDescription": "Participantes de um game show apertam os botões. Uma participante dá a resposta. Chove dinheiro do teto."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/SoapOpera",
+   "durations": [
+    4.75,
+    2,
+    3
+   ],
+   "id": "112708",
+   "name": "soapOpera",
+   "textDescription": "Um homem explica algo para uma mulher, que dá um tapa nele. O tapa é repetido duas vezes antes de o homem ir embora. Duas mulheres no sofá reagem à cena na TV."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/CliffJumping",
+   "durations": [
+    2.7,
+    2.5,
+    3
+   ],
+   "id": "112722",
+   "name": "cliffjumpingv3",
+   "textDescription": "Dois parapentistas saltam de um penhasco. Uma pessoa fica no penhasco olhando. Um parapentista plana sobre as montanhas."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/RapStudio",
+   "durations": [
+    2.5,
+    4.75,
+    2
+   ],
+   "id": "112773",
+   "name": "rapStudio",
+   "textDescription": "Dois produtores musicais num estúdio apontam para uma tela. Uma caixa de som de grave vibra. Um homem de dreadlocks faz rap no microfone. Um pai sorridente dirige com a esposa e os dois filhos. Uma mão aumenta o volume do som do carro."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Wings",
+   "durations": [
+    3,
+    2.5,
+    3
+   ],
+   "id": "112958",
+   "name": "wings",
+   "textDescription": "Um passarinho amarelo canta no galho de uma árvore. Um homem olhando de binóculo vira devagar. Um bando de pássaros em voo. Alguém limpa até o osso uma coxinha de frango frita."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Itch",
+   "durations": [
+    3,
+    4.3,
+    2.8
+   ],
+   "id": "112960",
+   "name": "itch",
+   "textDescription": "Um homem dá um tapa num inseto no pescoço e faz careta. Um mosquito suga sangue de um dedo. Um homem passa repelente no pulso de um colega de acampamento."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Workout",
+   "durations": [
+    2.2,
+    5.5,
+    3
+   ],
+   "id": "112961",
+   "name": "workout",
+   "textDescription": "Um homem de roupa de ginástica faz elevação de pernas no chão. O homem faz uma série rápida de levantamentos e alongamentos. Dois braços levantam um cachorrinho, que olha para a câmera."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/ASMR",
+   "durations": [
+    2.6,
+    5.4,
+    2
+   ],
+   "id": "112962",
+   "name": "asmr",
+   "textDescription": "Uma mulher arranha um microfone com as unhas.\nEla fala baixinho no microfone. Um homem assistindo ao vídeo dela cancela a inscrição."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Cheerleader",
+   "durations": [
+    2.65
+   ],
+   "id": "113035",
+   "name": "cheerleader",
+   "textDescription": "Uma líder de torcida é jogada para o alto e depois desce."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MonkeyBusiness",
+   "durations": [
+    5
+   ],
+   "id": "113036",
+   "name": "monkeyBusiness",
+   "textDescription": "Um chimpanzé de roupa social desliga o telefone."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/AvocadoLady",
+   "durations": [
+    4
+   ],
+   "id": "113037",
+   "name": "avocadoLady",
+   "textDescription": "Uma mulher sorridente segura um abacate junto ao rosto."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/SlimeFingers",
+   "durations": [
+    2
+   ],
+   "id": "113042",
+   "name": "slimeFingers",
+   "textDescription": "Alguém enfia os dedos numa gosma verde."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MedievalKnight",
+   "durations": [
+    5
+   ],
+   "id": "113047",
+   "name": "medievalKnight",
+   "textDescription": "Um cavaleiro medieval em batalha abaixa a viseira do elmo."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/GolfSwing",
+   "durations": [
+    2.75
+   ],
+   "id": "113051",
+   "name": "golfSwing",
+   "textDescription": "Uma golfista acerta a bola com uma tacada poderosa."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/GhostGuy",
+   "durations": [
+    5
+   ],
+   "id": "113179",
+   "name": "ghostGuy",
+   "textDescription": "Um fantasma de lençol e óculos escuros dança num bosque de outono."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/CloneLab",
+   "durations": [
+    2.6,
+    2,
+    2.6
+   ],
+   "id": "113291",
+   "name": "cloneLab",
+   "textDescription": "Uma cientista põe líquido num tubo de ensaio. Células ampliadas começam a se multiplicar rapidamente. Homens idênticos de terno marcham em sincronia."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/HandInBreeze",
+   "durations": [
+    5
+   ],
+   "id": "113322",
+   "name": "handInBreeze",
+   "textDescription": "Numa estrada no interior, uma mão sente a brisa pela janela do carro."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/GroupMiddleFinger",
+   "durations": [
+    3
+   ],
+   "id": "113323",
+   "name": "groupMiddleFinger",
+   "textDescription": "Um grupo de jovens executivos levanta o dedo do meio em desafio.",
+   "x": true
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/SillyTubeMan",
+   "durations": [
+    4.5
+   ],
+   "id": "113325",
+   "name": "sillyTubeMan",
+   "textDescription": "Um boneco de posto vermelho gigante se debatendo ao vento."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/CreepyDoll",
+   "durations": [
+    4.5
+   ],
+   "id": "113330",
+   "name": "creepyDoll",
+   "textDescription": "Clarões iluminam uma boneca antiga, rachada e sinistra."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MonsterInCloset",
+   "durations": [
+    4.5
+   ],
+   "id": "113334",
+   "name": "monsterInCloset",
+   "textDescription": "Uma porta range ao abrir, e uma mão de monstro entra devagar."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/BigfootTexting",
+   "durations": [
+    4
+   ],
+   "id": "113336",
+   "name": "bigfootTexting",
+   "textDescription": "As mãos peludas do Pé-Grande digitam uma mensagem.",
+   "x": true
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Dissociating",
+   "durations": [
+    5
+   ],
+   "id": "113339",
+   "name": "dissociating",
+   "textDescription": "Um executivo, perdido em pensamentos, enche demais a xícara de café."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/GlowingGift",
+   "durations": [
+    2.75
+   ],
+   "id": "113412",
+   "name": "glowingGift",
+   "textDescription": "Uma mulher abre uma caixa de presente brilhante no Natal."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/WitchyWoman",
+   "durations": [
+    4
+   ],
+   "id": "113539",
+   "name": "witchyWoman",
+   "textDescription": "Uma bruxa sentada num pentagrama lança feitiços sobre uma poção."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/OldCeremony",
+   "durations": [
+    4
+   ],
+   "id": "113540",
+   "name": "oldCeremony",
+   "textDescription": "Mulheres eslavas dançam de mãos dadas em volta de uma árvore."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/BabyTurtle",
+   "durations": [
+    5
+   ],
+   "id": "113542",
+   "name": "babyTurtle",
+   "textDescription": "Uma tartaruguinha se arrasta devagar até o mar."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/MathProfessor",
+   "durations": [
+    5.5
+   ],
+   "id": "113543",
+   "name": "mathProfessor",
+   "textDescription": "Time-lapse de um professor enchendo um quadro-negro enorme de equações."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ClownAlley",
+   "durations": [
+    2.75
+   ],
+   "id": "113548",
+   "name": "clownAlley",
+   "textDescription": "Uma fileira de palhaços de boca aberta numa quermesse."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/UmbrellaBeach",
+   "durations": [
+    3.5
+   ],
+   "id": "113556",
+   "name": "umbrellaBeach",
+   "textDescription": "Uma mulher numa praia com vento luta para segurar o guarda-sol."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Eyeballs",
+   "durations": [
+    2.8
+   ],
+   "id": "113563",
+   "name": "eyeballs",
+   "textDescription": "Um close mostra uma dúzia de olhos se mexendo freneticamente."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/ConchShell",
+   "durations": [
+    4.5
+   ],
+   "id": "113603",
+   "name": "conchShell",
+   "textDescription": "Uma mulher na praia segura uma concha junto ao ouvido."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Seminar",
+   "durations": [
+    3,
+    4.4,
+    2.8
+   ],
+   "id": "114404",
+   "name": "seminar",
+   "textDescription": "Uma mulher bem-vestida sobe ao palco até um púlpito. Ela aponta para uma tela grande atrás dela. Aparece a foto de uma dentadura de corda. A plateia concorda com a cabeça e comenta."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Construction",
+   "durations": [
+    4.5,
+    2.8,
+    2.4
+   ],
+   "id": "114405",
+   "name": "construction",
+   "textDescription": "Operários numa obra discutem planos.\nOperários cortam e quebram material com britadeira.\nUma mão assenta um tijolo.\nUma casa caindo aos pedaços aparece.\nOs operários se parabenizam e batem as mãos."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/RaceCar",
+   "durations": [
+    2.5,
+    3.2,
+    3.1
+   ],
+   "id": "114406",
+   "name": "raceCar",
+   "textDescription": "Um treinador fala com um piloto de corrida. As luzes de largada mudam de vermelho para verde. O carro arranca cantando pneu e acelera pela pista. O carro para no box para a equipe. O carro dispara e cruza a linha de chegada. Vários outros carros cruzam a linha de chegada."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/LateNightOffice",
+   "durations": [
+    2.5,
+    3.5,
+    2.3
+   ],
+   "id": "114407",
+   "name": "lateNightOffice",
+   "textDescription": "A fachada de um prédio de escritórios à noite.\nUm homem observa de binóculo.\nUma sala vazia com várias telas mostrando dados de segurança digital.\nO homem espia de binóculo de novo.\nTrês funcionários dançam e fazem festa em cima de uma mesa.\nO homem abaixa o binóculo sem acreditar."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/PowerOutage",
+   "durations": [
+    4,
+    2,
+    2
+   ],
+   "id": "114415",
+   "name": "powerOutage",
+   "textDescription": "Um engenheiro examina fios numa sala de servidores.\nUm alicate corta um fio azul.\nO horizonte de uma cidade fica no escuro.\nAs luzes se apagam para uma mulher comendo pipoca na sala.\nEla levanta os braços, frustrada.\nO engenheiro digita no computador e sorri."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/Paparazzi",
+   "durations": [
+    3,
+    3.5,
+    2.5
+   ],
+   "id": "114416",
+   "name": "paparazzi",
+   "textDescription": "Dezenas de paparazzi gritam e tiram fotos. Uma loira glamourosa sai de uma limusine. Ela posa para as câmeras. Ela acena e manda um beijo para a multidão. Ela ergue um prêmio dourado, sorrindo."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/Werewolf",
+   "durations": [
+    3
+   ],
+   "id": "114418",
+   "name": "werewolf",
+   "textDescription": "A silhueta de um lobisomem uivando no alto de uma montanha."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/ScaryForest",
+   "durations": [
+    2,
+    3.5,
+    3.3
+   ],
+   "id": "114423",
+   "name": "scaryForest",
+   "textDescription": "Uma mulher corre por uma floresta densa, ao longe. Um close da mulher correndo enquanto olha em volta desesperada. Dois monstros do folclore observam de trás de uns troncos."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/PrincessReading",
+   "durations": [
+    6
+   ],
+   "id": "114426",
+   "name": "princessReading",
+   "textDescription": "Uma princesa vestida de rosa lê num campo gramado."
+  },
+  {
+   "backingTrack": "VIDEO/singlePrompt/EmotionalDance",
+   "durations": [
+    4.7
+   ],
+   "id": "114434",
+   "name": "emotionalDance",
+   "textDescription": "Um funcionário de escritório faz uma dança interpretativa sentado."
+  },
+  {
+   "backingTrack": "VIDEO/threePrompt/DinoDesert",
+   "durations": [
+    5,
+    2.2,
+    3.7
+   ],
+   "id": "114447",
+   "name": "dinoDesert",
+   "textDescription": "Um homem de terno escala uma duna de areia. \nUm dinossauro ruge para ele.\nO homem desce a duna correndo."
+  }
+ ]
+}

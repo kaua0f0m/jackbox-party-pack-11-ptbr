@@ -1,0 +1,1743 @@
+{
+ "content": [
+  {
+   "appearance": "EARLY",
+   "id": "109434",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de morder algo quente demais"
+    }
+   ],
+   "videoId": "109433",
+   "videoTitle": "Cova - Comida Quente"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109435",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "como soa uma ressaca"
+    }
+   ],
+   "videoId": "109433",
+   "videoTitle": "Cova - Ressaca",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109436",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um espirro que nunca sai"
+    }
+   ],
+   "videoId": "109174",
+   "videoTitle": "Ataque de Drone - Espirro"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109605",
+   "soundsToRecord": [
+    {
+     "prompt": "grite uma opinião impopular!"
+    }
+   ],
+   "videoId": "109601",
+   "videoTitle": "Megafone no Penhasco - Opinião Impopular"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109606",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "grite sua sobremesa favorita"
+    }
+   ],
+   "videoId": "109602",
+   "videoTitle": "Mãos Unidas - Sobremesa Favorita"
+  },
+  {
+   "appearance": "LATE",
+   "id": "109608",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som que o Mario faz quando morre"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som que você faz descendo um escorregador gigante"
+    },
+    {
+     "direction": "",
+     "prompt": "diga toda feliz pra alguém que não vão te pegar"
+    }
+   ],
+   "videoId": "112722",
+   "videoTitle": "Salto do Penhasco - Rodada Final"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109613",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "sons que você faria durante uma boa massagem"
+    }
+   ],
+   "videoId": "109609",
+   "videoTitle": "Milho na Espiga - Boa Massagem"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109614",
+   "soundsToRecord": [
+    {
+     "prompt": "explique bem baixinho uma teoria da conspiração em que você acredita"
+    }
+   ],
+   "videoId": "109610",
+   "videoTitle": "Pedido de Natal - Teoria da Conspiração"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109616",
+   "soundsToRecord": [
+    {
+     "prompt": "uma música que um robô amaria"
+    }
+   ],
+   "videoId": "109612",
+   "videoTitle": "Rádio da Vovó - Música de Robô"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109779",
+   "soundsToRecord": [
+    {
+     "prompt": "faça sua melhor imitação de música eletrônica"
+    }
+   ],
+   "videoId": "109612",
+   "videoTitle": "Rádio da Vovó - Eletrônica"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109800",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "exclame o nome de um ator querido"
+    }
+   ],
+   "videoId": "109799",
+   "videoTitle": "Brinde - Ator",
+   "x": true
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109801",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "expulse alguém da sua banda com delicadeza"
+    }
+   ],
+   "videoId": "109798",
+   "videoTitle": "Diagnóstico Médico - Banda"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109803",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "a música de abertura da 20th Century Fox"
+    }
+   ],
+   "videoId": "109796",
+   "videoTitle": "Banda Marcial - 20th Century Fox"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109819",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som que você faz quando encosta num fogão quente"
+    }
+   ],
+   "videoId": "112693",
+   "videoTitle": "Quadra de Tênis - Fogão Quente"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109820",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "entoe o nome de uma doença infeliz"
+    }
+   ],
+   "videoId": "109790",
+   "videoTitle": "Plateia de Show - Doença"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109821",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "defenda-se de uma acusação boba"
+    }
+   ],
+   "videoId": "109789",
+   "videoTitle": "Sem Comentários - Defesa"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109823",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "a Miss Piggy aquecendo a voz"
+    }
+   ],
+   "videoId": "109787",
+   "videoTitle": "Mulher Curtindo - Miss Piggy"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "109827",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "algo que você gritaria antes de pular na piscina"
+    }
+   ],
+   "videoId": "109785",
+   "videoTitle": "Paraquedista - Piscina"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109926",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "o som de um monitor cardíaco descontrolado"
+    }
+   ],
+   "videoId": "109784",
+   "videoTitle": "DJ Eletrônico - Monitor Cardíaco"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "109927",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "o som de um ganso furioso"
+    }
+   ],
+   "videoId": "109784",
+   "videoTitle": "DJ Eletrônico - Ganso Furioso"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "110119",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "algo que um boneco de puxar cordinha diria"
+    }
+   ],
+   "videoId": "110099",
+   "videoTitle": "Unboxing - Boneco de Cordinha"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111233",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "termine com alguém o mais rápido possível, mas com educação"
+    }
+   ],
+   "videoId": "109788",
+   "videoTitle": "Recado na Secretária - Término"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111236",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "um grito de guerra maluco"
+    }
+   ],
+   "videoId": "109790",
+   "videoTitle": "Plateia de Show - Grito de Guerra"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "111238",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "como soa derrubar o celular na própria cara"
+    }
+   ],
+   "videoId": "112693",
+   "videoTitle": "Quadra de Tênis - Celular na Cara"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "111250",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "sua imitação de uma das sinfoniazinhas bobas de Mozart"
+    }
+   ],
+   "videoId": "109796",
+   "videoTitle": "Banda Marcial - Mozart"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111251",
+   "soundsToRecord": [
+    {
+     "prompt": "transforme um rap em cantiga de ninar"
+    }
+   ],
+   "videoId": "111206",
+   "videoTitle": "Caixinha de Música - Rap de Ninar"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111252",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "cantar depois de inspirar muito gás hélio"
+    }
+   ],
+   "videoId": "111206",
+   "videoTitle": "Caixinha de Música - Música de Hélio"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111258",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "entoe o nome de uma moda que você odeia de verdade"
+    }
+   ],
+   "videoId": "111213",
+   "videoTitle": "Grande Protesto - Moda"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111260",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "cante uma música que você era proibido de cantar quando criança"
+    }
+   ],
+   "videoId": "109795",
+   "videoTitle": "Cantores de Natal - Música Proibida"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111510",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "relembre uma festa doida em que você foi"
+    }
+   ],
+   "videoId": "111324",
+   "videoTitle": "Testemunha - Festa"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111513",
+   "soundsToRecord": [
+    {
+     "prompt": "anuncie uma regra que TODA visita da sua casa deve seguir"
+    }
+   ],
+   "videoId": "111317",
+   "videoTitle": "Alto-falantes - Regra da Casa"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "111571",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "carregue um raio laser que vai sair pela sua boca"
+    }
+   ],
+   "videoId": "111326",
+   "videoTitle": "Briga de Tartarugas - Raio Laser"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "111597",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "coisas que podem aparecer no histórico de pesquisa de uma criança de 8 anos"
+    }
+   ],
+   "videoId": "111322",
+   "videoTitle": "Palhaço Digitando - Histórico do Google"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "111645",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "um floreio vocal estilo Mariah Carey"
+    }
+   ],
+   "videoId": "111320",
+   "videoTitle": "Abaixar o Volume - Mariah Carey"
+  },
+  {
+   "appearance": "LATE",
+   "id": "111999",
+   "soundsToRecord": [
+    {
+     "prompt": "sua melhor imitação de uma música de R&B"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de dar uma mordida num marshmallow enorme"
+    },
+    {
+     "prompt": "algo que você não queria ouvir do seu crush"
+    }
+   ],
+   "videoId": "111756",
+   "videoTitle": "Noite Romântica - Rodada Final"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112033",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "uma risada superirritante"
+    }
+   ],
+   "videoId": "111810",
+   "videoTitle": "Alce Bramindo - Risada Irritante"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112035",
+   "soundsToRecord": [
+    {
+     "prompt": "abra bem a boca para o dentista"
+    }
+   ],
+   "videoId": "111801",
+   "videoTitle": "Secador de Cabelo - Abra Bem"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112036",
+   "soundsToRecord": [
+    {
+     "prompt": "o som da internet discada"
+    }
+   ],
+   "videoId": "111803",
+   "videoTitle": "Dedo Digital - Internet Discada"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112037",
+   "soundsToRecord": [
+    {
+     "prompt": "o BWAMMMM de [i]A Origem[/i]"
+    }
+   ],
+   "videoId": "111804",
+   "videoTitle": "Família da Língua de Sogra - A Origem"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112039",
+   "soundsToRecord": [
+    {
+     "prompt": "o som de levar um soco no estômago de surpresa"
+    }
+   ],
+   "videoId": "111814",
+   "videoTitle": "Buzinaço - Soco Surpresa"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112043",
+   "soundsToRecord": [
+    {
+     "prompt": "uma criancinha fazendo barulho de raio laser"
+    }
+   ],
+   "videoId": "111803",
+   "videoTitle": "Dedo Digital - Lasers de Criança"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112046",
+   "soundsToRecord": [
+    {
+     "prompt": "peça desculpas efusivamente o máximo de vezes possível"
+    }
+   ],
+   "videoId": "111812",
+   "videoTitle": "Dois Esgrimistas - Desculpas"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112050",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "como você soa quando está vomitando"
+    }
+   ],
+   "videoId": "111804",
+   "videoTitle": "Família da Língua de Sogra - Vômito"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112051",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "como você soaria levando cócegas sem dó"
+    }
+   ],
+   "videoId": "111814",
+   "videoTitle": "Buzinaço - Cócegas"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112058",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um trombone de vara triste"
+    }
+   ],
+   "videoId": "111804",
+   "videoTitle": "Família da Língua de Sogra - Trombone de Vara"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112065",
+   "soundsToRecord": [
+    {
+     "prompt": "os sons que você faz se espreguiçando de manhã"
+    }
+   ],
+   "videoId": "111814",
+   "videoTitle": "Buzinaço - Espreguiçada Matinal"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112071",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "sua melhor imitação de golfinho"
+    }
+   ],
+   "videoId": "111810",
+   "videoTitle": "Alce Bramindo - Golfinho"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112077",
+   "soundsToRecord": [
+    {
+     "prompt": "os grunhidos de um velhinho jogando tênis"
+    }
+   ],
+   "videoId": "111811",
+   "videoTitle": "Bisbilhotando - Tênis",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112107",
+   "soundsToRecord": [
+    {
+     "prompt": "um gato miando alto"
+    }
+   ],
+   "videoId": "111814",
+   "videoTitle": "Buzinaço - Gato Bravo"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112240",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "faça sua melhor imitação de sirene de ataque aéreo"
+    }
+   ],
+   "videoId": "111326",
+   "videoTitle": "Briga de Tartarugas - Sirene de Ataque Aéreo"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112504",
+   "soundsToRecord": [
+    {
+     "prompt": "diga algo que criança não deve fazer"
+    }
+   ],
+   "videoId": "109293",
+   "videoTitle": "Homem do Despertador - Coisas Proibidas"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112506",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "dê instruções erradas para um pedestre"
+    },
+    {
+     "direction": "",
+     "prompt": "a música que você ouve subindo para o céu"
+    },
+    {
+     "prompt": "grite seu nome masculino favorito"
+    }
+   ],
+   "videoId": "111755",
+   "videoTitle": "Jogo de Futebol Americano - Rodada Final"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112507",
+   "soundsToRecord": [
+    {
+     "prompt": "cante resmungando a letra errada de uma música pop"
+    }
+   ],
+   "videoId": "109294",
+   "videoTitle": "Garota Mística - Música Pop"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112553",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um carro com freio muito ruim"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "dê seu melhor grito de Tarzan"
+    },
+    {
+     "prompt": "algo que o capitão do Titanic pode ter dito"
+    }
+   ],
+   "videoId": "112548",
+   "videoTitle": "Voo Ruim - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112654",
+   "soundsToRecord": [
+    {
+     "prompt": "reclame do seu colega de quarto bagunceiro"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um brinquedo que apita"
+    },
+    {
+     "prompt": "algo que você diria num dia muito ruim"
+    }
+   ],
+   "videoId": "112651",
+   "videoTitle": "Tribunal - Rodada Final"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112658",
+   "soundsToRecord": [
+    {
+     "prompt": "o som de uma plateia de auditório chocada"
+    }
+   ],
+   "videoId": "112616",
+   "videoTitle": "Quebra-Nozes Chocados - Plateia de Auditório"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112662",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "uma buzina de navio sumindo ao longe"
+    }
+   ],
+   "videoId": "112624",
+   "videoTitle": "Abdução Alienígena - Buzina de Navio"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112669",
+   "soundsToRecord": [
+    {
+     "prompt": "um chefão da máfia com voz fininha"
+    }
+   ],
+   "videoId": "112615",
+   "videoTitle": "Fantoche Executivo - Chefão da Máfia"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112676",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma brisa passando suave entre as árvores"
+    },
+    {
+     "prompt": "o som dos seus pensamentos intrusivos"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um balão murchando"
+    }
+   ],
+   "videoId": "112675",
+   "videoTitle": "Meditação - Rodada Final"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112691",
+   "soundsToRecord": [
+    {
+     "prompt": "cante parabéns pra você mesmo como um cantor de bolero"
+    }
+   ],
+   "videoId": "112610",
+   "videoTitle": "Coelho da Páscoa - Parabéns"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112719",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma criança choramingando"
+    },
+    {
+     "prompt": "o som do puro deslumbramento"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de gargarejo com enxaguante bucal"
+    }
+   ],
+   "videoId": "112706",
+   "videoTitle": "Olhe pra Cima - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112720",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "uma briga de casal em língua inventada"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um golpe de caratê"
+    },
+    {
+     "prompt": "algo que você diria depois de ver o pior filme do mundo"
+    }
+   ],
+   "videoId": "112708",
+   "videoTitle": "Novela - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112721",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma buzina de carro fofinha"
+    },
+    {
+     "prompt": "grite o nome de uma banda que você curtia no ensino médio"
+    },
+    {
+     "prompt": "o som da alegria histérica"
+    }
+   ],
+   "videoId": "112707",
+   "videoTitle": "Game Show - Rodada Final"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112735",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "várias buzinas irritadas num engarrafamento"
+    }
+   ],
+   "videoId": "112618",
+   "videoTitle": "Gaiteiro - Buzinas"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112736",
+   "soundsToRecord": [
+    {
+     "prompt": "o som de uma criança procurando os pais no supermercado"
+    }
+   ],
+   "videoId": "112621",
+   "videoTitle": "Cabeça na Areia - Mãe? Pai?"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112774",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "mostre seu melhor beatbox"
+    },
+    {
+     "direction": "",
+     "prompt": "faça um rap de uma cantiga infantil"
+    },
+    {
+     "prompt": "um nome ridículo para um DJ"
+    }
+   ],
+   "videoId": "112773",
+   "videoTitle": "Estúdio de Rap - Rodada Final"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112776",
+   "soundsToRecord": [
+    {
+     "prompt": "recuse algo desesperadamente usando só a palavra “não”"
+    }
+   ],
+   "videoId": "112624",
+   "videoTitle": "Abdução Alienígena - Não"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112778",
+   "soundsToRecord": [
+    {
+     "prompt": "algo que um coral gospel gritaria"
+    }
+   ],
+   "videoId": "112616",
+   "videoTitle": "Quebra-Nozes Chocados - Coral Gospel"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "112783",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de alguém com medo de altura subindo uma escada"
+    }
+   ],
+   "videoId": "112624",
+   "videoTitle": "Abdução Alienígena - Medo de Altura"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "112784",
+   "soundsToRecord": [
+    {
+     "prompt": "gritando para o amor da sua vida que está indo embora"
+    }
+   ],
+   "videoId": "112625",
+   "videoTitle": "Praia dos Dinossauros - Amor da Vida"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112959",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um toque de celular antigo"
+    },
+    {
+     "direction": "",
+     "prompt": "o som de ver algo que parece delicioso"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um cachorro roendo um osso"
+    }
+   ],
+   "videoId": "112958",
+   "videoTitle": "Asas - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112963",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um carro de corrida passando voando"
+    },
+    {
+     "prompt": "algo que um vampiro sedento diria"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o menor grito do mundo"
+    }
+   ],
+   "videoId": "112960",
+   "videoTitle": "Coceira - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112964",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma porta rangendo"
+    },
+    {
+     "prompt": "uma afirmação de amor-próprio"
+    },
+    {
+     "prompt": "o som de alguém tentando levantar um ônibus"
+    }
+   ],
+   "videoId": "112961",
+   "videoTitle": "Malhação - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "112965",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o barulhinho de pezinhos correndo"
+    },
+    {
+     "prompt": "diga seu pedido de fast-food de sempre num sussurro sexy"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som da campainha de resposta errada num game show"
+    }
+   ],
+   "videoId": "112962",
+   "videoTitle": "ASMR - Rodada Final"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113002",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "choro alto, de boca aberta"
+    }
+   ],
+   "videoId": "112625",
+   "videoTitle": "Praia dos Dinossauros - Choro"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113007",
+   "soundsToRecord": [
+    {
+     "prompt": "grite uma palavra que você usa pra chamar alguém quando esquece o nome"
+    }
+   ],
+   "videoId": "112627",
+   "videoTitle": "Festa Surpresa - Nome"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113014",
+   "soundsToRecord": [
+    {
+     "prompt": "diga uma onomatopeia com a voz mais monótona do mundo"
+    }
+   ],
+   "videoId": "111814",
+   "videoTitle": "Buzinaço - Onomatopeia"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113015",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um pterodátilo guinchando"
+    }
+   ],
+   "videoId": "111815",
+   "videoTitle": "Casal no Cinema - Pterodátilo"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113016",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um lobisomem comendo um cara"
+    }
+   ],
+   "videoId": "111815",
+   "videoTitle": "Casal no Cinema - Lobisomem"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113104",
+   "soundsToRecord": [
+    {
+     "prompt": "declare seu pedido de café como se fosse um herói de ação"
+    }
+   ],
+   "videoId": "113047",
+   "videoTitle": "Cavaleiro Medieval - Café"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113169",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "rindo e chorando ao mesmo tempo"
+    }
+   ],
+   "videoId": "113037",
+   "videoTitle": "Moça do Abacate - Rir Chorando"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113219",
+   "soundsToRecord": [
+    {
+     "prompt": "entre em pânico por estar no escuro"
+    }
+   ],
+   "videoId": "113047",
+   "videoTitle": "Cavaleiro Medieval - Pânico no Escuro"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113221",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "um duendezinho travesso rindo de você"
+    }
+   ],
+   "videoId": "113037",
+   "videoTitle": "Moça do Abacate - Duendezinho"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113226",
+   "soundsToRecord": [
+    {
+     "prompt": "informe da forma mais profissional possível que você fez cocô na calça"
+    }
+   ],
+   "videoId": "113036",
+   "videoTitle": "Negócio de Macaco - Confissão Profissional"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113227",
+   "soundsToRecord": [
+    {
+     "prompt": "uma exclamação de raiva"
+    }
+   ],
+   "videoId": "113051",
+   "videoTitle": "Tacada de Golfe - Raiva"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113240",
+   "soundsToRecord": [
+    {
+     "prompt": "grite com alegria seu palavrão favorito"
+    }
+   ],
+   "videoId": "109602",
+   "videoTitle": "Mãos Unidas - Palavrão",
+   "x": true
+  },
+  {
+   "appearance": "LATE",
+   "id": "113292",
+   "soundsToRecord": [
+    {
+     "prompt": "o fiozinho d’água de um bebedouro velho"
+    },
+    {
+     "prompt": "pedindo pra alguém esperar você"
+    },
+    {
+     "prompt": "entoe uma palavra do mundo corporativo"
+    }
+   ],
+   "videoId": "113291",
+   "videoTitle": "Laboratório de Clones - Rodada Final"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113386",
+   "soundsToRecord": [
+    {
+     "prompt": "o som de dor e agonia e mais dor"
+    }
+   ],
+   "videoId": "113325",
+   "videoTitle": "Boneco de Posto - Dor"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113413",
+   "soundsToRecord": [
+    {
+     "prompt": "o som de um coral de anjos"
+    }
+   ],
+   "videoId": "113412",
+   "videoTitle": "Presente Brilhante - Coral de Anjos"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113453",
+   "soundsToRecord": [
+    {
+     "prompt": "vários óóóhs e ááááhs"
+    }
+   ],
+   "videoId": "113179",
+   "videoTitle": "Fantasma Estiloso - Óóóh Ááááh"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113454",
+   "soundsToRecord": [
+    {
+     "prompt": "avise com firmeza a um operador de telemarketing que você está no cadastro NÃO PERTURBE"
+    }
+   ],
+   "videoId": "113036",
+   "videoTitle": "Negócio de Macaco - Telemarketing"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113457",
+   "soundsToRecord": [
+    {
+     "prompt": "o som de liberar a frustração acumulada"
+    }
+   ],
+   "videoId": "112621",
+   "videoTitle": "Cabeça na Areia - Frustração"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113468",
+   "soundsToRecord": [
+    {
+     "prompt": "balbuciando em língua inventada"
+    }
+   ],
+   "videoId": "113325",
+   "videoTitle": "Boneco de Posto - Balbucio"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113470",
+   "soundsToRecord": [
+    {
+     "prompt": "gritando “aqui!” para chamar a atenção de alguém"
+    }
+   ],
+   "videoId": "113325",
+   "videoTitle": "Boneco de Posto - Aqui"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113480",
+   "soundsToRecord": [
+    {
+     "prompt": "sua imitação de um sertanejo bem sofrido"
+    }
+   ],
+   "videoId": "113322",
+   "videoTitle": "Mão ao Vento - Sertanejo"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113483",
+   "soundsToRecord": [
+    {
+     "prompt": "como você soaria enjoado num cruzeiro"
+    }
+   ],
+   "videoId": "113325",
+   "videoTitle": "Boneco de Posto - Enjoo"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113489",
+   "soundsToRecord": [
+    {
+     "prompt": "uma leitura solene de “Brilha, Brilha, Estrelinha”"
+    }
+   ],
+   "videoId": "113330",
+   "videoTitle": "Boneca Sinistra - Estrelinha"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113491",
+   "soundsToRecord": [
+    {
+     "prompt": "uma mensagem de caixa postal grosseira"
+    }
+   ],
+   "videoId": "113603",
+   "videoTitle": "Concha - Caixa Postal"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113500",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "a lista de tarefas de um criminoso"
+    }
+   ],
+   "videoId": "113339",
+   "videoTitle": "Dissociando - Criminoso"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113504",
+   "soundsToRecord": [
+    {
+     "prompt": "pergunte com educação se quem está no banheiro público pode se apressar"
+    }
+   ],
+   "videoId": "113334",
+   "videoTitle": "Monstro no Armário - Banheiro"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113557",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de lutar para vestir uma calça"
+    }
+   ],
+   "videoId": "113556",
+   "videoTitle": "Guarda-sol na Praia - Calça"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113607",
+   "soundsToRecord": [
+    {
+     "prompt": "algo que um Ursinho Carinhoso diria"
+    }
+   ],
+   "videoId": "113330",
+   "videoTitle": "Boneca Sinistra - Ursinho Carinhoso"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113636",
+   "soundsToRecord": [
+    {
+     "prompt": "barulhos irritantes que você faria para encher o saco do seu irmão"
+    }
+   ],
+   "videoId": "113539",
+   "videoTitle": "Bruxa - Encher o Irmão"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113651",
+   "soundsToRecord": [
+    {
+     "prompt": "alguém calculando quanto dar de gorjeta ao garçom"
+    }
+   ],
+   "videoId": "113543",
+   "videoTitle": "Professor de Matemática - Gorjeta"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113661",
+   "soundsToRecord": [
+    {
+     "prompt": "explique mal o teorema de Pitágoras"
+    }
+   ],
+   "videoId": "113543",
+   "videoTitle": "Professor de Matemática - Teorema de Pitágoras"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113717",
+   "soundsToRecord": [
+    {
+     "prompt": "justifique matematicamente uma compra idiota que você fez"
+    }
+   ],
+   "videoId": "113543",
+   "videoTitle": "Professor de Matemática - Compra Idiota"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113718",
+   "soundsToRecord": [
+    {
+     "prompt": "cante qualquer jingle de comercial grudento"
+    }
+   ],
+   "videoId": "113540",
+   "videoTitle": "Cerimônia Antiga - Jingle"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113720",
+   "soundsToRecord": [
+    {
+     "prompt": "uma pessoa com muita sede se arrastando pelo deserto"
+    }
+   ],
+   "videoId": "113542",
+   "videoTitle": "Tartaruguinha - Que... Sede..."
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113725",
+   "soundsToRecord": [
+    {
+     "direction": "",
+     "prompt": "pergunte nervoso “como você se sentiria namorando alguém peludo?”"
+    }
+   ],
+   "videoId": "113336",
+   "videoTitle": "Pé-Grande Digitando - Pelos"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113738",
+   "soundsToRecord": [
+    {
+     "prompt": "um carinha durão contando flexões"
+    }
+   ],
+   "videoId": "113542",
+   "videoTitle": "Tartaruguinha - Flexões"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113832",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma formiga se esforçando para levantar uma batatinha"
+    }
+   ],
+   "videoId": "113556",
+   "videoTitle": "Guarda-sol na Praia - Formiga e Batatinha"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113856",
+   "soundsToRecord": [
+    {
+     "prompt": "diga “Uuuuh” zombando"
+    }
+   ],
+   "videoId": "113548",
+   "videoTitle": "Fileira de Palhaços - Uuuuh"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "113901",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som que você faria se alguém te cutucasse com muita força"
+    }
+   ],
+   "videoId": "113042",
+   "videoTitle": "Dedos na Gosma - Cutucão"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113921",
+   "soundsToRecord": [
+    {
+     "prompt": "cante seu lanche da madrugada favorito"
+    }
+   ],
+   "videoId": "111207",
+   "videoTitle": "Coral Gospel - Lanche da Madrugada"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "113930",
+   "soundsToRecord": [
+    {
+     "prompt": "o “ai, papai” mais longo da história"
+    }
+   ],
+   "videoId": "109601",
+   "videoTitle": "Megafone no Penhasco - AI, PAPAI"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114364",
+   "soundsToRecord": [
+    {
+     "prompt": "solte uma sequência de insultos"
+    }
+   ],
+   "videoId": "109797",
+   "videoTitle": "Cartão Musical - Insultos"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114408",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "cantarole uma musiquinha para si mesmo"
+    },
+    {
+     "prompt": "gritaria e assobios"
+    },
+    {
+     "prompt": "suspire como se estivesse numa novela mexicana"
+    }
+   ],
+   "videoId": "114407",
+   "videoTitle": "Escritório à Noite - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114409",
+   "soundsToRecord": [
+    {
+     "prompt": "um lema de vida de duas palavras"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma motosserra acelerando"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de uma abelha furiosa"
+    }
+   ],
+   "videoId": "114406",
+   "videoTitle": "Carro de Corrida - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114410",
+   "soundsToRecord": [
+    {
+     "prompt": "um nome escandaloso para um professor"
+    },
+    {
+     "prompt": "uma frase motivacional idiota"
+    },
+    {
+     "prompt": "murmúrios impressionados"
+    }
+   ],
+   "videoId": "114404",
+   "videoTitle": "Palestra - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114412",
+   "soundsToRecord": [
+    {
+     "prompt": "descreva distraidamente um arranha-céu"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "arraste o “R” com vontade"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o rangido de uma gangorra enferrujada"
+    }
+   ],
+   "videoId": "114405",
+   "videoTitle": "Obra - Rodada Final"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114413",
+   "soundsToRecord": [
+    {
+     "prompt": "um sexting bem comportado"
+    }
+   ],
+   "videoId": "113336",
+   "videoTitle": "Pé-Grande Digitando - Sexting Comportado",
+   "x": true
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114421",
+   "soundsToRecord": [
+    {
+     "prompt": "um telefonema ameaçador"
+    }
+   ],
+   "videoId": "113603",
+   "videoTitle": "Concha - Ligação Ameaçadora"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "114422",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "uma risada extremamente monótona"
+    }
+   ],
+   "videoId": "113548",
+   "videoTitle": "Fileira de Palhaços - Risada Monótona"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114425",
+   "soundsToRecord": [
+    {
+     "prompt": "o som do terror absoluto, “AHHH”"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "como você soaria correndo uma maratona"
+    },
+    {
+     "prompt": "o que você diria se alguém saísse cedo da sua festa"
+    }
+   ],
+   "videoId": "114423",
+   "videoTitle": "Floresta Assustadora - Rodada Final"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114427",
+   "soundsToRecord": [
+    {
+     "prompt": "o começo de um conto de fadas muito ruim"
+    }
+   ],
+   "videoId": "114426",
+   "videoTitle": "Princesa Lendo - Conto de Fadas"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "114430",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de cair num buraco bem fundo"
+    }
+   ],
+   "videoId": "113035",
+   "videoTitle": "Líder de Torcida - Buraco Fundo"
+  },
+  {
+   "appearance": "EARLY",
+   "id": "114431",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som que um cometa faz quando cai"
+    }
+   ],
+   "videoId": "111958",
+   "videoTitle": "Cachorro Criminoso - Cometa"
+  },
+  {
+   "appearance": "MID-GAME",
+   "countrySpecific": false,
+   "id": "114435",
+   "soundsToRecord": [
+    {
+     "prompt": "sussurre vários tipos de carne com voz sensual"
+    }
+   ],
+   "videoId": "114434",
+   "videoTitle": "Dança Emocionada - Carnes Sussurradas",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "id": "114436",
+   "soundsToRecord": [
+    {
+     "prompt": "um “ai”, “aiii” ou “ui!” bem arrastado"
+    }
+   ],
+   "videoId": "114418",
+   "videoTitle": "Lobisomem - Ai"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114449",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um exercício pesado"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "um grito descontrolado"
+    },
+    {
+     "prompt": "todo sinônimo que você conseguir pensar para a palavra “não”"
+    }
+   ],
+   "videoId": "114447",
+   "videoTitle": "Deserto dos Dinossauros - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114450",
+   "soundsToRecord": [
+    {
+     "prompt": "repita com insistência um nome feminino"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de se admirar no espelho"
+    },
+    {
+     "prompt": "diga “obrigado” com voz de demônio"
+    }
+   ],
+   "videoId": "114416",
+   "videoTitle": "Paparazzi - Rodada Final"
+  },
+  {
+   "appearance": "LATE",
+   "id": "114451",
+   "soundsToRecord": [
+    {
+     "direction": "não use palavras!",
+     "prompt": "cantarolando enquanto arruma a casa"
+    },
+    {
+     "direction": "não use palavras!",
+     "prompt": "o som de um robô desligando"
+    },
+    {
+     "prompt": "exclamações genéricas de frustração"
+    }
+   ],
+   "videoId": "114415",
+   "videoTitle": "Apagão - Rodada Final"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114610",
+   "soundsToRecord": [
+    {
+     "prompt": "algo que você diria antes de tirar a foto de alguém"
+    }
+   ],
+   "videoId": "113323",
+   "videoTitle": "Dedo do Meio em Grupo - Foto",
+   "x": true
+  },
+  {
+   "appearance": "EARLY",
+   "id": "114611",
+   "soundsToRecord": [
+    {
+     "prompt": "canto tirolês agressivo"
+    }
+   ],
+   "videoId": "113548",
+   "videoTitle": "Fileira de Palhaços - Canto Tirolês"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114697",
+   "soundsToRecord": [
+    {
+     "prompt": "um jeito curto de chamar a atenção de alguém"
+    }
+   ],
+   "videoId": "113563",
+   "videoTitle": "Olhos - Atenção"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114748",
+   "soundsToRecord": [
+    {
+     "prompt": "um desejo diabólico"
+    }
+   ],
+   "videoId": "113539",
+   "videoTitle": "Bruxa - Desejo"
+  },
+  {
+   "appearance": "MID-GAME",
+   "id": "114749",
+   "soundsToRecord": [
+    {
+     "prompt": "os ingredientes de uma torta nojenta"
+    }
+   ],
+   "videoId": "113539",
+   "videoTitle": "Bruxa - Torta"
+  }
+ ]
+}

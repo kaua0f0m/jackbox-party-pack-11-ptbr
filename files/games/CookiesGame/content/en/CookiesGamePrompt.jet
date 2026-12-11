@@ -1,0 +1,2203 @@
+{
+ "content": [
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111269",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Fobias Comuns",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111270",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Novas Raças de Pássaros",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111275",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Personagens da Vila Sésamo (Reais OU Criados por Você)",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111276",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Bichos de Estimação Inadotáveis",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111277",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas num Show de Mágica",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111278",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Estão Extintas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111281",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas num Dia de Praia",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111282",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas da Itália",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111283",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Brinquedos de Parquinho Muito Ruins",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111284",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Brinquedos Infantis Quebrados",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111285",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Visto no Set de um Filme Trash",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111286",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Sapatos Extremamente Impraticáveis",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111289",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Criaturas Mágicas e Místicas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111290",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Visto no Laboratório de um Cientista Maluco",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111292",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Um Mascote de Cereal!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111294",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Entidades Paranormais",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111295",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Visto num Dia de Neve",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111296",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas da Sua Gaveta de Tralhas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111299",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê na Casa da Vovó",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111300",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Moram em Casas Mal-Assombradas",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111302",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Chapéus Chiques!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111304",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas com Asas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111305",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Seu Melhor Autorretrato",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111456",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Achado no Fundo de uma Piscina de Bolinhas",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111457",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Vistas em Varginha",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111458",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Bichos Vistos num Zoológico Ruim",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111460",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Ótimos Presentes pro Vovô",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111461",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Insetinhos Esquisitos",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111463",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Filhotes!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111465",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Dão Medo em Criança",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111469",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Vistas no Aeroporto",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "111470",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Acharia numa Fazenda",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112121",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê no Posto de Gasolina",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112122",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Visto numa Despedida de Solteiro(a)",
+   "type": "SECOND",
+   "weights": "DEFAULT",
+   "x": true
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112124",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Fetiches!!!",
+   "type": "SECOND",
+   "weights": "DEFAULT",
+   "x": true
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112125",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Doenças Incomuns",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112126",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas de 1822",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112129",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Bonecas que Ninguém Comprou",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112130",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Vê no Ensaio da Fanfarra",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112131",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Viva Las Vegas!",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112132",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Compradas pelos Ultrarricos",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112133",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Os Cachorros Mais Feios do Brasil",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112138",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Partes de um Carro (Provavelmente)",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112139",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Deixam as Pessoas Ansiosas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112142",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Palhaços Horríveis, Horríveis",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112145",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Visto na Calçada da Fama de Hollywood",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112146",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Algo de um Videogame",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112147",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas Dentro de uma Caverna",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112148",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Sereias, do Jeito Errado",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112150",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Os Homens Mais Sexy do Ano",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112152",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Beijáveis",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112154",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Invenções Antigas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112810",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Veria numa Rotina de Beleza",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112872",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Novos Tipos de Animais Híbridos",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112873",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que o Godzilla Poderia Enfrentar",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112875",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas no Dentista",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112876",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Vê numa Quermesse",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112877",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Pokémon Rejeitados",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112880",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Espaciais Legais!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112881",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Úteis Durante o Apocalipse",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112882",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Mascotes que Ensinam Lições Sobre a Puberdade",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112883",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Veria no Oscar",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112885",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisinhas Minúsculas Vistas Bem de Perto",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112886",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas do Ano 3000",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112887",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Veria num Primeiro Encontro",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112891",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê no Shopping",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112892",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Vistas num Show de Boy Band/K-Pop",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112898",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Perucas Enormes e Elaboradas!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112976",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Vistas na Gincana da Escola",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112977",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas dos Contos de Fadas",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112978",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Feitos Impressionantes da Arquitetura",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112979",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê na Funerária",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112980",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas numa Escola de Ensino Fundamental",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112981",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Vê num Casamento Ruim",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112983",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê num Filme de Ação!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112984",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Presentes Incomuns de Dia dos Namorados",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113075",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Ingredientes da Poção de uma Bruxa",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113076",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Primeiras Tentativas de Inventar o Saxofone",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113079",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Alimentos Recolhidos do Mercado",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113080",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Aparelhos de Ginástica Exclusivos",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113085",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Visto num Grande Festival de Música",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113086",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Fantoches Perturbadores",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113089",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Sanduíches Enormes e Estranhos",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113117",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas na Confraternização do Escritório",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113118",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Vistas na Broadway!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113120",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Veria na Roma Antiga",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113123",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "As Maravilhas do Circo!",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113127",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Vão Valer Muito Um Dia",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113128",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas na Casa dos Sonhos de uma Criança",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "countrySpecific": false,
+   "id": "113129",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas no Transporte Público",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [],
+   "id": "113131",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Máscaras Rejeitadas do Slipknot",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113135",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Plantas MUITO Carnívoras",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113201",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Atletas Olímpicos de Salto Ornamental, em Pleno Salto",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113237",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Bichos de Pelúcia Amaldiçoados",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "NUGGETS",
+   "cookieTypes": "NUGGETS",
+   "customers": [
+    "113066"
+   ],
+   "id": "113348",
+   "shapes": "NUGGETS",
+   "sprinkleTypes": "NUGGETS",
+   "starterContent": false,
+   "text": "Um Mascote de Fast-Food",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "NUGGETS",
+   "cookieTypes": "NUGGETS",
+   "customers": [
+    "113066"
+   ],
+   "id": "113350",
+   "shapes": "NUGGETS",
+   "sprinkleTypes": "NUGGETS",
+   "text": "Um Cachorro Chamado Nugget",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "NUGGETS",
+   "cookieTypes": "NUGGETS",
+   "customers": [
+    "113066"
+   ],
+   "id": "113351",
+   "shapes": "NUGGETS",
+   "sprinkleTypes": "NUGGETS",
+   "text": "Seu Autorretrato, num Nugget",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "NUGGETS",
+   "cookieTypes": "NUGGETS",
+   "customers": [
+    "113066"
+   ],
+   "id": "113352",
+   "shapes": "NUGGETS",
+   "sprinkleTypes": "NUGGETS",
+   "text": "Uma Galinha. Num Nugget.",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "NUGGETS",
+   "cookieTypes": "NUGGETS",
+   "customers": [
+    "113066"
+   ],
+   "id": "113353",
+   "shapes": "NUGGETS",
+   "sprinkleTypes": "NUGGETS",
+   "text": "Um Nugget de Frango que Ganhou Vida",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113391",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Diabinhos Irritantes",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113392",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Barulhentas",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113393",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê em Pesadelos",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113394",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Dinossauros Recém-Descobertos",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113395",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Veria numa Peça da Escola",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113397",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Vistas numa Reforma Mal Feita",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113399",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Móveis Extremamente Desconfortáveis",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113400",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Visto na Idade Média (ou numa Festa Medieval!)",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113403",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas Legais dos Anos 2000",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113404",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Veria num Museu",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113405",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Veria na Floresta Amazônica",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113406",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que Você Veria na CCXP",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113608",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Coisas que Você Vê numa Formatura",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113624",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que as Pessoas Precisam Pra Viver",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113626",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Visto numa Viagem de Carro",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113635",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "Personagens Genéricos de Parque de Diversões",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113758",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Eca, {{BLANK}}! Que nojo!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113759",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Nossa! Que lindo(a) esse(a) seu(sua) {{BLANK}}!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113760",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Ownn! Que gracinha de {{BLANK}}.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113761",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Xô! Tira esse(a) {{BLANK}} daqui!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113762",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Aiaiai! Esse(a) {{BLANK}} machuca!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113763",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Como dizem: não fique com raiva, fique {{BLANK}}\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113764",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Uau... eu não sabia que {{BLANK}} era tão radical!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113765",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Bravo! Bravo! Aplausos para {{BLANK}}!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113767",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Uau! Foi você que fez esse(a) {{BLANK}}?\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113768",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Iiiiiih! {{BLANK}}! Iiiiiih!!!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113769",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Olha, gente! É {{BLANK}}!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113770",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Credo. Como é feio(a) esse(a) {{BLANK}}.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113776",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Ahhh, que {{BLANK}} gostoso(a) e relaxante.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113777",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Esse(a) {{BLANK}} é enorme e impressionante!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113779",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Hum! {{BLANK}} delicioso(a)!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113780",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Querido(a), comprei esse(a) {{BLANK}} só pra você.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113781",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Por Zeus! É {{BLANK}} mitológico(a)!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113782",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Ownn. Que lindinho(a) esse(a) {{BLANK}}.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113783",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Pode pegar {{BLANK}} lá no sótão?\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113785",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Socorro! {{BLANK}}? Tira isso da minha frente!!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113834",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Trouxe {{BLANK}} pro Mostra e Conta!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113835",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Boa! Acabei de pegar {{BLANK}} baratíssimo(a)!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113836",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Desculpe interromper, mas você é {{BLANK}}?\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113837",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Olha! Tô com o bolso cheio de {{BLANK}}!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113838",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Argh. {{BLANK}} chegou.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113839",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Uau! Esse(a) {{BLANK}} é tão majestoso(a)!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113841",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Todo mundo se apaixona por {{BLANK}}!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113842",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "\"Sei lá, esse(a) {{BLANK}} me dá muito arrepio.\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113843",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Some daqui, {{BLANK}} maligno(a)! Some!!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113845",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Minha nossa. Que {{BLANK}} maravilhoso(a).\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113846",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Pare! Não deixe {{BLANK}} entrar!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "113847",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Nossa. Esse(a) {{BLANK}} tá BRAVO(A).\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113566"
+   ],
+   "id": "113848",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas que {{PLAYER}} Odeia",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113566"
+   ],
+   "id": "113849",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "As Coisas Favoritas de {{PLAYER}}",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113566"
+   ],
+   "id": "113850",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Ei, {{PLAYER}}! Fiz Isto Pra Você!",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113566"
+   ],
+   "id": "113851",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Objetos do Passado de {{PLAYER}}",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113566"
+   ],
+   "id": "113852",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Visto na Imaginação de {{PLAYER}}",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GOTH",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113653"
+   ],
+   "id": "113896",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Doces... Só que ASSUSTADORES",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GOTH",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113653"
+   ],
+   "id": "113897",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Bichos de Estimação, Mas Tipo, Bichos MALIGNOS",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GOTH",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113653"
+   ],
+   "id": "113898",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Coisas Superassustadoras de Cemitério",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GOTH",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113653"
+   ],
+   "id": "113899",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Animais Emo",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GOTH",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113653"
+   ],
+   "id": "113900",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "Pássaros, Mas Góticos",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GINGERBREAD",
+   "cookieTypes": "GINGERBREAD",
+   "customers": [
+    "113657"
+   ],
+   "id": "113955",
+   "shapes": "GINGERBREAD",
+   "sprinkleTypes": "GINGERBREAD",
+   "text": "O Pai Perfeito",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GINGERBREAD",
+   "cookieTypes": "GINGERBREAD",
+   "customers": [
+    "113657"
+   ],
+   "id": "113956",
+   "shapes": "GINGERBREAD",
+   "sprinkleTypes": "GINGERBREAD",
+   "text": "Um Filho! Um Filho de Gengibre!",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GINGERBREAD",
+   "cookieTypes": "GINGERBREAD",
+   "customers": [
+    "113657"
+   ],
+   "id": "113958",
+   "shapes": "GINGERBREAD",
+   "sprinkleTypes": "GINGERBREAD",
+   "text": "Uma Filha! Uma Filha de Gengibre!",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GINGERBREAD",
+   "cookieTypes": "GINGERBREAD",
+   "customers": [
+    "113657"
+   ],
+   "id": "113959",
+   "shapes": "GINGERBREAD",
+   "sprinkleTypes": "GINGERBREAD",
+   "text": "Uma Tia Deliciosamente Maluca",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "GINGERBREAD",
+   "cookieTypes": "GINGERBREAD",
+   "customers": [
+    "113657"
+   ],
+   "id": "113960",
+   "shapes": "GINGERBREAD",
+   "sprinkleTypes": "GINGERBREAD",
+   "text": "Um Membro de uma Turma de Amigos Chamada \"Os Caras\"",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114089",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "“Tive aquele pesadelo com {{BLANK}} de novo...”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114091",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Uau, nunca vi {{BLANK}} de verdade antes!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114096",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Cuidado! Isto é {{BLANK}} muito raro(a).”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114098",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Hum! Olha só esse(a) {{BLANK}} atrevido(a)!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114099",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "“Diga oi pro seu encontro às cegas: {{BLANK}}!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114101",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "“Partiu, mas não será esquecido(a). Descanse em paz, {{BLANK}}.”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114106",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Sempre a madrinha, nunca {{BLANK}}.”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114107",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Ahh, nada como {{BLANK}} bem refrescante.”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "THREE",
+   "customers": [
+    "113992"
+   ],
+   "id": "114109",
+   "shapes": "THREE",
+   "sprinkleTypes": "THREE",
+   "text": "Animais Novos e Raros",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "THREE",
+   "customers": [
+    "113992"
+   ],
+   "id": "114110",
+   "shapes": "THREE",
+   "sprinkleTypes": "THREE",
+   "text": "Brinquedos Novos e Legais",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "THREE",
+   "customers": [
+    "113992"
+   ],
+   "id": "114111",
+   "shapes": "THREE",
+   "sprinkleTypes": "THREE",
+   "text": "Coisas do Circo",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "THREE",
+   "customers": [
+    "113992"
+   ],
+   "id": "114112",
+   "shapes": "THREE",
+   "sprinkleTypes": "THREE",
+   "text": "Coisas que Você Vê nos Sonhos",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "THREE",
+   "customers": [
+    "113992"
+   ],
+   "id": "114113",
+   "shapes": "THREE",
+   "sprinkleTypes": "THREE",
+   "text": "Um Novo Tipo de Criatura Lendária ou Monstro",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114129",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“{{BLANK}}? Eca. Que vergonha...”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114130",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "“Por favor, não conta pra ninguém do meu(minha) {{BLANK}} horrível.”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114131",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Uau! Esses(as) {{BLANK}} estão voando das prateleiras!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114137",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "“Nossa. Queria ser tão legal quanto {{BLANK}}.”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114139",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"Hum, olha só esse(a) {{BLANK}} paquerador(a).\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114141",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Ooooh, olha que {{BLANK}} metido(a) a rico(a)!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114142",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Aaaah!!! {{BLANK}}! Aaaaah!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114146",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "“Estou encantado(a) com esse(a) {{BLANK}} maravilhoso(a)!”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114148",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "text": "“Sempre que vejo {{BLANK}} eu fico sentimental.”",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "customers": [
+    "113830"
+   ],
+   "id": "114177",
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "starterContent": false,
+   "text": "\"A Geração Z AMA {{BLANK}}!\"",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  }
+ ]
+}

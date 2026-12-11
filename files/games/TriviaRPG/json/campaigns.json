@@ -1,0 +1,866 @@
+{
+ "payload": [
+  {
+   "campaignID": "ForestCampaignStart0",
+   "campaignName": "Início da Floresta",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "campaignIDs": [
+      "ForestCampaignPath0",
+      "ForestCampaignPath1"
+     ],
+     "doIntro": true,
+     "doOutroRun": true
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath0",
+   "campaignName": "A Trilha do Coelho Moleza",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Goobicle",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "ReverseMultipleChoice",
+     "monsterConfigID": "Sneaklops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "campaignIDs": [
+      "ForestCampaignPath2",
+      "ForestCampaignPath3"
+     ],
+     "doOutro": true
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath1",
+   "campaignName": "O Caminho do Guerreiro",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Bushclops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": false,
+     "itemIDs": [
+      "world1TestSelfHealPotion",
+      "world1TestAttackPotion",
+      "hintPotion"
+     ],
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "ForestCampaignPath4",
+      "ForestCampaignPath5"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath2",
+   "campaignName": "A Bolsa ou a Vida",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutroRun": true,
+     "itemIDs": [
+      "world1TestAttackPotion",
+      "defendPotion",
+      "hintPotion"
+     ]
+    },
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Greedy Joe",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "ForestCampaignPath6",
+      "ForestCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath3",
+   "campaignName": "A Passagem do Perigo",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutroRun": true,
+     "itemIDs": [
+      "world1TestAttackPotion",
+      "world1TestSelfHealPotion",
+      "hintPotion"
+     ]
+    },
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Big Stick Joe",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "ReverseMultipleChoice",
+     "monsterConfigID": "Mega-Sneaklops",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "ForestCampaignPath6",
+      "ForestCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath4",
+   "campaignName": "A Estrada do Ouro Precioso",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Bushclops",
+     "doIntro": true,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Greedy Joe",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "ForestCampaignPath6",
+      "ForestCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath5",
+   "campaignName": "As Provações da Parceria",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": true,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Big Stick Joe",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "ReverseMultipleChoice",
+     "monsterConfigID": "Mega-Sneaklops",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "ForestCampaignPath6",
+      "ForestCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath6",
+   "campaignName": "Gaste Antes que Te Gastem",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutro": true,
+     "useSpecialBackground": true,
+     "itemIDs": [
+      "world1TestSelfHealPotion",
+      "hintPotion",
+      "world1TestAttackPotion"
+     ]
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Me The Ogre",
+     "doIntro": true,
+     "doOutro": true,
+     "doScoreboard": true
+    }
+   ]
+  },
+  {
+   "campaignID": "ForestCampaignPath7",
+   "campaignName": "Descanse Antes de Desabar",
+   "worldIndex": 1,
+   "encounters": [
+    {
+     "triviaType": "HealingRiddle",
+     "monsterConfigID": "RiddleRaven",
+     "useSpecialBackground": true,
+     "doIntro": true,
+     "doOutro": true
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Me The Ogre",
+     "doIntro": true,
+     "doOutro": true,
+     "doScoreboard": true
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignStart0",
+   "campaignName": "Início do Deserto",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "campaignIDs": [
+      "DesertCampaignPath0",
+      "DesertCampaignPath1"
+     ],
+     "doIntro": true,
+     "doOutroRun": true
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath0",
+   "campaignName": "A Jornada Escaldante",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Spikeclops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": false,
+     "doOutroRun": true,
+     "itemIDs": [
+      "world1TestSelfHealPotion",
+      "defendPotion",
+      "world1TestAttackPotion"
+     ]
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "DesertCampaignPath2",
+      "DesertCampaignPath3"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath1",
+   "campaignName": "Uma Trilha Seca e Simples",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "ReverseMultipleChoice",
+     "monsterConfigID": "Dry Sneaklops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": false,
+     "doOutroRun": true,
+     "itemIDs": [
+      "defendPotion",
+      "world1TestAttackPotion",
+      "hintPotion"
+     ]
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "DesertCampaignPath4",
+      "DesertCampaignPath5"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath2",
+   "campaignName": "As Dunas do Perigo",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "ReverseMultipleChoice",
+     "monsterConfigID": "Spikeclops",
+     "doIntro": true,
+     "doOutroRun": true,
+     "doScoreboard": false
+    },
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Image",
+     "monsterConfigID": "Hiss'o'Miss",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "DesertCampaignPath6",
+      "DesertCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath3",
+   "campaignName": "A Miragem Monetária",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": true,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Spikeclops",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "Image",
+     "monsterConfigID": "Hiss'o'Miss",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "DesertCampaignPath6",
+      "DesertCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath4",
+   "campaignName": "Um Cactal Espinhoso",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Mega-Spikeclops",
+     "doIntro": true,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": false,
+     "doOutroRun": true,
+     "itemIDs": [
+      "defendPotion",
+      "autoRevivePotion",
+      "hintPotion"
+     ]
+    },
+    {
+     "triviaType": "Image",
+     "monsterConfigID": "Hiss'o'Miss",
+     "doIntro": false,
+     "doOutro": false,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "DesertCampaignPath6",
+      "DesertCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath5",
+   "campaignName": "O Sertão dos Dodóis",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Mega-Spikeclops",
+     "doIntro": true,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Image",
+     "monsterConfigID": "Hiss'o'Miss",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "DesertCampaignPath6",
+      "DesertCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath6",
+   "campaignName": "Ofertas de Matar",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutroRun": true,
+     "useSpecialBackground": true,
+     "itemIDs": [
+      "world1TestSelfHealPotion",
+      "hintPotion",
+      "defendPotion"
+     ]
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Bomb Mirage",
+     "doIntro": true,
+     "doOutro": true,
+     "doScoreboard": true
+    }
+   ]
+  },
+  {
+   "campaignID": "DesertCampaignPath7",
+   "campaignName": "Descanse Antes de Descansar em Paz",
+   "worldIndex": 2,
+   "encounters": [
+    {
+     "triviaType": "HealingRiddle",
+     "monsterConfigID": "RiddleRaven",
+     "useSpecialBackground": true,
+     "doIntro": true,
+     "doOutro": true
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Bomb Mirage",
+     "doIntro": true,
+     "doOutro": true,
+     "doScoreboard": true
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignStart0",
+   "campaignName": "Início do Pico",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "campaignIDs": [
+      "PeakCampaignPath0",
+      "PeakCampaignPath1"
+     ],
+     "doIntro": true,
+     "doOutroRun": true
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath0",
+   "campaignName": "O Cume dos Confusos",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Brainclops",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "MultiSelectionChoice",
+     "monsterConfigID": "Brainclops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "PeakCampaignPath2",
+      "PeakCampaignPath3"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath1",
+   "campaignName": "Uma Subida Suave",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "ReverseMultipleChoice",
+     "monsterConfigID": "Psycheclops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Brainclops",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "PeakCampaignPath4",
+      "PeakCampaignPath5"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath2",
+   "campaignName": "Cuidado: Queda de Fortunas",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": true,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": false,
+     "doOutroRun": true,
+     "itemIDs": [
+      "autoRevivePotion",
+      "defendPotion",
+      "world1TestAttackPotion"
+     ]
+    },
+    {
+     "triviaType": "Image",
+     "monsterConfigID": "Minerallax",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutro": true,
+     "campaignIDs": [
+      "PeakCampaignPath6",
+      "PeakCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath3",
+   "campaignName": "Uma Escalada Íngreme",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutroRun": true,
+     "itemIDs": [
+      "autoRevivePotion",
+      "defendPotion",
+      "world1TestAttackPotion"
+     ]
+    },
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Minerallax",
+     "doIntro": false,
+     "doOutroRun": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "PeakCampaignPath6",
+      "PeakCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath4",
+   "campaignName": "Preços nas Alturas",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": true,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": false,
+     "doOutroRun": true,
+     "itemIDs": [
+      "autoRevivePotion",
+      "defendPotion",
+      "world1TestAttackPotion"
+     ]
+    },
+    {
+     "triviaType": "Image",
+     "monsterConfigID": "Minerallax",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "PeakCampaignPath6",
+      "PeakCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath5",
+   "campaignName": "Subindo as Apostas",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutroRun": true,
+     "itemIDs": [
+      "autoRevivePotion",
+      "defendPotion",
+      "hintPotion"
+     ]
+    },
+    {
+     "triviaType": "ListIt",
+     "monsterConfigID": "ListItTreasure",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "MultipleChoice",
+     "monsterConfigID": "Minerallax",
+     "doIntro": false,
+     "doOutroRun": true,
+     "doScoreboard": true
+    },
+    {
+     "triviaType": "Map",
+     "monsterConfigID": "Map",
+     "doIntro": false,
+     "doOutroRun": true,
+     "campaignIDs": [
+      "PeakCampaignPath6",
+      "PeakCampaignPath7"
+     ]
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath6",
+   "campaignName": "Últimas Ofertas Antes da Extrema-Unção",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "Shop",
+     "monsterConfigID": "Shop",
+     "doIntro": true,
+     "doOutro": true,
+     "useSpecialBackground": true,
+     "itemIDs": [
+      "autoRevivePotion",
+      "defendPotion",
+      "hintPotion"
+     ]
+    },
+    {
+     "triviaType": "MultiTrivia",
+     "monsterConfigID": "Bookwyrm",
+     "doIntro": true,
+     "doOutro": true,
+     "doScoreboard": true
+    }
+   ]
+  },
+  {
+   "campaignID": "PeakCampaignPath7",
+   "campaignName": "Descanse Antes da Prova Final",
+   "worldIndex": 5,
+   "encounters": [
+    {
+     "triviaType": "HealingRiddle",
+     "monsterConfigID": "RiddleRaven",
+     "useSpecialBackground": true,
+     "doIntro": true,
+     "doOutro": true
+    },
+    {
+     "triviaType": "MultiTrivia",
+     "monsterConfigID": "Bookwyrm",
+     "doIntro": true,
+     "doOutro": true,
+     "doScoreboard": true
+    }
+   ]
+  }
+ ]
+}

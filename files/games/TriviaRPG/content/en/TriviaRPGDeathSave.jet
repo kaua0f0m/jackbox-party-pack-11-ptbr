@@ -1,0 +1,186 @@
+{
+ "content": [
+  {
+   "correct": true,
+   "id": "106983",
+   "question": "A maioria das pessoas tem 24 costelas."
+  },
+  {
+   "correct": true,
+   "id": "106984",
+   "question": "Existem 7 continentes."
+  },
+  {
+   "correct": false,
+   "id": "106985",
+   "question": "O Facebook foi lançado antes do Orkut."
+  },
+  {
+   "correct": false,
+   "id": "106986",
+   "question": "Bill Pullman é o protagonista de [i]Twister[/i]."
+  },
+  {
+   "correct": true,
+   "id": "106987",
+   "question": "Lizzo gravou a música “Pink” para o filme [i]Barbie[/i]."
+  },
+  {
+   "correct": true,
+   "id": "106988",
+   "question": "O Teorema de Pitágoras diz que a2+b2 = c2."
+  },
+  {
+   "correct": true,
+   "id": "106989",
+   "question": "Muhammad Ali foi medalhista de ouro olímpico."
+  },
+  {
+   "correct": true,
+   "id": "106990",
+   "question": "A Revolta dos Boxers aconteceu na China."
+  },
+  {
+   "correct": false,
+   "id": "106991",
+   "question": "A Susi é integrante da [i]Turma da Mônica[/i]."
+  },
+  {
+   "correct": true,
+   "id": "106992",
+   "question": "A Susi é uma boneca da Estrela."
+  },
+  {
+   "correct": false,
+   "id": "106993",
+   "question": "O Gol é um modelo de carro da Fiat."
+  },
+  {
+   "correct": true,
+   "id": "106994",
+   "question": "O Banco Imobiliário é um jogo da Estrela."
+  },
+  {
+   "correct": true,
+   "id": "106995",
+   "question": "O chocolate Crunch tem flocos de arroz crocantes."
+  },
+  {
+   "correct": true,
+   "id": "106996",
+   "question": "Afrodite é a deusa grega da beleza."
+  },
+  {
+   "correct": false,
+   "id": "106997",
+   "question": "H.G. Wells escreveu [i]Vinte Mil Léguas Submarinas[/i]."
+  },
+  {
+   "correct": true,
+   "countrySpecific": true,
+   "id": "106998",
+   "question": "Nenê jogou na NBA pelo Denver Nuggets."
+  },
+  {
+   "correct": true,
+   "id": "106999",
+   "question": "O Urso Paddington foi acolhido pela família Brown."
+  },
+  {
+   "correct": false,
+   "id": "107000",
+   "question": "O sashimi é enrolado no arroz."
+  },
+  {
+   "correct": false,
+   "id": "107001",
+   "question": "Tecnicamente, a grafia correta é “Sexta feira Santa”."
+  },
+  {
+   "correct": true,
+   "id": "107002",
+   "question": "Tecnicamente, a grafia correta é “Sexta-feira Santa”."
+  },
+  {
+   "correct": false,
+   "id": "107057",
+   "question": "A famosíssima “Floresta Azul” fica na Alemanha."
+  },
+  {
+   "correct": true,
+   "id": "107058",
+   "question": "O bolo Floresta Negra é famoso pelo recheio de cereja."
+  },
+  {
+   "correct": true,
+   "id": "107059",
+   "question": "O Snoopy é um beagle."
+  },
+  {
+   "correct": false,
+   "id": "107060",
+   "question": "O Scooby-Doo é um são-bernardo."
+  },
+  {
+   "correct": true,
+   "id": "107061",
+   "question": "A Lassie é uma collie."
+  },
+  {
+   "correct": true,
+   "id": "107062",
+   "question": "O Sudão é o país com mais pirâmides."
+  },
+  {
+   "correct": false,
+   "id": "107063",
+   "question": "O livro [i]Jurassic Park[/i] foi escrito por John Grisham."
+  },
+  {
+   "correct": true,
+   "id": "107064",
+   "question": "[i]Suits[/i] foi a série mais vista na Netflix em 2023."
+  },
+  {
+   "correct": false,
+   "countrySpecific": true,
+   "id": "107065",
+   "question": "[i]Sintonia[/i] foi a série mais vista na Netflix em 2023."
+  },
+  {
+   "correct": false,
+   "id": "107066",
+   "question": "A África tem partes em 3 dos 4 hemisférios."
+  },
+  {
+   "correct": false,
+   "id": "107067",
+   "question": "A icterícia é uma doença que deixa a pele azul."
+  },
+  {
+   "correct": false,
+   "id": "107068",
+   "question": "Lionel Messi jogou pelos EUA na Copa do Mundo de 2005."
+  },
+  {
+   "correct": true,
+   "id": "107070",
+   "question": "O Tiranossauro Rex viveu no período Cretáceo."
+  },
+  {
+   "correct": true,
+   "id": "107071",
+   "question": "A atmosfera de Vênus é composta principalmente de gás carbônico."
+  },
+  {
+   "correct": true,
+   "id": "107072",
+   "question": "A Guerra dos Cem Anos durou 116 anos."
+  },
+  {
+   "correct": false,
+   "id": "107073",
+   "question": "Tradicionalmente, a gemada NÃO leva ovo."
+  }
+ ]
+}

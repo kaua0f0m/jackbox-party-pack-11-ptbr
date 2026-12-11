@@ -1,0 +1,6502 @@
+{
+ "content": [
+  {
+   "id": "106621",
+   "punchlines": [
+    "no maior campeonato de nerds",
+    "e agora você tem que lutar pra manter o trono",
+    "e é arrastado pra fora pro verdadeiro vencedor",
+    "pra servir de comida pro todo-poderoso Sarlacc"
+   ],
+   "setup": "tirar o primeiro lugar",
+   "type": "GOOD"
+  },
+  {
+   "id": "106622",
+   "punchlines": [
+    "com um croissant",
+    "mas você é péssimo pra julgar caráter",
+    "mas quando ouve a pessoa falar você vaza na hora"
+   ],
+   "setup": "amor à primeira vista",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106623",
+   "punchlines": [
+    "vindo desta casa mal-assombrada",
+    "é o Drácula bebê",
+    "saindo da boca de um jumento",
+    "mas o bebê ri igual o Steve Urkel"
+   ],
+   "setup": "risada de bebê",
+   "type": "GOOD"
+  },
+  {
+   "id": "106624",
+   "punchlines": [
+    "depois de limpar o que o cachorro fez",
+    "pra fazer uma toga",
+    "na cama da sua festa do pijama nesta casa mal-assombrada"
+   ],
+   "setup": "lençol limpo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106625",
+   "punchlines": [
+    "é a única coisa passando na TV",
+    "numa gangue",
+    "mas elas literalmente viram ouro",
+    "invadindo um ônibus de festa"
+   ],
+   "setup": "as Supergatas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106626",
+   "punchlines": [
+    "mas você sentou no refrigerante",
+    "mas só VOCÊ acha que é um encontro",
+    "com minha madrasta malvada"
+   ],
+   "setup": "um encontro no cinema",
+   "type": "GOOD"
+  },
+  {
+   "id": "106627",
+   "punchlines": [
+    "só o bafo quente de um ciclope",
+    "vinda dos incêndios da cidade",
+    "no inferno",
+    "derretendo a plataforma de gelo da Antártida"
+   ],
+   "setup": "uma brisa quentinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "106628",
+   "punchlines": [
+    "cheio de aranhas vivas",
+    "dentro de uma fralda",
+    "despejado em cima de você na igreja"
+   ],
+   "setup": "dim sum fumegante no domingo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106629",
+   "punchlines": [
+    "e eles mudaram de forma irreversível",
+    "do emprego horrível que suga a alma",
+    "com seis galinhas, um porco e um cavalo",
+    "do médico com trinta costelas a mais"
+   ],
+   "setup": "seu ente querido voltando pra casa",
+   "type": "GOOD"
+  },
+  {
+   "id": "106630",
+   "punchlines": [
+    "com carne moída",
+    "mas está abaixo de zero e é pra sobreviver",
+    "com o cachorro mais feio do mundo"
+   ],
+   "setup": "ficar de conchinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "106632",
+   "punchlines": [
+    "num demônio",
+    "antes de a fralda do bebê vazar",
+    "nesta abóbora paqueradora",
+    "com dentes amarelos e gelados",
+    "num dragão"
+   ],
+   "setup": "um sorriso caloroso",
+   "type": "GOOD"
+  },
+  {
+   "id": "106634",
+   "punchlines": [
+    "é mais ou menos",
+    "e pela última vez",
+    "dentro do seu quarto à noite",
+    "saindo pelo seu nariz",
+    "desculpa, é uma cachoeira de manteiga. Manteiga fervendo."
+   ],
+   "setup": "ver uma cachoeira pela primeira vez",
+   "type": "GOOD"
+  },
+  {
+   "id": "106635",
+   "punchlines": [
+    "tipo naquele filme \"Ela é Demais\"",
+    "estranhamente pelo fantasma de Napoleão",
+    "mas o tema é \"A Caçada\""
+   ],
+   "setup": "ser chamado pra dançar na festa",
+   "type": "GOOD"
+  },
+  {
+   "id": "106636",
+   "punchlines": [
+    "mas eles estão na fase Coldplay",
+    "sem nenhum integrante original",
+    "ingressos a 5 mil reais",
+    "a mamãe não gosta da sua banda favorita, então você não vai"
+   ],
+   "setup": "sua banda favorita ao vivo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106637",
+   "punchlines": [
+    "se despedir do seu advogado",
+    "com um esquisitinho fedido",
+    "de um cacto",
+    "mas foi tão profundo que eu absorvi a pessoa pra dentro de mim"
+   ],
+   "setup": "um abraço bem apertado",
+   "type": "GOOD"
+  },
+  {
+   "id": "106639",
+   "punchlines": [
+    "por um sanduíche comum",
+    "da Mesbla",
+    "pra ajudar a pagar seu PC gamer de 5 mil reais"
+   ],
+   "setup": "um vale-presente de 20 reais",
+   "type": "GOOD"
+  },
+  {
+   "id": "106640",
+   "punchlines": [
+    "dentro da sua camisa",
+    "mas o café é diarreia e a torta é um lixo",
+    "na pior lanchonete do mundo",
+    "servido pra você no Vale da Morte, EUA"
+   ],
+   "setup": "torta quentinha e café fresco",
+   "type": "GOOD"
+  },
+  {
+   "id": "106641",
+   "punchlines": [
+    "mas você tem mil joanetes",
+    "é o casamento do seu ex",
+    "e cair na frente de todo mundo",
+    "por onze horas seguidas"
+   ],
+   "setup": "dançar num casamento",
+   "type": "GOOD"
+  },
+  {
+   "id": "106642",
+   "punchlines": [
+    "mas a mão da pessoa está encharcada de suor",
+    "com você mesmo, seu solitário nojento",
+    "com um polvo",
+    "que você acabou de arrancar de um zumbi com um facão",
+    "porque você está numa situação estilo Bird Box"
+   ],
+   "setup": "andar de mãos dadas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106643",
+   "punchlines": [
+    "assado no bumbum",
+    "que tem um cheirinho de peixe",
+    "que te dá queimadura de terceiro grau"
+   ],
+   "setup": "pão quentinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "106644",
+   "punchlines": [
+    "que se chama Mordedor",
+    "e ficar com alergia de cabra",
+    "O MAIOR BEBÊ DE TODOS OS TEMPOS!!!!",
+    "mas você está de luva de forno",
+    "no Mundo da Taxidermia"
+   ],
+   "setup": "fazer carinho num cabritinho",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "106645",
+   "punchlines": [
+    "só alcaçuz preto duro",
+    "só agulhas",
+    "que vira pó na sua boca de morto-vivo",
+    "com sabor de tempero de churrasco"
+   ],
+   "setup": "doces de Halloween",
+   "type": "GOOD"
+  },
+  {
+   "id": "106646",
+   "punchlines": [
+    "só peidos",
+    "dentro do consultório do seu terapeuta",
+    "vindo de dentro dessa caixa de correio???",
+    "mas a pessoa tem cheiro de... lobo?"
+   ],
+   "setup": "o cheiro de quem você ama",
+   "type": "GOOD"
+  },
+  {
+   "id": "106647",
+   "punchlines": [
+    "foi cancelado",
+    "mas você é o Ebenezer Scrooge",
+    "e você acabou de gastar 110 mil reais em presentes",
+    "comemorar a Véspera de Gorblax no planeta Xilitol"
+   ],
+   "setup": "as festas de fim de ano",
+   "type": "GOOD"
+  },
+  {
+   "id": "106648",
+   "punchlines": [
+    "vindo do seu Big Mac",
+    "exalando do seu fiofó",
+    "o hálito",
+    "Honda Civic by Calvin Klein"
+   ],
+   "setup": "cheiro de carro novo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106649",
+   "punchlines": [
+    "coberto de gosma",
+    "por fazer coisas indizíveis",
+    "é o que o mafioso quer de você",
+    "sai da sua conta sem você esperar",
+    "no fundo desta fossa séptica"
+   ],
+   "setup": "mil reais em dinheiro vivo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106650",
+   "punchlines": [
+    "e a pessoa é cancelada na hora",
+    "mas você não consegue tirar a selfie",
+    "mas é um alienígena com pele humana",
+    "coberto de alface, frios e maionese, do jeitinho que você pediu"
+   ],
+   "setup": "conhecer seu ídolo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106652",
+   "punchlines": [
+    "arruinado por um grande senhor da guerra",
+    "que te faz suar sangue",
+    "no Outback",
+    "ser perseguido pela multidão furiosa"
+   ],
+   "setup": "um ótimo treino",
+   "type": "GOOD"
+  },
+  {
+   "id": "106653",
+   "punchlines": [
+    "cheio de carne moída crua",
+    "pra manter as sanguessugas vivas",
+    "porque acabaram de roubar seu rim",
+    "muito cabelo boiando por toda parte"
+   ],
+   "setup": "ficar de molho na banheira",
+   "type": "GOOD"
+  },
+  {
+   "id": "106654",
+   "punchlines": [
+    ": o sósia maligno",
+    "ela fede bastante e é grossa o tempo todo",
+    "na masmorra do dragão",
+    ": a juíza, implorando por piedade na sentença"
+   ],
+   "setup": "você visitar sua avó",
+   "type": "GOOD"
+  },
+  {
+   "id": "106655",
+   "punchlines": [
+    "dez mil deles",
+    "que não sabem usar o penico",
+    "e estão todos em ideologias políticas radicais",
+    "hambúrguer"
+   ],
+   "setup": "gatinhos",
+   "type": "GOOD"
+  },
+  {
+   "id": "106656",
+   "punchlines": [
+    "porque você não pagou a conta de luz",
+    "você vive na Idade Média",
+    "é uma reunião de trabalho",
+    "mas você põe fogo na toalha de mesa"
+   ],
+   "setup": "um jantar à luz de velas a dois",
+   "type": "GOOD"
+  },
+  {
+   "id": "106658",
+   "punchlines": [
+    "mas você trabalha com fezes",
+    "e recebe um vale-presente",
+    "reconhecido E odiado",
+    "você trabalha na Chutadores de Filhotes S.A."
+   ],
+   "setup": "você é reconhecido pelo seu trabalho duro",
+   "type": "GOOD"
+  },
+  {
+   "id": "106659",
+   "punchlines": [
+    "moídos e servidos em tortas",
+    "transformados em besouros",
+    "esculturas feitas de queijo"
+   ],
+   "setup": "Os Beatles",
+   "type": "GOOD"
+  },
+  {
+   "id": "106660",
+   "punchlines": [
+    "coberto de larvas",
+    "mas você queria um sanduíche de frango",
+    "atirado no seu carro",
+    "mas é suco de laranja",
+    "mas é alguém de Hamburgo, na Alemanha, coberto de suor"
+   ],
+   "setup": "um hambúrguer suculento",
+   "type": "GOOD"
+  },
+  {
+   "id": "106664",
+   "punchlines": [
+    "e tenho dito",
+    "e só cantam \"Baby Shark\"",
+    "de gente desafinada",
+    "se destruindo depois de uma briga por causa do diapasão"
+   ],
+   "setup": "um grupo a capella",
+   "type": "GOOD"
+  },
+  {
+   "id": "106666",
+   "punchlines": [
+    "às suas custas",
+    "mas só com uma bola de vôlei pra dividir",
+    "mas é sobre o professor e você não quer arrumar encrenca",
+    "entre os corvos... SOBRE VOCÊ!"
+   ],
+   "setup": "uma fofoca suculenta",
+   "type": "GOOD"
+  },
+  {
+   "id": "106669",
+   "punchlines": [
+    "subindo pelo meu nariz e entrando no crânio",
+    "em cima do meu bebê inteiro",
+    "em versão Doritos",
+    "na minha gaveta de cuecas",
+    "chovendo do céu como um armagedom laranja"
+   ],
+   "setup": "pumpkin spice",
+   "type": "GOOD"
+  },
+  {
+   "id": "106670",
+   "punchlines": [
+    "mas é sabor queijo",
+    "alguém fez xixi nisso",
+    "mas o sol está explodindo, foi mal",
+    "arremessado na sua cabeça por uma garçonete furiosa"
+   ],
+   "setup": "refrigerante gelado num dia de verão",
+   "type": "GOOD"
+  },
+  {
+   "id": "106671",
+   "punchlines": [
+    "e é torrada queimada",
+    "derramando tudo no seu edredom",
+    "mas você não tem filhos, que estranho",
+    "é bolo de carne frio às 4h30 da manhã"
+   ],
+   "setup": "os filhos levarem café da manhã na cama pra você",
+   "type": "GOOD"
+  },
+  {
+   "id": "106672",
+   "punchlines": [
+    "coberto de ketchup",
+    "que fica me olhando enquanto eu durmo",
+    "vive no doomscrolling",
+    "que fica mais comprido conforme envelhece, tipo uma cobra"
+   ],
+   "setup": "um filhote de corgi",
+   "type": "GOOD"
+  },
+  {
+   "id": "106673",
+   "punchlines": [
+    "da sua vala",
+    "e ver todo tipo de alienígena malvado",
+    "depois de vomitar um sanduíche de carne",
+    "ou pelo menos onde as estrelas deveriam estar, mas o universo está morrendo"
+   ],
+   "setup": "olhar as estrelas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106674",
+   "punchlines": [
+    "tocando enquanto você esvazia sua mesa, você foi demitido",
+    "durante sua cirurgia de apendicite",
+    "toca toda vez que você vomita",
+    "é o seu apelido"
+   ],
+   "setup": "piano suave e delicado",
+   "type": "GOOD"
+  },
+  {
+   "id": "106675",
+   "punchlines": [
+    "subindo pela perna da sua calça",
+    "mordendo seu pescoço",
+    "mas é gigante e está dentro da sua casa",
+    "cadáver"
+   ],
+   "setup": "um axolote fofinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "106676",
+   "punchlines": [
+    "as pessoas não param de cuspir em você",
+    "mas é porque uma carreta arrancou seu telhado",
+    "mas todos os passarinhos do bairro estão furiosos com você"
+   ],
+   "setup": "passear de conversível",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "106680",
+   "punchlines": [
+    "as legendas estão quebradas",
+    "eles não param de dizer \"úmido\" e \"esponjoso\"",
+    "o jurado está engasgando!",
+    "muito cabelo em todos os doces",
+    "esta semana eles vão fazer o tradicional doce inglês Bostarrafo"
+   ],
+   "setup": "Bake Off Brasil",
+   "type": "GOOD"
+  },
+  {
+   "id": "106681",
+   "punchlines": [
+    "preso no elevador com você",
+    "e você ganha mais um",
+    "brigando entre si sem parar",
+    "onze patas",
+    "um diz a verdade, o outro só mente, o terceiro é só normal"
+   ],
+   "setup": "três pugs",
+   "type": "GOOD"
+  },
+  {
+   "id": "106682",
+   "punchlines": [
+    "é o pior ser humano que você conhece",
+    "mas existe a chance de vocês serem parentes",
+    "as orelhas não enrolam direito",
+    "ah não, é a irmã Maria Catarina",
+    "desculpa, eu quis dizer \"quer esmagar\""
+   ],
+   "setup": "alguém estar a fim de você",
+   "type": "GOOD"
+  },
+  {
+   "id": "106683",
+   "punchlines": [
+    "descendo pela sua calça",
+    "com parmesão de bunda ralado na hora",
+    "no seu soro",
+    "foi como descreveram seus pés depois da maratona",
+    "num pote aberto neste ônibus sacolejante"
+   ],
+   "setup": "canja quentinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "106684",
+   "punchlines": [
+    "e o último beijo também!",
+    "com um crocodilo",
+    "nos lábios mais ressecados da América do Sul",
+    "mas é um beijo de umbigo com umbigo"
+   ],
+   "setup": "dar o primeiro beijo",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106686",
+   "punchlines": [
+    "que você não pode pagar",
+    "na nova namorada do seu namorado",
+    "feito de espinhos de cacto",
+    "neste buldogue"
+   ],
+   "setup": "um look fofo pra sair",
+   "type": "GOOD"
+  },
+  {
+   "id": "106688",
+   "punchlines": [
+    "e o assento está gosmento",
+    "você de algum jeito está sentado atrás do Homem do Chapéu",
+    "e todos os alunos de teatro da plateia não calam a boca",
+    "o protagonista adolescente é um nepobaby de 50 anos"
+   ],
+   "setup": "um musical da Broadway",
+   "type": "GOOD"
+  },
+  {
+   "id": "106689",
+   "punchlines": [
+    "estrelando Whopper Downey Junior",
+    "é isso aí",
+    "filmado no seu quintal",
+    ": Homem-Lasanha, o Homem Feito de Lasanha"
+   ],
+   "setup": "o filme de super-herói mais recente",
+   "type": "GOOD"
+  },
+  {
+   "id": "106690",
+   "punchlines": [
+    "mas o George Bailey só vai preso",
+    "mas os personagens são interpretados por marcianos",
+    "mas o sr. Potter vence",
+    "não, não é"
+   ],
+   "setup": "A Felicidade Não se Compra",
+   "type": "GOOD"
+  },
+  {
+   "id": "106692",
+   "punchlines": [
+    "e os macacos se rebelam",
+    "o domador de leões perde a mão",
+    "só palhaços",
+    "isso é a política de hoje, né não?"
+   ],
+   "setup": "o circo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106693",
+   "punchlines": [
+    "da história dos sapos",
+    "com 20 crianças pequenas berrando",
+    "mas seu sapato está cheio de areia",
+    "expondo as \"Pinturas de Camarão\" do Van Gogh"
+   ],
+   "setup": "uma tarde no museu",
+   "type": "GOOD"
+  },
+  {
+   "id": "106695",
+   "punchlines": [
+    "de uma foto do desastre do Hindenburg",
+    "o mesmo quebra-cabeça que você monta todo dia desde que ficou preso nesta cabana isolada",
+    "e ninguém pra comemorar junto"
+   ],
+   "setup": "terminar um quebra-cabeça",
+   "type": "GOOD"
+  },
+  {
+   "id": "106696",
+   "punchlines": [
+    "alguém solta um pum andando perto de você",
+    "porque você vai lutar contra os alienígenas",
+    "com um beijo de língua sem noção",
+    "porque os dois estão voltando pros CÔNJUGES que não desconfiam de nada"
+   ],
+   "setup": "uma despedida fofa no aeroporto",
+   "type": "GOOD"
+  },
+  {
+   "id": "106697",
+   "punchlines": [
+    "e a pessoa diz \"legal\"",
+    "mas a pessoa é um perfil fake",
+    "mas a \"pessoa\" é um tender assado",
+    "depois de 98 anos"
+   ],
+   "setup": "finalmente dizer \"eu te amo\"",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106698",
+   "punchlines": [
+    "beliscando sua bunda",
+    "solto em algum lugar da sua casa",
+    "roubando sua mina",
+    "casou com seu pai e agora é sua madrasta!!!!",
+    "é o seu advogado?!"
+   ],
+   "setup": "uma lagosta",
+   "type": "GOOD"
+  },
+  {
+   "id": "106699",
+   "punchlines": [
+    "mas é a estação de tratamento de esgoto",
+    "as orcas são golfinhos pintados",
+    "água de peixe vazando pra todo lado",
+    "onde o filhote de beluga é só um homem pálido"
+   ],
+   "setup": "um passeio ao aquário",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "106700",
+   "punchlines": [
+    "no Dia dos Namorados",
+    "mas ninguém percebe a diferença",
+    "mas, que sinistro, não tem ninguém pra dar doce",
+    "pra sua audiência no tribunal"
+   ],
+   "setup": "se fantasiar pro Halloween",
+   "starterContent": false,
+   "type": "GOOD"
+  },
+  {
+   "id": "106701",
+   "punchlines": [
+    "por uma pessoa",
+    "que você implorou pra ganhar",
+    "por cometer o crime do século",
+    "mas são mil pessoas te aplaudindo com sarcasmo"
+   ],
+   "setup": "ser aplaudido de pé",
+   "type": "GOOD"
+  },
+  {
+   "id": "106703",
+   "punchlines": [
+    "a um milhão de quilômetros de você",
+    "está apaixonado por um centauro",
+    "está com uma diarreia monstruosa",
+    "não sente o mesmo por você e vai te mudando aos poucos"
+   ],
+   "setup": "o amor da sua vida",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106704",
+   "punchlines": [
+    "onde você pega um sotaque islandês profundamente ofensivo",
+    "Não tem gelo, raios!",
+    "o vulcão entra em erupção e todo mundo fica tipo \"nei!\""
+   ],
+   "setup": "férias na Islândia",
+   "type": "GOOD"
+  },
+  {
+   "id": "106706",
+   "punchlines": [
+    "num festival de verão ao ar livre",
+    "infestado de percevejos",
+    "...capa de assento de privada",
+    "é da cor da sua pele"
+   ],
+   "setup": "uma camisa de flanela aconchegante",
+   "type": "GOOD"
+  },
+  {
+   "id": "106707",
+   "punchlines": [
+    "porque você acabou de acordar da Matrix",
+    "porque o mundo acabou",
+    "mas você tem nove filhos",
+    "fora fazer mais um risquinho na parede da sua masmorra"
+   ],
+   "setup": "um dia sem nada pra fazer",
+   "type": "GOOD"
+  },
+  {
+   "id": "106709",
+   "punchlines": [
+    "proporção horrível de catupiry e siri",
+    "mas sem vinagrete",
+    "entregue via bunda de camelo",
+    "queima sua boca e seu queixo, exigindo cirurgia reconstrutiva"
+   ],
+   "setup": "pastel de siri quentinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "106710",
+   "punchlines": [
+    "estrelando Willem Dafoe",
+    "que termina num casamento desastroso de 50 anos",
+    "em que os protagonistas não têm química",
+    "mas só começa depois de um incidente terrível"
+   ],
+   "setup": "sua vida é uma comédia romântica",
+   "type": "GOOD"
+  },
+  {
+   "id": "106711",
+   "punchlines": [
+    "de seis semanas atrás",
+    "batido no liquidificador e injetado na sua veia",
+    "tudo vegano, sem glúten, feito de ar",
+    "salmão por fora, pão por dentro",
+    "xampu perfumado"
+   ],
+   "setup": "um bagel de salmão",
+   "type": "GOOD"
+  },
+  {
+   "id": "106712",
+   "punchlines": [
+    "que ou têm pena de você ou te odeiam",
+    "porque são todos patinhos que acham que você é a mãe deles",
+    "morando na sua casa",
+    "ei, nada mau pra uma religião que você inventou"
+   ],
+   "setup": "ganhar 1 milhão de seguidores",
+   "type": "GOOD"
+  },
+  {
+   "id": "106713",
+   "punchlines": [
+    "dito pra uma sala vazia",
+    "ele menciona as praias da Normandia uma quantidade nada natural de vezes",
+    "sobre desistir do futebol e ir viver como hobbits",
+    "e no segundo tempo vocês massacram o time sub-9"
+   ],
+   "setup": "o discurso inspirador do técnico no intervalo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106714",
+   "punchlines": [
+    "intacto no seu intestino",
+    "numa vitamina",
+    "por um taco de beisebol",
+    "no Atacadão é tudo que você pode pagar no primeiro encontro",
+    "preso na sua mangueira de jardim"
+   ],
+   "setup": "um cachorro-quente de 30 centímetros",
+   "type": "GOOD"
+  },
+  {
+   "id": "106716",
+   "punchlines": [
+    "depois da sua briga de soco",
+    "enquanto o médico termina sua colonoscopia",
+    "enquanto o mundo acaba",
+    "mas o amigo é uma bola de vôlei chamada Wilson"
+   ],
+   "setup": "ficar sentado em silêncio com um amigo de confiança",
+   "type": "GOOD"
+  },
+  {
+   "id": "106720",
+   "punchlines": [
+    "improvisados",
+    "feitos em forma de rap",
+    "pra duas pessoas que se odeiam",
+    "ditos com a voz do Borat"
+   ],
+   "setup": "votos de casamento",
+   "type": "GOOD"
+  },
+  {
+   "id": "106721",
+   "punchlines": [
+    "brincadeira, eu não te amo",
+    "agora você deve 200 mil reais pro salão de festas",
+    "num rodízio de pizza",
+    "em que você é humilhado na frente de um estádio lotado"
+   ],
+   "setup": "um grande pedido de casamento",
+   "type": "GOOD"
+  },
+  {
+   "id": "106724",
+   "punchlines": [
+    "eles parecem superinfelizes",
+    "que agora todo mundo odeia",
+    "mas seu dedo estava na frente da lente"
+   ],
+   "setup": "tirar uma selfie com uma celebridade",
+   "type": "GOOD"
+  },
+  {
+   "id": "106725",
+   "punchlines": [
+    "pra comemorar o Dia Internacional do Presunto",
+    "mas você tem um monte de tarefas e lição de casa",
+    "quando você está desempregado",
+    "depois de 217 dias trabalhando sem parar"
+   ],
+   "setup": "um feriadão",
+   "type": "GOOD"
+  },
+  {
+   "id": "106727",
+   "punchlines": [
+    "tão quentes que queimam suas mãos",
+    "mas são aperitivos humanos, pra um gigante",
+    "lambuzados de molho rosé"
+   ],
+   "setup": "aperitivos",
+   "type": "GOOD"
+  },
+  {
+   "id": "106729",
+   "punchlines": [
+    "você fez cocô na calça no primeiro quilômetro",
+    "de Além da Imaginação",
+    "mas agora meus pés são basicamente sacos de sopa"
+   ],
+   "setup": "terminar uma maratona",
+   "type": "GOOD"
+  },
+  {
+   "id": "106731",
+   "punchlines": [
+    "mas todas são obrigadas a usar saquinhos de chumbinho",
+    "com bailarinas machucadas",
+    "na lama",
+    "ao som de \"Last Resort\" do Papa Roach"
+   ],
+   "setup": "uma apresentação de balé",
+   "type": "GOOD"
+  },
+  {
+   "id": "106732",
+   "punchlines": [
+    "no Titanic",
+    "porque eles estão fazendo queda de braço",
+    "pra não cair da corda bamba",
+    "está te impedindo de entrar no fórum"
+   ],
+   "setup": "um casal de velhinhos de mãos dadas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106735",
+   "punchlines": [
+    "no meio de uma reunião de trabalho",
+    "e agora o bebê não dorme à noite",
+    "ops, você estava dirigindo este caminhão cheio de galinhas",
+    "durante o fim do mundo"
+   ],
+   "setup": "uma soneca de duas horas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106798",
+   "punchlines": [
+    "você tem que pagar o imposto dele",
+    "os bancos estão cobertos de molho branco",
+    "é feio",
+    "lançando ele na sua casa com uma catapulta"
+   ],
+   "setup": "alguém te dar uma Ferrari de presente",
+   "type": "GOOD"
+  },
+  {
+   "id": "106800",
+   "punchlines": [
+    "já arruinado",
+    "em que ele canta \"Emoções\" por 3 horas",
+    "e ele explode",
+    "e de repente ele esquece todas as letras"
+   ],
+   "setup": "um show do Roberto Carlos",
+   "type": "GOOD"
+  },
+  {
+   "id": "106955",
+   "punchlines": [
+    "no lixão de pneus",
+    "agora você vai ter que trabalhar de verdade",
+    "agora você manda na ANAC",
+    "agora seu cargo é Menino-Chefe do Balde de Lavagem"
+   ],
+   "setup": "uma grande promoção",
+   "type": "GOOD"
+  },
+  {
+   "id": "106957",
+   "punchlines": [
+    "as \"amigas\" são sete morcegos raivosos",
+    "sem mimosa",
+    "o restaurante serve Ovos Gelados"
+   ],
+   "setup": "um brunch com as amigas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106959",
+   "punchlines": [
+    "que ele roubou do piloto deste avião",
+    "atacando o público deste zoológico",
+    "voltando pra jaula à noite",
+    "é só um ser humano de gorro comum"
+   ],
+   "setup": "um animal de chapeuzinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "106960",
+   "punchlines": [
+    "só buraco",
+    "cada uma está mordida",
+    "glaceadas com meleca",
+    "onze delas são sabor salmão"
+   ],
+   "setup": "uma dúzia de rosquinhas fresquinhas",
+   "type": "GOOD"
+  },
+  {
+   "id": "106961",
+   "punchlines": [
+    "vira uma guerra de comida em família",
+    "mas sua família está lá",
+    "que você assiste do outro lado da rua",
+    "mas é uma família de carcajus"
+   ],
+   "setup": "um reencontro de família",
+   "type": "GOOD"
+  },
+  {
+   "id": "106962",
+   "punchlines": [
+    "da sua mãe pro Ernest Borgnine",
+    "detalhando um caso que durou anos",
+    "incluindo desenhos esquisitos do vovô",
+    "escritas com cocô"
+   ],
+   "setup": "cartas de amor antigas",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106964",
+   "punchlines": [
+    "porque eles são o jantar",
+    "e ele não para de chorar sobre a própria vida",
+    "dezesseis tipos de mortadela",
+    "ele come 6 mil ostras, que porra é essa"
+   ],
+   "setup": "pagar um jantar pra um amigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106965",
+   "punchlines": [
+    "que estão juntos desde a corrida de três pernas do segundo ano",
+    "eles se odeiam em segredo",
+    "terminam e racham a cidade ao meio",
+    "mas lá vem o Pete Davidson separar os dois"
+   ],
+   "setup": "namoradinhos de colégio",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106968",
+   "punchlines": [
+    "de alguém apelidado de Mão de Hambúrguer",
+    "mas as mãos da pessoa são tããão ásperas",
+    "é o Thanos",
+    "que vira uma gravata carinhosa"
+   ],
+   "setup": "uma massagem carinhosa no pescoço",
+   "type": "GOOD"
+  },
+  {
+   "id": "106969",
+   "punchlines": [
+    "mas estão cheias de vaselina",
+    "são feitas de uma coisa chamada \"couro de texugo\"",
+    "estão cobertas de pó de Cheetos",
+    "o cachorro anda usando como cobertor"
+   ],
+   "setup": "uma calça jeans que veste perfeitamente",
+   "type": "GOOD"
+  },
+  {
+   "id": "106970",
+   "punchlines": [
+    "ops, é chuva radioativa",
+    "flocos de neve ácidos",
+    "a primeira água que você bebe em dias",
+    "tem gente lá em cima jogando sal na gente",
+    "é julho"
+   ],
+   "setup": "pegar flocos de neve com a língua",
+   "type": "GOOD"
+  },
+  {
+   "id": "106972",
+   "punchlines": [
+    "é o seu chefe",
+    "mas a pessoa está com uma faca nas suas costas",
+    "mas você é um fantoche",
+    "você é só um bife que a pessoa vai comer"
+   ],
+   "setup": "alguém te apresentar como melhor amigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106973",
+   "punchlines": [
+    "está cheia de salsichas cozinhando",
+    "porque você está enchendo com diarreia",
+    "você está de meia",
+    "você é um sapo e a água está esquentando aos poucos, mas você parece não notar"
+   ],
+   "setup": "uma banheira de hidromassagem só pra você",
+   "type": "GOOD"
+  },
+  {
+   "id": "106974",
+   "punchlines": [
+    "agora você não consegue levantar, otário",
+    "está superencharcada",
+    "você esqueceu o livro!",
+    "porque seu par é hippie e não tem uma cama de verdade",
+    "mas a rede está no chão"
+   ],
+   "setup": "relaxar numa rede",
+   "type": "GOOD"
+  },
+  {
+   "id": "106975",
+   "punchlines": [
+    "por se safar de um assassinato!",
+    "mas o champanhe é ácido",
+    "...é uma torrada com champanhe em cima",
+    "num avião passando por turbulência forte"
+   ],
+   "setup": "um brinde com champanhe",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "106978",
+   "punchlines": [
+    "entregue na hora pra um agiota",
+    "pra pagar sua dívida gigante no cartão de crédito",
+    "que você torra na hora em sorvete",
+    "porque você ganha uma mixaria pra começo de conversa",
+    "mas só porque o governo está desmoronando"
+   ],
+   "setup": "restituição do imposto de renda melhor que o esperado",
+   "type": "GOOD"
+  },
+  {
+   "id": "106979",
+   "punchlines": [
+    "mas é um rottweiler raivoso",
+    "porque você é um carrapatinho chupador de sangue entocado neste corgi",
+    "tentar tirar o chiclete esfregando",
+    "o nome dele é Cachorrão Assustador"
+   ],
+   "setup": "coçar atrás da orelha de um cachorro",
+   "type": "GOOD"
+  },
+  {
+   "id": "106980",
+   "punchlines": [
+    "em Annie, e você tem 50 anos",
+    "mas eu não sei ler!",
+    "pra estrelar o pior filme de todos os tempos",
+    "numa peça ruim sobre pessoas horríveis"
+   ],
+   "setup": "ganhar o papel principal",
+   "type": "GOOD"
+  },
+  {
+   "id": "107011",
+   "punchlines": [
+    "por 3 dias seguidos",
+    "mas o bebê é um porco de 10 quilos",
+    "no chão de uma loja de queijos em Minas",
+    "foi o único DVD que você teve dos 5 aos 19 anos",
+    "atravessando seu peito"
+   ],
+   "setup": "o milagre do nascimento",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107012",
+   "punchlines": [
+    "de emoção porque o noivo não para de fugir do casamento",
+    "mas todo mundo está vomitando",
+    "de 1900 e pouco",
+    "um magnata te prendeu num passeio chato e interminável"
+   ],
+   "setup": "uma montanha-russa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107013",
+   "punchlines": [
+    "ops, a gente assou o Papai Noel",
+    "está crepitando por causa de todo o amianto",
+    "no meio deste parquinho coberto",
+    "cheia de cabelo queimando"
+   ],
+   "setup": "uma lareira crepitando",
+   "type": "GOOD"
+  },
+  {
+   "id": "107015",
+   "punchlines": [
+    "e é tudo assassinato de rato",
+    "e ver tudo ser desfeito pelas crianças",
+    "1. fazer cocô 2. comer cocô",
+    "e agora sua vida está vazia"
+   ],
+   "setup": "terminar sua lista de tarefas",
+   "type": "GOOD"
+  },
+  {
+   "id": "107185",
+   "punchlines": [
+    "na sua cara",
+    "mas você está sentado nela",
+    "é xixi!",
+    "por fresquinha, eu quero dizer crocante"
+   ],
+   "setup": "uma limonada fresquinha num dia quente",
+   "type": "GOOD"
+  },
+  {
+   "id": "107186",
+   "punchlines": [
+    "mas os donos não te pagam",
+    "pros seus sogros virem visitar",
+    "depois de você ser despejado",
+    "agora um lugar perfeito pros homens-rato alugarem"
+   ],
+   "setup": "uma casa recém-limpa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107384",
+   "punchlines": [
+    "sem querer",
+    "e os dentes saem junto",
+    "seu ortodontista é um cavalo",
+    "seus dentes não estão retos, você só cansou dessa porcaria"
+   ],
+   "setup": "tirar o aparelho",
+   "type": "GOOD"
+  },
+  {
+   "id": "107385",
+   "punchlines": [
+    "perder o bilhete",
+    "mas é \"A Loteria\" da Shirley Jackson",
+    "torrar tudo no seu vício em carne de boto",
+    "perder tudo apostando em corrida de tartaruga"
+   ],
+   "setup": "ganhar na loteria",
+   "type": "GOOD"
+  },
+  {
+   "id": "107388",
+   "punchlines": [
+    "que incendeia uma creche vazia",
+    "pingando cera quente no seu colo",
+    "perfume \"pé de homem\"",
+    "enchendo seu quarto de parabenos e te sufocando"
+   ],
+   "setup": "uma vela perfumada",
+   "type": "GOOD"
+  },
+  {
+   "id": "107389",
+   "punchlines": [
+    "é o melhor que sua vida vai ficar",
+    "mas sua calça rasga ao meio",
+    "os pinos gemem de prazer",
+    "= jogar bolas de boliche em trabalhadores em greve"
+   ],
+   "setup": "fazer um strike no boliche",
+   "type": "GOOD"
+  },
+  {
+   "id": "107404",
+   "punchlines": [
+    "é mal-assombraaaaada",
+    "no \"vale dos assassinatos\" do bairro",
+    "desculpa, erro de digitação. você comprou um cavalo",
+    "mas você precisa assinar a garagem por 15,99 por mês"
+   ],
+   "setup": "você comprou uma casa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107405",
+   "punchlines": [
+    "batizada com arsênico",
+    "numa cervejaria que permite crianças",
+    "num dia congelante",
+    "uma garrafa de Pug Light"
+   ],
+   "setup": "uma cerveja estupidamente gelada",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107408",
+   "punchlines": [
+    "muitas menções a \"salmonela\"",
+    "detalhando como e quando eu morro",
+    "ah não, é UMA DAQUELAS modas de viola."
+   ],
+   "setup": "uma moda de viola",
+   "type": "GOOD"
+  },
+  {
+   "id": "107409",
+   "punchlines": [
+    "numa cama de pregos",
+    "com o Charles Manson",
+    "pelado, na frente de todos os vizinhos",
+    "com as duas pernas quebradas"
+   ],
+   "setup": "dançar tango",
+   "type": "GOOD"
+  },
+  {
+   "id": "107410",
+   "punchlines": [
+    "é atacado por alienígenas na hora",
+    "no Foguete de Presunto",
+    "mas todos os astronautas são terraplanistas",
+    "engolido pelo Galactus",
+    "tchau, otários! nunca mais!"
+   ],
+   "setup": "um lançamento de foguete bem-sucedido",
+   "type": "GOOD"
+  },
+  {
+   "id": "107411",
+   "punchlines": [
+    "o sofá te engole",
+    "mas você está se afogando em farelo de salgadinho",
+    "minutos depois de o cachorro fazer xixi nele",
+    "seu sofá grita toda vez"
+   ],
+   "setup": "sentar no sofá depois de um longo dia de trabalho",
+   "type": "GOOD"
+  },
+  {
+   "id": "107412",
+   "punchlines": [
+    "num avião que cai",
+    "mas o único lanche que eles têm é aquele biscoito de brownie horroroso",
+    "mas você separa uma mãe dos filhos",
+    "na Transamazônica"
+   ],
+   "setup": "ganhar upgrade pra primeira classe",
+   "type": "GOOD"
+  },
+  {
+   "id": "107413",
+   "punchlines": [
+    "dentro das suas veias",
+    "mas é o único tempero que você tem pra noite do taco",
+    "passada nas pernas pra conseguir entrar na calça jeans",
+    "era como te chamavam no colégio"
+   ],
+   "setup": "manteiga",
+   "type": "GOOD"
+  },
+  {
+   "id": "107415",
+   "punchlines": [
+    "adolescentes... tantos adolescentes...!",
+    "mas a única loja aberta é a Chilli Beans",
+    "mas leva 40 minutos pra achar vaga",
+    "não tem praça de alimentação, só um restaurante chamado Burger Kong"
+   ],
+   "setup": "um dia no shopping",
+   "type": "GOOD"
+  },
+  {
+   "id": "107416",
+   "punchlines": [
+    "mas você não sabe nadar de jeito nenhum",
+    "mas um caranguejo te belisca enquanto você lê",
+    "areia no furico",
+    "ops, você é uma baleia"
+   ],
+   "setup": "um dia de praia",
+   "type": "GOOD"
+  },
+  {
+   "id": "107417",
+   "punchlines": [
+    "que tem couve por algum motivo",
+    "que custa 21 reais",
+    "que na hora te faz cagar na calça",
+    "escorrendo pelo seu smoking"
+   ],
+   "setup": "uma vitamina de frutas",
+   "type": "GOOD"
+  },
+  {
+   "id": "107420",
+   "punchlines": [
+    "que está determinado a te destruir",
+    "que é fraco demais pra abrir a porta da frente",
+    "que dá tema tropical a todo jantar",
+    "e ele literalmente fede! tipo naftalina velha e cola!"
+   ],
+   "setup": "contratar um mordomo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107422",
+   "punchlines": [
+    "mas você está num filme sobre os perigos da ganância",
+    "mas agora você tem que dividir o dinheiro com seus 10 mil cúmplices",
+    "mas a fonte do Bellagio está fechada"
+   ],
+   "setup": "um assalto a cassino bem-sucedido",
+   "type": "GOOD"
+  },
+  {
+   "id": "107423",
+   "punchlines": [
+    "com norovírus ao pôr do sol",
+    "\"ICEBERG BEM EM FRENTE!\"",
+    "as crianças não param de fazer cocô nos tobogãs",
+    "o último pôr do sol de todos"
+   ],
+   "setup": "um cruzeiro ao pôr do sol",
+   "type": "GOOD"
+  },
+  {
+   "id": "107425",
+   "punchlines": [
+    "que custa 3.500 reais",
+    "e daqui a 10 anos parece hilário",
+    "que dura tipo um dia"
+   ],
+   "setup": "um corte de cabelo incrível",
+   "type": "GOOD"
+  },
+  {
+   "id": "107426",
+   "punchlines": [
+    "o que significa DOIS pacotes de Cruncholé da Nestlé",
+    "e você é acusado de furto e vandalismo",
+    "antes de ela tombar e te esmagar",
+    "o lanche é um Bolinho de Mingau Medieval"
+   ],
+   "setup": "a máquina de lanche solta um lanche extra",
+   "type": "GOOD"
+  },
+  {
+   "id": "107436",
+   "punchlines": [
+    "logo antes de ser atingido por um veículo",
+    "salva só num celular roubado",
+    "mas você não fala mais com nenhum deles",
+    "com as máscaras de gás"
+   ],
+   "setup": "uma foto em que todo mundo saiu bem",
+   "type": "GOOD"
+  },
+  {
+   "id": "107437",
+   "punchlines": [
+    "...que dá início às chuvas de 50 anos",
+    "no dia em que sua caixa de chuva chega pelo correio",
+    "que rega demais e mata suas suculentas",
+    "mas são gotinhas de leitelho"
+   ],
+   "setup": "uma chuva que acaba com a seca",
+   "type": "GOOD"
+  },
+  {
+   "id": "107461",
+   "punchlines": [
+    "sacrificando os colegas de equipe inúteis",
+    "e o mundo lá fora como você conhece mudou pra sempre",
+    "sozinho. ninguém vai acreditar que você conseguiu.",
+    "depois de nove anos tentando"
+   ],
+   "setup": "finalmente sair da sala de fuga",
+   "type": "GOOD"
+  },
+  {
+   "id": "107462",
+   "punchlines": [
+    "só ficando esmagada no fundo de uma bolsa",
+    "no seu sapato",
+    "impedindo a geladeira de fechar",
+    "arremessada como bumerangue pra pegar coalas"
+   ],
+   "setup": "banana no ponto certinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "107464",
+   "punchlines": [
+    "ao som de \"Dragula\"",
+    "mas a pessoa odeia ser chamada de docinho",
+    "no Titanic",
+    "no casamento dela com seu amigo Sam",
+    "mas a pessoa não para de rezar baixinho pra você virar a Fera de novo"
+   ],
+   "setup": "dançar agarradinho com seu amor",
+   "type": "GOOD"
+  },
+  {
+   "id": "107468",
+   "punchlines": [
+    "ele pega um violão",
+    "dando em cima do seu par",
+    "e você é alérgico",
+    "desculpa, cachorro-quente numa festa. uma única salsicha triste é tudo que temos"
+   ],
+   "setup": "cachorro numa festa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107469",
+   "punchlines": [
+    "para o ano de 2020",
+    "mas você não sabe contar aaaah",
+    "no Carnaval",
+    "sozinho na masmorra do Conde"
+   ],
+   "setup": "a contagem regressiva do Ano-Novo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107485",
+   "punchlines": [
+    "mas seu cabelo é espaguete",
+    "e você cai num lago",
+    "atrai passarinhos procurando ninho",
+    "mas você é um pé-grande"
+   ],
+   "setup": "um dia de cabelo bom",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "107489",
+   "punchlines": [
+    "todos os outros são exilados",
+    "porque o cavalo dele estava dopado",
+    "arruinando o aniversário de uma criança de 10 anos do outro lado",
+    "ele acaba sendo quem fazia bullying com você no colégio, o Ryan Christopherson"
+   ],
+   "setup": "seu cavaleiro vence na Festa Medieval",
+   "type": "GOOD"
+  },
+  {
+   "id": "107491",
+   "punchlines": [
+    "mas você está coberto de veneno de borboleta",
+    "bem como a profecia da desgraça previu",
+    "e não tem mais nada pra comer",
+    "e te enche de lindos parasitas de borboleta"
+   ],
+   "setup": "uma borboleta pousar em você",
+   "type": "GOOD"
+  },
+  {
+   "id": "107518",
+   "punchlines": [
+    "que está roubando sua identidade em segredo",
+    "que não fala com o filho há oito anos",
+    "que é \"de boa\", mas está fervendo de raiva por dentro"
+   ],
+   "setup": "uma tartaruga de estimação de boa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107519",
+   "punchlines": [
+    "sobre o filme Uma Verdade Inconveniente",
+    "e nunca cala a boca",
+    "mas se tiver juízo... não falaria",
+    "sobre Cientologia"
+   ],
+   "setup": "um papagaio que fala",
+   "type": "GOOD"
+  },
+  {
+   "id": "107521",
+   "punchlines": [
+    "que pediu o seu CPF",
+    "mas todos os funcionários estão com intoxicação alimentar",
+    "mas eles tocam gaita de foles durante sua massagem"
+   ],
+   "setup": "um spa relaxante",
+   "type": "GOOD"
+  },
+  {
+   "id": "107522",
+   "punchlines": [
+    "mas uma rebelião anti-humana é iminente",
+    "só areia movediça",
+    "mas seu cachorro tira sarro de você pros amigos dele o tempo todo",
+    "todo cachorro está ficando preso no espinheiro",
+    "na verdade, é um parque de cachorro-quente"
+   ],
+   "setup": "o parquinho de cachorros do bairro",
+   "type": "GOOD"
+  },
+  {
+   "id": "107523",
+   "punchlines": [
+    "cheio de fraldas sujas",
+    "mas a cabana inteira é feita de fósforos",
+    "mas o lago não tem água, só iogurte grego",
+    "alugada pra você pela Amazon",
+    "no lindo Lago Facada-Facada"
+   ],
+   "setup": "uma cabana de verão no lago",
+   "type": "GOOD"
+  },
+  {
+   "id": "107524",
+   "punchlines": [
+    "mas recomendam você pras catapultas",
+    "mas cobram de você por isso, só em dinheiro",
+    "mas a carta se refere a você como \"impressionantemente medíocre\"",
+    "pra conseguir aquele emprego nas minas de sal"
+   ],
+   "setup": "carta de recomendação do professor gente boa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107526",
+   "punchlines": [
+    "que está transbordando de pão mofado",
+    "que se recusa a ser doado pra caridade",
+    "pelo qual você vai pagar um imposto de aventureiro altíssimo"
+   ],
+   "setup": "um baú do tesouro transbordando",
+   "type": "GOOD"
+  },
+  {
+   "id": "107528",
+   "punchlines": [
+    "mas se chama Simulador de Grande Fracassado",
+    "chamado Perca Todos os Seus Amigos",
+    "chamado Colonoscopia do Grande Prêmio",
+    "que levou 60 anos pra terminar"
+   ],
+   "setup": "ganhar um jogo de tabuleiro",
+   "type": "GOOD"
+  },
+  {
+   "id": "107529",
+   "punchlines": [
+    "mas você cai mesmo assim, só que suavemente",
+    "mas todo mundo está tocando pratos",
+    "mas o piloto faz você rachar o combustível",
+    "o avião está deslizando suavemente na água"
+   ],
+   "setup": "um voo sem nenhuma turbulência",
+   "type": "GOOD"
+  },
+  {
+   "id": "107530",
+   "punchlines": [
+    "mas a Fátima Bernardes odeia de verdade",
+    "mas é um livro sobre os seus fracassos",
+    "mas a reunião do clube do livro foi há dois anos",
+    "era Boa Noite, Lua, parabéns, campeão",
+    "ninguém mais terminou, aqueles vagabundos"
+   ],
+   "setup": "terminar o livro do clube do livro",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "107531",
+   "punchlines": [
+    "mas você tem quase certeza que seus marshmallows são isopor",
+    "durante um incêndio florestal violento",
+    "na copa do escritório, o que te faz ser demitido",
+    "mas não têm o gosto da sua infância"
+   ],
+   "setup": "assar marshmallow na fogueira",
+   "type": "GOOD"
+  },
+  {
+   "id": "107534",
+   "punchlines": [
+    "mas todas as pistolas d'água atiram colônia",
+    "que determina a soberania do seu país",
+    "durante a pior seca do século",
+    "dentro deste laboratório de pesquisa de doenças"
+   ],
+   "setup": "uma guerra de pistola d'água no verão",
+   "type": "GOOD"
+  },
+  {
+   "id": "107535",
+   "punchlines": [
+    "sozinho porque te deixaram no altar",
+    "enquanto você se esconde do yeti assassino",
+    "é provavelmente onde você pegou intoxicação alimentar",
+    "enquanto tiram o bastão de esqui do seu olho"
+   ],
+   "setup": "conversas aconchegantes no chalé de esqui",
+   "type": "GOOD"
+  },
+  {
+   "id": "107536",
+   "punchlines": [
+    "num óculos de realidade virtual que te faz vomitar",
+    "passando por todos os lugares da cidade onde você levou um pé na bunda",
+    "e tudo que você vê são restaurantes de fast-food",
+    "você esqueceu os esquis",
+    "pra destruição que você causou nas cidades lá embaixo"
+   ],
+   "setup": "olhar a vista do topo de uma montanha",
+   "type": "GOOD"
+  },
+  {
+   "id": "107537",
+   "punchlines": [
+    "pra você ouvir seus pais brigando por dinheiro",
+    "só infomercial na TV",
+    "mas sua lição de casa é dissecar alguma coisa em casa",
+    "desculpa, na verdade é um inverno nuclear",
+    "estranho, é junho"
+   ],
+   "setup": "um dia sem aula por causa da neve",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "107538",
+   "punchlines": [
+    "e ser assaltado no caminho pra casa",
+    "numa moeda chamada \"Kevin Dólares\"",
+    "e 10% de uma conta de 8 reais é 80 centavos",
+    "do nariz de um cavalheiro"
+   ],
+   "setup": "receber uma gorjeta generosa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107539",
+   "punchlines": [
+    "mostrando uma briga entre dois texugos",
+    "mas o padre chato continua falando sem parar",
+    "que se estilhaça com o menor toque",
+    "retratando São Calvin e São Haroldo"
+   ],
+   "setup": "lindos vitrais",
+   "type": "GOOD"
+  },
+  {
+   "id": "107541",
+   "punchlines": [
+    "se você não contar todos os divórcios",
+    "que marca 50 anos de ódio mútuo",
+    "ah... é hoje?!"
+   ],
+   "setup": "bodas de ouro",
+   "type": "GOOD"
+  },
+  {
+   "id": "107543",
+   "punchlines": [
+    "bem como o gato planejou...",
+    "e levar arranhão do bobinho mesmo assim",
+    "fundo",
+    "mas agora ele te conta todo tipo de segredo esquisito de gato"
+   ],
+   "setup": "ganhar a confiança de um gato de rua",
+   "type": "GOOD"
+  },
+  {
+   "id": "107544",
+   "punchlines": [
+    "que te faz desaparecer, pra sempre",
+    "e não saber como é feito te enlouquece",
+    "mas os valentões da escola não dão valor",
+    "mas agora vou ser preso pelo desaparecimento da minha irmãzinha"
+   ],
+   "setup": "um truque de mágica muito legal",
+   "type": "GOOD"
+  },
+  {
+   "id": "107545",
+   "punchlines": [
+    "quando não tem ninguém por perto pra ficar impressionado",
+    "bem em cima de um recém-nascido",
+    "...acordar e perceber que foi tudo um sonho",
+    "bem na ilha deserta que vai ser sua casa pelos próximos 70 anos"
+   ],
+   "setup": "acertar um mortal pra trás",
+   "type": "GOOD"
+  },
+  {
+   "id": "107546",
+   "punchlines": [
+    "que grita toda vez que se mexe",
+    "dentro deste banheiro público",
+    "que não pode balançar abaixo de 90 km/h senão explode",
+    "que os corvos tomaram pra eles"
+   ],
+   "setup": "relaxar num balanço de varanda",
+   "type": "GOOD"
+  },
+  {
+   "id": "107547",
+   "punchlines": [
+    "que não aguentou a explosão",
+    "feito de desenhos de travesseiros",
+    "que fede muito a xixi"
+   ],
+   "setup": "um forte de travesseiros",
+   "type": "GOOD"
+  },
+  {
+   "id": "107548",
+   "punchlines": [
+    "em Chernobyl",
+    "que dá frutos malignos",
+    "e depois abandonar, que nem pai caloteiro",
+    "dentro do seu umbigo"
+   ],
+   "setup": "plantar uma árvore",
+   "type": "GOOD"
+  },
+  {
+   "id": "107553",
+   "punchlines": [
+    "pra ela viver o resto da vida no Sea World",
+    "e depois cobrar 200 mil reais pelo tratamento",
+    "mas ela nunca mais vai jogar futebol",
+    "transformando ela num ciborgue, e agora ela é um perigo pra si mesma e pro oceano todo"
+   ],
+   "setup": "reabilitar uma foca machucada",
+   "type": "GOOD"
+  },
+  {
+   "id": "107554",
+   "punchlines": [
+    "erodindo devagar num lago tóxico",
+    "numa perseguição aquática em alta velocidade",
+    "atravessando concreto"
+   ],
+   "setup": "pedalinhos",
+   "type": "GOOD"
+  },
+  {
+   "id": "107555",
+   "punchlines": [
+    "antes de um balão de ar quente cair",
+    "atravessando um furacão-tornado-nevasca",
+    "e ela ainda recusa seu pedido de casamento",
+    "durante a migração de milhares de andorinhas em pânico"
+   ],
+   "setup": "um passeio de balão",
+   "type": "GOOD"
+  },
+  {
+   "id": "107556",
+   "punchlines": [
+    "30 anos atrasado",
+    "trocando o \"F\" por \"A\" com uma caneta",
+    "mas o papai nunca vai ter orgulho de você",
+    "fazendo favores criminosos pro seu professor de cálculo da faculdade"
+   ],
+   "setup": "gabaritar a prova de matemática",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": false,
+   "id": "107557",
+   "punchlines": [
+    "ela está na \"fase glockenspiel\"",
+    "inspirado inteiramente nos esquemas de bloqueio da NFL",
+    "em que ela estreia uma persona de hip-hop",
+    "que são todas versões em slam poetry das músicas dos álbuns anteriores"
+   ],
+   "setup": "o álbum novo da Taylor Swift",
+   "type": "GOOD"
+  },
+  {
+   "id": "107558",
+   "punchlines": [
+    "a embalagem da pomada de hemorroida não é nada discreta",
+    "opa, caixa cheia de gafanhotos.",
+    "o entregador jogou com segurança no seu telhado"
+   ],
+   "setup": "sua encomenda chegou",
+   "type": "GOOD"
+  },
+  {
+   "id": "107559",
+   "punchlines": [
+    "aquilo são flocos de pele",
+    "moído e salpicado no seu lençol",
+    "sendo carregado por centenas de formigas",
+    "da Padaria Microplásticos"
+   ],
+   "setup": "folhados amanteigados e crocantes",
+   "type": "GOOD"
+  },
+  {
+   "id": "107561",
+   "punchlines": [
+    "arremessada num invasor de casa",
+    "cheia de xixi morno e espumante",
+    "batendo nas grades da sua cela",
+    "nas mãos do novo amor do seu ex"
+   ],
+   "setup": "sua caneca de café de sempre",
+   "type": "GOOD"
+  },
+  {
+   "id": "107562",
+   "punchlines": [
+    "preso nos seus dentes por um mês",
+    "temperado com sal de estrada",
+    "mas é um filme com o James Corden",
+    "custa 100 reais",
+    "mas você está vendo o Festival de Documentários Chatos"
+   ],
+   "setup": "pipoca de cinema",
+   "type": "GOOD"
+  },
+  {
+   "id": "107563",
+   "punchlines": [
+    "que contém uma maldição antiga",
+    "lotado de percevejos",
+    "que te dá tétano",
+    "que te sussurra maldade e ódio nas horas escuras"
+   ],
+   "setup": "um achado legal num bazar de garagem",
+   "type": "GOOD"
+  },
+  {
+   "id": "107576",
+   "punchlines": [
+    "na área dos crocodilos",
+    "vindo na sua direção em formação de ataque",
+    "no primeiro dia da temporada de caça",
+    "mas você dá pão pra eles e eles são alérgicos"
+   ],
+   "setup": "patos num lago",
+   "type": "GOOD"
+  },
+  {
+   "id": "107577",
+   "punchlines": [
+    "numa situação de reféns",
+    "na seita",
+    "é um guaxinim raivoso",
+    "mas a pessoa esquece de você na hora"
+   ],
+   "setup": "fazer um amigo novo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107579",
+   "punchlines": [
+    "beijando sua mão",
+    "na \"Câmera dos Feios\"",
+    "todo mundo vaia",
+    "ih, mas você devia estar na escoooola!!!"
+   ],
+   "setup": "aparecer no telão do estádio",
+   "type": "GOOD"
+  },
+  {
+   "id": "107580",
+   "punchlines": [
+    "Escrito errado como \"Brade Pitt\"",
+    "de um serial killer famoso",
+    "coberta por uma barraquinha de espetinho",
+    "que você mesmo desenhou"
+   ],
+   "setup": "uma estrela na Calçada da Fama de Hollywood",
+   "type": "GOOD"
+  },
+  {
+   "id": "107581",
+   "punchlines": [
+    "do quarto casamento de uma amiga",
+    "que custa um mês de aluguel pra participar",
+    "pra comemorar o casamento com o Scott"
+   ],
+   "setup": "uma despedida de solteira",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107582",
+   "punchlines": [
+    "eles são incendiados e deixados na sua porta",
+    "tá, esse barbante é só fio dental usado",
+    "estão cheios de hidratantes mandados pela sua tia esquisita",
+    "agora essa maldita música grudou na minha cabeça"
+   ],
+   "setup": "pacotes de papel pardo amarrados com barbante",
+   "type": "GOOD"
+  },
+  {
+   "id": "107739",
+   "punchlines": [
+    "mas você quebra todos os dentes",
+    "onde trabalha o atendente sinistro das camas elásticas",
+    "todas as camas elásticas estão molhadas",
+    "e você está segurando duas canecas de chocolate quente",
+    "mas você acabou de operar uma hérnia"
+   ],
+   "setup": "um parque de camas elásticas",
+   "type": "GOOD"
+  },
+  {
+   "id": "107772",
+   "punchlines": [
+    "que ele roubou de um banco de alimentos",
+    "por \"alface\", eu quero dizer seu dinheiro",
+    "do bufê de saladas de um casamento",
+    "aquele era o último pedaço de comida desta ilha deserta!!!"
+   ],
+   "setup": "um coelhinho comendo alface",
+   "type": "GOOD"
+  },
+  {
+   "id": "107773",
+   "punchlines": [
+    "te sufocando devagar",
+    "na verdade quer roubar sua carteira",
+    "todo mundo menos você",
+    "na verdade é seu ex fantasiado de cachorro"
+   ],
+   "setup": "um cachorrão que ama ficar de chamego",
+   "type": "GOOD"
+  },
+  {
+   "id": "107774",
+   "punchlines": [
+    "porque é viciado em cafeína",
+    "num velório solene",
+    "porque está pisando em brasas"
+   ],
+   "setup": "um panda-vermelho saltitando",
+   "type": "GOOD"
+  },
+  {
+   "id": "107775",
+   "punchlines": [
+    "com juros de 20% no financiamento",
+    "onde o papai anda morando ultimamente",
+    "que está gentrificando o quintal",
+    "lar do novo amigo imaginário das crianças, o sr. Fome"
+   ],
+   "setup": "uma casa na árvore irada",
+   "type": "GOOD"
+  },
+  {
+   "id": "107777",
+   "punchlines": [
+    "agora são duas lojas de cristais concorrentes",
+    "tem um só jogo: caixa eletrônico",
+    "só tem um prêmio pra trocar por tíquetes: antiácido",
+    "sofreu um desastre envolvendo raspadinha"
+   ],
+   "setup": "o fliperama da sua infância",
+   "type": "GOOD"
+  },
+  {
+   "id": "107778",
+   "punchlines": [
+    "onde as piscinas estão cheias de band-aids",
+    "sem água, só vinagre",
+    "eleito o nº 1 em infrações de segurança",
+    "80% xixi"
+   ],
+   "setup": "um parque aquático",
+   "type": "GOOD"
+  },
+  {
+   "id": "107779",
+   "punchlines": [
+    "em que a mamãe tossiu inteiro",
+    "que é só casca",
+    "mas a \"pasta\" é de petróleo"
+   ],
+   "setup": "um sanduíche de pasta de amendoim com geleia feito pela mamãe",
+   "type": "GOOD"
+  },
+  {
+   "id": "107780",
+   "punchlines": [
+    "completamente coberta de xarope pra tosse",
+    "da lanchonete onde ninguém lava as mãos",
+    "sem manteiga, só mostarda"
+   ],
+   "setup": "uma pilha de panquecas",
+   "type": "GOOD"
+  },
+  {
+   "id": "107781",
+   "punchlines": [
+    "agradecendo com sarcasmo por você ser legal",
+    "que com certeza está escrito com sangue",
+    "que seu amigo escreveu com IA",
+    "o papel é feito de fatias finas de lombo"
+   ],
+   "setup": "um cartão de agradecimento atencioso",
+   "type": "GOOD"
+  },
+  {
+   "id": "107782",
+   "punchlines": [
+    "que você recebeu um ano atrasado",
+    "da Universidade de Diplomas Financeiramente Decepcionantes",
+    "que eu falsifiquei e mandei pra mim mesmo"
+   ],
+   "setup": "uma carta de aprovação na faculdade",
+   "type": "GOOD"
+  },
+  {
+   "id": "107783",
+   "punchlines": [
+    "depois de errar o arremesso de um milhão de reais",
+    "na cesta do seu próprio time",
+    "por engano durante um campeonato de enterradas",
+    "mas foi um sonho e você destruiu sua TV com um travesseiro"
+   ],
+   "setup": "acertar uma cesta de três pontos",
+   "type": "GOOD"
+  },
+  {
+   "id": "107784",
+   "punchlines": [
+    "...mil tacadas",
+    "que você trapaceou pra conseguir",
+    "que ninguém viu nem acredita"
+   ],
+   "setup": "acertar um hole-in-one",
+   "type": "GOOD"
+  },
+  {
+   "id": "107785",
+   "punchlines": [
+    "usando um braço humano",
+    "enquanto o cachorro te vende um seguro",
+    "só pra deixar seu gato com ciúme",
+    "mas seu namorado não é muito bom nisso",
+    "com tubos de órgão crus"
+   ],
+   "setup": "brincar de buscar a bolinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "107787",
+   "punchlines": [
+    "interrompido por uma banda marcial",
+    "pagando uma assinatura mensal",
+    "mas e agora"
+   ],
+   "setup": "alcançar o nirvana",
+   "type": "GOOD"
+  },
+  {
+   "id": "107789",
+   "punchlines": [
+    "que te assusta tanto que você vomita",
+    "pra qual seu cônjuge não conseguiu convidados",
+    "que todo mundo achou que você ia pagar",
+    "é surpresa porque te levaram pro lixão"
+   ],
+   "setup": "uma festa surpresa de aniversário",
+   "type": "GOOD"
+  },
+  {
+   "id": "107791",
+   "punchlines": [
+    "mas todo mundo é intolerante à lactose",
+    "e derrubar todas na hora",
+    "mas são três pizzas, pra setecentas pessoas"
+   ],
+   "setup": "chegar numa festa com pizzas",
+   "type": "GOOD"
+  },
+  {
+   "id": "107794",
+   "punchlines": [
+    "é a última refeição que você pediu",
+    "e a pessoa não para de espirrar",
+    "e alguém derramou bolinhas de gude por toda a lanchonete",
+    "você pediu um prato chamado O Estragado e Melequento"
+   ],
+   "setup": "o garçom está vindo com sua comida",
+   "type": "GOOD"
+  },
+  {
+   "id": "107796",
+   "punchlines": [
+    "que diz pra passar pra um aluno mais popular",
+    "um bilhete de amor explícito que era pro papai",
+    "você tem 45 anos",
+    "m.ã.e. = mestre do avestruz mutante extraterrestre"
+   ],
+   "setup": "um bilhete da mamãe na sua lancheira",
+   "type": "GOOD"
+  },
+  {
+   "id": "107797",
+   "punchlines": [
+    "anunciando que voltou com o ex",
+    "é uma mensagem de golpe pra pegar os dados do seu cartão",
+    "uma foto com o novo par",
+    "e seu crush é o ex-ministro do Trabalho"
+   ],
+   "setup": "receber uma mensagem do seu crush",
+   "type": "GOOD"
+  },
+  {
+   "id": "107798",
+   "punchlines": [
+    "pra calçar seus sapatos de palhaço pro trabalho",
+    "revelando seus dedos horrendos",
+    "pela primeira vez em 10 anos",
+    "revelando PÉS DE GALINHA"
+   ],
+   "setup": "tirar as meias",
+   "type": "GOOD"
+  },
+  {
+   "id": "107799",
+   "punchlines": [
+    "\"legal\" significa outra coisa pra eles",
+    "de forma irônica",
+    "por causa das substâncias ilícitas que você dá pra eles",
+    "mas os adolescentes não são legais"
+   ],
+   "setup": "os adolescentes acharem você legal",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107800",
+   "punchlines": [
+    "o que trinca na hora",
+    "e jogar num aterro sanitário, pra sempre",
+    "e colar um adesivo do Calvin fazendo xixi",
+    "tão satisfatório que você vira um só com o universo na hora"
+   ],
+   "setup": "tirar o plástico protetor de uma tela",
+   "type": "GOOD"
+  },
+  {
+   "id": "107801",
+   "punchlines": [
+    "saindo da sua boca",
+    "na ilha deserta onde você está preso",
+    "aproveitado no convés do Titanic",
+    "era seu apelido no futebol, por causa de todo o suor"
+   ],
+   "setup": "o cheiro salgado do mar",
+   "type": "GOOD"
+  },
+  {
+   "id": "107809",
+   "punchlines": [
+    "vomitado no seu para-brisa",
+    "jogado num ventilador industrial ali perto",
+    "com parmesão de caspa",
+    "é o nome que você usa pra fingir que é italiano",
+    "usado como esfregão"
+   ],
+   "setup": "fettuccine Alfredo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107810",
+   "punchlines": [
+    "levando direto pro Inferno",
+    "entrando num lava-rápido ligado",
+    "indo na contramão",
+    "despencando deste penhasco, estilo lemingue"
+   ],
+   "setup": "um trenzinho de conga",
+   "type": "GOOD"
+  },
+  {
+   "id": "107819",
+   "punchlines": [
+    "e arrancar sua pele inteira",
+    "MAS CONTINUA COÇANDO!!!",
+    "com um ralador de queijo",
+    "até o fundo das narinas"
+   ],
+   "setup": "finalmente coçar uma coceira",
+   "type": "GOOD"
+  },
+  {
+   "id": "107820",
+   "punchlines": [
+    "onde os percevejos prosperam",
+    "nunca lavados",
+    "feitos por mãozinhas infantis",
+    "os bolsos estão cheios de luxuosa geleia de laranja"
+   ],
+   "setup": "relaxar de roupão de hotel macio",
+   "type": "GOOD"
+  },
+  {
+   "id": "107821",
+   "punchlines": [
+    "sem os alvarás necessários",
+    "claramente feita com suco em pó",
+    "bloqueando a calçada!",
+    "zero açúcar ou água aqui, só suco de limão puro sem filtro"
+   ],
+   "setup": "uma barraquinha de limonada de criança",
+   "type": "GOOD"
+  },
+  {
+   "id": "107822",
+   "punchlines": [
+    "traumatizado pra sempre pelo que viu lá na Estrada",
+    "pra terminar o que começou",
+    "a família arrumou um gato pra substituir ele, e o gato anda de skate",
+    "o cachorro é velhíssimo e só tinha se perdido no quintal"
+   ],
+   "setup": "o cachorro acha o caminho de casa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107824",
+   "punchlines": [
+    "por um quarto dentro de uma loja do Subway",
+    "dentro de um reator nuclear",
+    "num armário de produtos de limpeza"
+   ],
+   "setup": "um mês de aluguel grátis",
+   "type": "GOOD"
+  },
+  {
+   "id": "107825",
+   "punchlines": [
+    "seus próprios dedos",
+    "são urubus comendo seu cadáver",
+    "alpiste envenenado",
+    "mas isto é um filme do Hitchcock"
+   ],
+   "setup": "dar comida aos passarinhos no parque",
+   "type": "GOOD"
+  },
+  {
+   "id": "107826",
+   "punchlines": [
+    "e depois te faz de refém",
+    "sem calça",
+    "com maquiagem de palhaço do mal",
+    "mas agora a pessoa acha que você tem obrigação de jantar com ela e o par esquisito dela"
+   ],
+   "setup": "um estranho segurar o elevador",
+   "type": "GOOD"
+  },
+  {
+   "id": "107827",
+   "punchlines": [
+    "de fotos de ficha policial",
+    "de amostras de fezes",
+    "do seu cônjuge te traindo"
+   ],
+   "setup": "folhear um álbum de família antigo",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107830",
+   "punchlines": [
+    "com um buraco com tema de Chernobyl",
+    "mas uma em cada dez bolinhas tem consciência e sente dor",
+    "mas ninguém foi no seu aniversário",
+    "em que cada buraco é uma representação do dilema do bonde"
+   ],
+   "setup": "um minigolfe elaborado",
+   "type": "GOOD"
+  },
+  {
+   "id": "107831",
+   "punchlines": [
+    "desculpa, eu quis dizer \"pum molhado\"",
+    "na sua cara",
+    "numa entrevista de emprego",
+    "enquanto você se ajoelha pra pedir seu amor em casamento"
+   ],
+   "setup": "um pum muito necessário",
+   "type": "GOOD"
+  },
+  {
+   "id": "107832",
+   "punchlines": [
+    "você não vai ver o tubarão chegando",
+    "você vai ter quíntuplos",
+    "sua alma gêmea acabou de casar",
+    "...você vai arrumar um emprego novo porque vai ser demitido amanhã"
+   ],
+   "setup": "notícias de uma cartomante",
+   "type": "GOOD"
+  },
+  {
+   "id": "107833",
+   "punchlines": [
+    "agora você lembra o quanto seu apartamento fede",
+    "espera, deixa pra lá, entupiu de novo",
+    "Você melhorou! Ótimo, volta pro trabalho.",
+    "mas o entupimento estava impedindo seu cérebro de congelar"
+   ],
+   "setup": "narinas desentupidas depois de um longo resfriado",
+   "type": "GOOD"
+  },
+  {
+   "id": "107834",
+   "punchlines": [
+    "do seu carro novinho",
+    "destruindo as telhas",
+    "fazendo cocô pra todo lado e se recusando a ir embora",
+    "da sua boca, ai ai ai"
+   ],
+   "setup": "as renas do Papai Noel no telhado",
+   "type": "GOOD"
+  },
+  {
+   "id": "107835",
+   "punchlines": [
+    "no Hotel Salmonela",
+    "e a mistura esquisita de ovo está largada faz tempo",
+    "e o chef da estação não para de lamber os beiços",
+    "tem pedaços de osso na mistura de ovo?"
+   ],
+   "setup": "omeletes feitas na hora",
+   "type": "GOOD"
+  },
+  {
+   "id": "107837",
+   "punchlines": [
+    "então tecnicamente ele te venceu",
+    "na Corrida pela Independência Pessoal",
+    "no dia seguinte ao fim da corrida",
+    "aquele corredor? O Wario."
+   ],
+   "setup": "ajudar outro corredor a cruzar a linha de chegada",
+   "type": "GOOD"
+  },
+  {
+   "id": "107839",
+   "punchlines": [
+    "considerada contra o código de vestimenta da escola",
+    "de onde a gordura não sai",
+    "em cima de uma calça horrorosa e nada favorável",
+    "com dois buracos enormes nos sovacos"
+   ],
+   "setup": "uma camisa que valoriza pro primeiro encontro",
+   "type": "GOOD"
+  },
+  {
+   "id": "107840",
+   "punchlines": [
+    "de veneno de rato",
+    "se você ficar pra uma apresentação de multipropriedade de 6 horas",
+    "de isca viva pra peixe",
+    "os NOVÍSSIMOS biscoitos de unha"
+   ],
+   "setup": "uma bandeja de amostras grátis",
+   "type": "GOOD"
+  },
+  {
+   "id": "107842",
+   "punchlines": [
+    "mas ainda não dá pra pagar o agiota",
+    "na teoria",
+    "tudo em moedinhas de 1 centavo",
+    "em que você recebe em bombons"
+   ],
+   "setup": "dia de pagamento",
+   "type": "GOOD"
+  },
+  {
+   "id": "107843",
+   "punchlines": [
+    "em cima da sua declaração de imposto pronta",
+    "em todas as maçanetas da casa",
+    "como peruca",
+    "mas tudo que você tem pra mergulhar são pedaços enormes de salmão cru"
+   ],
+   "setup": "fondue de chocolate derretido",
+   "type": "GOOD"
+  },
+  {
+   "id": "107863",
+   "punchlines": [
+    "repassado de presente pela quinta vez",
+    "da marca de sabonetes Garimpeiro dos Velhos Tempos",
+    "derramado no chão da igreja",
+    "tem cheiro de bunda"
+   ],
+   "setup": "uma cesta de presente cheia de produtos de banho",
+   "type": "GOOD"
+  },
+  {
+   "id": "107864",
+   "punchlines": [
+    "caiu no chão! mamma mia!",
+    "envolta em resina",
+    "mas você esqueceu a lactase",
+    "no colo do papai"
+   ],
+   "setup": "a lasanha da mamãe",
+   "type": "GOOD"
+  },
+  {
+   "id": "107865",
+   "punchlines": [
+    "que só vende \"Dianética\"",
+    "com dinheiro do Banco Imobiliário",
+    "por causa dos efeitos de um incêndio terrível"
+   ],
+   "setup": "uma livraria do bairro",
+   "type": "GOOD"
+  },
+  {
+   "id": "107866",
+   "punchlines": [
+    "na sua porta, tocando a campainha e saindo correndo",
+    "está com COVID de novo",
+    "com uma roupinha de menina-gato",
+    "acaba sendo um alienígena tentando juntar dinheiro pra sair da Terra"
+   ],
+   "setup": "o Tom Hanks",
+   "type": "GOOD"
+  },
+  {
+   "id": "107869",
+   "punchlines": [
+    "mas eles estão enchendo os ursos de camarão",
+    "mas só se você passar em geometria (e não vai)",
+    "com o Dr. Frankenstein, literalmente montando ursos vivos"
+   ],
+   "setup": "visitar uma loja de montar ursinhos de pelúcia",
+   "type": "GOOD"
+  },
+  {
+   "id": "107870",
+   "punchlines": [
+    "em cima do vovô",
+    "no estilo Ursinho Pooh",
+    "filmado pela polícia",
+    "mas agora você está na lista negra do Tony Hawk"
+   ],
+   "setup": "acertar uma manobra irada de skate",
+   "type": "GOOD"
+  },
+  {
+   "id": "107871",
+   "punchlines": [
+    "não está mais disponível por causa de um \"Grande Acidente de Esgoto\"",
+    "sozinho",
+    "vista sob luz negra"
+   ],
+   "setup": "a suíte de lua de mel",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107874",
+   "punchlines": [
+    "ainda montadas em julho",
+    "causando 15% de todos os incêndios residenciais",
+    "que já foi o lar de uma família de gambás agora morta",
+    "só com enfeites do Jack Skellington"
+   ],
+   "setup": "árvores de Natal",
+   "type": "GOOD"
+  },
+  {
+   "id": "107876",
+   "punchlines": [
+    "segundo o tio Jimbo",
+    "tocando sem parar no consultório do dentista",
+    "ou do que sobrou do Brasil, pelo menos",
+    "(Taylor's Version)"
+   ],
+   "setup": "a música mais tocada do Brasil",
+   "type": "GOOD"
+  },
+  {
+   "id": "107897",
+   "punchlines": [
+    "correndo por aí fazendo cocô pra todo lado",
+    "na caçamba comendo meu lixo",
+    "estão mordendo as pessoas",
+    "fazendo palhaçada, e agora o Sauron pegou o Um Anel"
+   ],
+   "setup": "hobbits",
+   "type": "GOOD"
+  },
+  {
+   "id": "107900",
+   "punchlines": [
+    "massacrando servos",
+    "porque ele está pegando fogo",
+    "mas ele trabalha na Festa Medieval",
+    "está grudado neste ímã",
+    "apanha fácil de cinco adolescentes dos tempos modernos"
+   ],
+   "setup": "um cavaleiro de armadura reluzente",
+   "type": "GOOD"
+  },
+  {
+   "id": "107901",
+   "punchlines": [
+    "que ficou largado por duas semanas",
+    "no seu intestino",
+    ": seu apelido no colégio",
+    "fatias jogadas no meio do trânsito"
+   ],
+   "setup": "presunto",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "107902",
+   "punchlines": [
+    "mas... as grandes empresas",
+    "mas... os impostos",
+    "argh, não é real, foi mal",
+    "só pra umas poucas pessoas, foi mal"
+   ],
+   "setup": "o sonho da casa própria",
+   "type": "GOOD"
+  },
+  {
+   "id": "107903",
+   "punchlines": [
+    "do tipo molotov",
+    "que você precisa desesperadamente às 7 da manhã",
+    "com um canudo de salsicha",
+    "servidos neste chapéu de caubói"
+   ],
+   "setup": "coquetéis",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107904",
+   "punchlines": [
+    "que odeia TODAS as coisas novas",
+    "mas tem rituais",
+    "que você paga pra participar",
+    "ah não, agora de algum jeito você entrou num movimento contra o governo"
+   ],
+   "setup": "entrar num fã-clube online",
+   "type": "GOOD"
+  },
+  {
+   "id": "107907",
+   "punchlines": [
+    "mas com o Presunto Solo no lugar",
+    "mas com mais Jar Jar",
+    "sem John Williams, mais a musiquinha do Benny Hill"
+   ],
+   "setup": "o Star Wars original",
+   "type": "GOOD"
+  },
+  {
+   "id": "107908",
+   "punchlines": [
+    "que comanda um fundo de investimentos",
+    "mas ele mora no seu sutiã",
+    "chamado Mussolini",
+    "que estranhamente tem um bocado de sangue nos espinhos"
+   ],
+   "setup": "um ouriço",
+   "type": "GOOD"
+  },
+  {
+   "id": "107935",
+   "punchlines": [
+    "mas não é aniversário de ninguém, quem fez isso?",
+    "mas você é o zelador e NINGUÉM nunca te convida",
+    "pra um cachorro velhíssimo que não pode comer açúcar",
+    "desculpa, um bolo quebrado na sala de parto"
+   ],
+   "setup": "bolo de aniversário na copa do escritório",
+   "type": "GOOD"
+  },
+  {
+   "id": "107936",
+   "punchlines": [
+    "já foi seu",
+    "interrompida de repente por um meteoro",
+    "é tudo que eu tenho porque sou pobre e fedido"
+   ],
+   "setup": "boa saúde",
+   "type": "GOOD"
+  },
+  {
+   "id": "107937",
+   "punchlines": [
+    "que envolvem presentear sopa fria",
+    "em que a gente faz massagem no gato no Dia dos Namorados",
+    "de lutar boxe entre si pra ver quem manda",
+    "mas sua família era a dos sobreviventes dos Andes"
+   ],
+   "setup": "tradições de família",
+   "type": "GOOD"
+  },
+  {
+   "id": "107938",
+   "punchlines": [
+    "hora da guilhotina!",
+    "mas só pro Kyle",
+    "na lanchonete, porque \"justiça\" é um hambúrguer",
+    "mas exige uma reforma da sociedade, então vamos só compartilhar memes"
+   ],
+   "setup": "justiça sendo feita",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107941",
+   "punchlines": [
+    "são o traje exigido no casamento",
+    "são seu guarda-roupa inteiro sem exceção",
+    "sendo anunciados 24 horas por dia na sua TV",
+    "enchendo quilômetros de aterros por séculos"
+   ],
+   "setup": "as roupas da Shein",
+   "type": "GOOD"
+  },
+  {
+   "id": "107943",
+   "punchlines": [
+    "que deságua nas Cataratas do Iguaçu",
+    "em que milhares de crianças já fizeram xixi",
+    "mas você lembra que a preguiça é pecado",
+    "fica entalado"
+   ],
+   "setup": "uma boia no rio lento",
+   "type": "GOOD"
+  },
+  {
+   "id": "107944",
+   "punchlines": [
+    "a mãe superrígida do Kevin é a acompanhante",
+    "pra fábrica de grampos",
+    "a professora te colocou em dupla com o menino do piolho"
+   ],
+   "setup": "uma excursão da escola",
+   "type": "GOOD"
+  },
+  {
+   "id": "107954",
+   "punchlines": [
+    "é mais Kenny G",
+    "é só um álbum de efeitos sonoros",
+    "saindo das suas unhas",
+    "te deixa desconfortável porque agora você está velho"
+   ],
+   "setup": "música nova",
+   "type": "GOOD"
+  },
+  {
+   "id": "107958",
+   "punchlines": [
+    "cultivando híbridos de gente com planta",
+    "onde mataram alguém com o revólver no Detetive",
+    "tomada pelas vespas",
+    "mas é 2125 e é onde vivem as últimas plantas"
+   ],
+   "setup": "uma estufa ensolarada",
+   "type": "GOOD"
+  },
+  {
+   "id": "107968",
+   "punchlines": [
+    "seguido de maçã apodrecendo",
+    "em fevereiro",
+    "daquelas árvores maldosas do Mágico de Oz",
+    "\"maçã\" é como você chama seu nariz"
+   ],
+   "setup": "colher maçãs no pé",
+   "type": "GOOD"
+  },
+  {
+   "id": "107970",
+   "punchlines": [
+    "de novo e de novo e de novo e de novo e",
+    "pra hum... é... pra que era mesmo?",
+    "sobre entrar numa seita",
+    "que seu bebê aprende e não para de cantar"
+   ],
+   "setup": "um jingle grudento",
+   "type": "GOOD"
+  },
+  {
+   "id": "107971",
+   "punchlines": [
+    "dos filhos de outra pessoa",
+    "da sua colonoscopia",
+    "de um acidente de montanha-russa",
+    "da sua ida ao tanque de privação sensorial"
+   ],
+   "setup": "uma foto de lembrança",
+   "type": "GOOD"
+  },
+  {
+   "id": "107974",
+   "punchlines": [
+    "a que você é mortalmente alérgico",
+    "sendo asfaltado pra construir condomínios",
+    "todas zombando da sua roupa",
+    "todas as flores são carnívoras"
+   ],
+   "setup": "um campo de flores silvestres",
+   "type": "GOOD"
+  },
+  {
+   "id": "107975",
+   "punchlines": [
+    "no endereço errado, a 130 km",
+    "dos seus ovos com gripe aviária",
+    "DEPOIS que você assina um plano de assinatura",
+    "pra todo lugar menos a sua cidade",
+    "mas você pediu uma pizza, oito horas atrás"
+   ],
+   "setup": "entrega grátis no mesmo dia",
+   "type": "GOOD"
+  },
+  {
+   "id": "107976",
+   "punchlines": [
+    "cheio de sopa de mariscos",
+    "que de algum jeito piora sua ansiedade",
+    "ser fotografado por um mergulhador sinistro",
+    "peixinhos comem a pele dos seus dedos do pé"
+   ],
+   "setup": "seus pés num riacho cristalino",
+   "type": "GOOD"
+  },
+  {
+   "id": "107978",
+   "punchlines": [
+    "que exige traje social",
+    "mas me expulsam por suar",
+    "assombrada por fantasmas suados",
+    "todos viramos dim sum"
+   ],
+   "setup": "uma sauna",
+   "type": "GOOD"
+  },
+  {
+   "id": "107980",
+   "punchlines": [
+    "que diz \"Cônjuge que Menos Apoia\"",
+    "que você ganhou empurrando um monte de criança na maratona infantil",
+    "com uma estatuetazinha dourada de um mano vomitando"
+   ],
+   "setup": "um troféu",
+   "type": "GOOD"
+  },
+  {
+   "id": "107981",
+   "punchlines": [
+    "que seu par com certeza não vai notar",
+    "mas eles pintam \"P-E-R-D-E-D-O-R\" nas suas unhas",
+    "mas você exagerou no gótico nas unhas",
+    "unhas de acrílico compridas que ligam os dedinhos da mão aos do pé"
+   ],
+   "setup": "fazer pé e mão antes de um encontro quente",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107983",
+   "punchlines": [
+    "com todos os seus ex que não gostam de você",
+    "pra ver o estacionamento de cada parque nacional",
+    "com seu amigo que nunca toma banho",
+    "ops, só desertos"
+   ],
+   "setup": "uma viagem de carro pelo país inteiro",
+   "type": "GOOD"
+  },
+  {
+   "id": "107984",
+   "punchlines": [
+    "pra seguir sua paixão: comer cachorro-quente profissionalmente",
+    "pra passar mais tempo com sua família malvada",
+    "bem quando a bolsa de valores quebra",
+    "porque você está sendo exilado em Gibraltar"
+   ],
+   "setup": "aposentadoria antecipada",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107992",
+   "punchlines": [
+    "mas você torce o tornozelo no tapete vermelho",
+    "ninguém sabe quem você é",
+    "você não foi convidado",
+    "vermelho porque o filme é tão ruim que a plateia arrancou os olhos"
+   ],
+   "setup": "a estreia do seu filme no tapete vermelho",
+   "type": "GOOD"
+  },
+  {
+   "id": "107993",
+   "punchlines": [
+    "mas sua casa é uma droga",
+    "porque você está de castigo",
+    "mas sua casa é feita de palha, porquinho",
+    "seu vizinho não para de cantar \"I Will Survive\" berrando"
+   ],
+   "setup": "trabalhar de casa",
+   "type": "GOOD"
+  },
+  {
+   "id": "107997",
+   "punchlines": [
+    "dentro do tanque de ouriços-do-mar",
+    "levar \"0\" dos juízes olímpicos",
+    "perder o maiô no caminho",
+    "sem água na piscina"
+   ],
+   "setup": "pular de bomba do trampolim",
+   "type": "GOOD"
+  },
+  {
+   "id": "107998",
+   "punchlines": [
+    "investigando assassinatos macabros",
+    "perpetuando o complexo industrial prisional",
+    "interrogando brutalmente os colegas de escola"
+   ],
+   "setup": "uma criança detetive corajosa",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "107999",
+   "punchlines": [
+    "você descobre que todo mundo te acha insuportável",
+    "você descobre que na verdade não é o favorito da mamãe",
+    "você descobre as fantasias mais íntimas do papai",
+    "todo mundo está tendo pensamentos muito profundos"
+   ],
+   "setup": "o poder de ler mentes",
+   "type": "GOOD"
+  },
+  {
+   "id": "108000",
+   "punchlines": [
+    "mas é estilo Feitiço do Tempo, então você fica lá por 10 mil anos",
+    "vai dar 5 mil reais, por favor",
+    "ficar preso no brinquedo It's a Small World",
+    "com uma catapora braba",
+    ": a masmorra"
+   ],
+   "setup": "um dia na Disney",
+   "type": "GOOD"
+  },
+  {
+   "id": "108020",
+   "punchlines": [
+    "onde o amor da sua vida casa com outra pessoa",
+    "incendiado por um vilão do Batman",
+    "onde vamos pôr a guilhotina",
+    "onde o poderoso Rei Cavalo instalou o trono"
+   ],
+   "setup": "um salão de baile elegante",
+   "type": "GOOD"
+  },
+  {
+   "id": "108029",
+   "punchlines": [
+    "que já está extinta",
+    "antes que ela te coma",
+    "e nem dão o seu nome a ela",
+    "que é feita principalmente de petróleo",
+    "é um Pokémon"
+   ],
+   "setup": "descobrir uma espécie nova",
+   "type": "GOOD"
+  },
+  {
+   "id": "108030",
+   "punchlines": [
+    "que também serve de cama",
+    "ocupada por motoqueiros assustadores",
+    "e zero bolas de sinuca",
+    "é só uma mesa enorme de mogno numa piscina no quintal"
+   ],
+   "setup": "uma mesa de sinuca",
+   "type": "GOOD"
+  },
+  {
+   "id": "108032",
+   "punchlines": [
+    "um amigo pra você mesmo",
+    "com arame farpado",
+    "um cachecol de pelo de caribu",
+    "uma corda humana pra sair deste buraco"
+   ],
+   "setup": "fazer tricô",
+   "type": "GOOD"
+  },
+  {
+   "id": "108060",
+   "punchlines": [
+    "mas as amigas são serial killers",
+    "no lixão",
+    "e a Lindsay já está chorando, meu Deus",
+    "fazendo justiça com as próprias mãos contra os corruptos e malvados"
+   ],
+   "setup": "noite das amigas",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108062",
+   "punchlines": [
+    "pra sempre",
+    "porque você está acorrentado na cama",
+    "na manhã do seu julgamento!!!",
+    "um pote de molho de tomate"
+   ],
+   "setup": "dormir até tarde",
+   "type": "GOOD"
+  },
+  {
+   "id": "108063",
+   "punchlines": [
+    "na escola de adestramento de cães",
+    "você é o único aluno da turma",
+    "porque você está subornando todos os professores"
+   ],
+   "setup": "ser o primeiro da turma",
+   "type": "GOOD"
+  },
+  {
+   "id": "108066",
+   "punchlines": [
+    "mas você estava tentando fazer eles chorarem",
+    "porque tem um vazamento de gás",
+    "com uma piada atual divertida sobre o senador Suplicy!"
+   ],
+   "setup": "fazer a sala inteira rir",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "108067",
+   "punchlines": [
+    "feito de supercola",
+    "tem cheiro da gengivite de alguém",
+    "mas seu corpo está coberto de lama",
+    "dentro da sua calça na secadora"
+   ],
+   "setup": "gloss labial suculento",
+   "type": "GOOD"
+  },
+  {
+   "id": "108069",
+   "punchlines": [
+    "enquanto o padre reza por você",
+    "com uma criança grudenta de ketchup",
+    "droga, droga, a pessoa tá indo pro soquinho",
+    "mas você está tentando bater na mão do centauro, que é um casco"
+   ],
+   "setup": "ir pro toca aqui",
+   "type": "GOOD"
+  },
+  {
+   "id": "108072",
+   "punchlines": [
+    "durante a revolução bolchevique",
+    "de uma pequena nação empobrecida",
+    "mas você não é a Anne Hathaway",
+    "mas eu queria ser duque!"
+   ],
+   "setup": "descobrir que você é uma princesa",
+   "type": "GOOD"
+  },
+  {
+   "id": "108073",
+   "punchlines": [
+    "saindo pelos seus ouvidos, olhos e nariz",
+    "parado no sol quente",
+    "espremido na hora deste passarinho",
+    "enchendo esta piscina aos poucos"
+   ],
+   "setup": "achocolatado",
+   "type": "GOOD"
+  },
+  {
+   "id": "108081",
+   "punchlines": [
+    "com bebidas fortes e sem grade de proteção",
+    "seu vômito cai três andares em cima de uma família de quatro que passava",
+    "cheio de gente do seu colégio",
+    "sem jeito de descer a não ser por um poste de bombeiro"
+   ],
+   "setup": "um bar descolado num terraço",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108082",
+   "punchlines": [
+    "um touro fugido derruba todos os banheiros químicos",
+    "onde os peões montam em pessoas em vez de cavalos",
+    "onde um palhaço de rodeio é preso"
+   ],
+   "setup": "o rodeio",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "108167",
+   "punchlines": [
+    "comida pelo entregador do iFood",
+    "no chão",
+    "no seu cabelo",
+    "catapultada nas janelas do Congresso"
+   ],
+   "setup": "comida grega",
+   "type": "GOOD"
+  },
+  {
+   "id": "108168",
+   "punchlines": [
+    "em cima do seu par todinho",
+    "enquanto dá uma palestra TED",
+    "mas agora seu peitoral murchou",
+    "na sua carbonara sem você saber"
+   ],
+   "setup": "finalmente estourar aquela espinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "108169",
+   "punchlines": [
+    "mandando capangas da máfia cobrar suas multas atrasadas",
+    "que só oferece exemplares de \"A Dieta de South Beach\"",
+    "sendo administrada por uma startup chamada, tipo, \"Livrú\"",
+    "lar do excêntrico do bairro, o Mestre Homem-Colete"
+   ],
+   "setup": "a biblioteca do bairro",
+   "type": "GOOD"
+  },
+  {
+   "id": "108171",
+   "punchlines": [
+    "o cantor do Hino Nacional segura a última nota por 45 minutos",
+    "o pavê de sete camadas que você fez parece estar respirando",
+    "só o Glen veio",
+    "as opções de comida são: pão de forma, pão integral, pão de fermentação natural e torrada"
+   ],
+   "setup": "uma festa pra ver a final da Copa",
+   "type": "GOOD"
+  },
+  {
+   "id": "108172",
+   "punchlines": [
+    "os adolescentes estão rindo de você, estão todos rindo de você",
+    "você estilhaça o fêmur só de tentar subir no patinete",
+    "ninguém acha legal sua roupa de plástico-bolha da cabeça aos pés",
+    "seu capacete é grande demais pra sua cabecinha"
+   ],
+   "setup": "a pista de skate",
+   "type": "GOOD"
+  },
+  {
+   "id": "108173",
+   "punchlines": [
+    "dando uma aula básica de educação cívica",
+    "reencenando seu último término",
+    "como o único entretenimento de bordo da sua viagem de 27 horas",
+    "mas feitos da carne do animal que o personagem é"
+   ],
+   "setup": "os Muppets",
+   "type": "GOOD"
+  },
+  {
+   "id": "108174",
+   "punchlines": [
+    "é tudo do papai",
+    "cheio das suas fotos mais constrangedoras",
+    "de documentos de imposto decorados com glitter",
+    "é só um frio de padaria entre as páginas de um caderno"
+   ],
+   "setup": "o álbum de recortes mais novo da mamãe",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "countrySpecific": false,
+   "id": "108175",
+   "punchlines": [
+    "você é empalado por uma lança de justa",
+    "mas o \"rei\" claramente está pedindo iFood no celular",
+    "onde você pega a peste",
+    "onde um mago te dá um tapa por causa das suas tiras de frango"
+   ],
+   "setup": "a Feira Medieval",
+   "type": "GOOD"
+  },
+  {
+   "id": "108179",
+   "punchlines": [
+    "em 1941",
+    "mas alguém derreteu a Torre Eiffel",
+    ", no interior do Mato Grosso",
+    "a Hilton está te processando por difamação",
+    "mas você não fala francês e não tem interesse em tentar"
+   ],
+   "setup": "Paris",
+   "type": "GOOD"
+  },
+  {
+   "id": "108189",
+   "punchlines": [
+    "atravessado por um carro em Velozes e Furiosos",
+    "oferecido por trabalho infantil",
+    "vendendo uma coisa chamada \"Fruta de Imitação\""
+   ],
+   "setup": "uma feira de produtores",
+   "type": "GOOD"
+  },
+  {
+   "id": "108201",
+   "punchlines": [
+    "feita numa privada cheia",
+    "retratando sua morte",
+    "retratando você sendo demitido",
+    "pro meu cachorro hipster"
+   ],
+   "setup": "arte elaborada no café com leite",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": false,
+   "id": "108202",
+   "punchlines": [
+    "em que eles só andam de triciclo",
+    "em que o Vin Diesel é substituído pelo Rob Schneider",
+    "é um filme de arte experimental e mudo",
+    "com um Paul Walker feito por IA",
+    "o Vin Diesel só fica dizendo \"a família é tudo\""
+   ],
+   "setup": "um novo Velozes e Furiosos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108203",
+   "punchlines": [
+    "sem querer",
+    "pra um homem estranho atrás da caçamba",
+    "cada gotinha",
+    "pro Drácula"
+   ],
+   "setup": "doar sangue",
+   "type": "GOOD"
+  },
+  {
+   "id": "108204",
+   "punchlines": [
+    "que de algum jeito põe fogo no oceano",
+    "TODO cara trouxe um violão",
+    "a gente tá assando gaivotas!",
+    "que você precisa atravessar pra entrar na Seita da Praia"
+   ],
+   "setup": "uma fogueira na praia",
+   "type": "GOOD"
+  },
+  {
+   "id": "108206",
+   "punchlines": [
+    "pros hunos",
+    "de biscoitos feitos inteiramente de uva-passa",
+    "os biscoitos, eles viram cinza na sua boca",
+    "pra pagar a excursão da orquestra pra Las Vegas"
+   ],
+   "setup": "uma venda de bolos beneficente",
+   "type": "GOOD"
+  },
+  {
+   "id": "108207",
+   "punchlines": [
+    "vindo na sua direção, especificamente",
+    "você entra em pânico e pede um vale-presente da Google Play",
+    "que na verdade é só um avião indo pra Cuiabá"
+   ],
+   "setup": "ver uma estrela cadente",
+   "type": "GOOD"
+  },
+  {
+   "id": "108208",
+   "punchlines": [
+    "mandando e-mails grosseiros pro seu chefe",
+    "sendo digerido por uma cobra neste momento",
+    "te entregando a carta de demissão",
+    "embaixo do seu boné, te ajudando a jogar beisebol, estilo Ratatouille"
+   ],
+   "setup": "um porquinho-da-índia",
+   "type": "GOOD"
+  },
+  {
+   "id": "108209",
+   "punchlines": [
+    "pra evitar todo o lixo plástico",
+    "no meio de um vazamento de petróleo",
+    "enquanto eles zombam do seu jeito de nadar"
+   ],
+   "setup": "golfinhos pulando no mar",
+   "type": "GOOD"
+  },
+  {
+   "id": "108211",
+   "punchlines": [
+    "e sonhando com jeitos de te matar",
+    "que arranha loucamente enquanto sonha",
+    "isso não é um gato, é o Garfield"
+   ],
+   "setup": "um gato dormindo no seu colo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108214",
+   "punchlines": [
+    "fechada por infrações sanitárias",
+    "de onde você foi banido pra sempre",
+    "com chances altíssimas de intoxicação alimentar",
+    "teve um acidente com batata frita",
+    "fechada por servir hambúrguer de chimpanzé"
+   ],
+   "setup": "sua lanchonete favorita",
+   "type": "GOOD"
+  },
+  {
+   "id": "108216",
+   "punchlines": [
+    "com manchas não identificadas por todo lado",
+    "projetado pra causar síndrome do túnel do carpo",
+    "que as pessoas criticam enquanto você faz live"
+   ],
+   "setup": "um cantinho gamer",
+   "type": "GOOD"
+  },
+  {
+   "id": "108217",
+   "punchlines": [
+    "mas o chef é tão, tão malvado que ninguém quer ir",
+    "onde as entradas custam mais que o aluguel",
+    "especializado nas suas alergias alimentares",
+    "chamado Diarréelle"
+   ],
+   "setup": "um restaurante com estrela Michelin",
+   "type": "GOOD"
+  },
+  {
+   "id": "108219",
+   "punchlines": [
+    "vendendo seus cavalos",
+    "investindo no mercado de bonecas de porcelana",
+    "por meio da exploração!"
+   ],
+   "setup": "alcançar estabilidade financeira",
+   "type": "GOOD"
+  },
+  {
+   "id": "108220",
+   "punchlines": [
+    "mas a festa vai pra sua casa!",
+    "mas era uma festa surpresa de promoção pra você",
+    "mas sua casa é um apartamento entre duas baladas",
+    "agora todo mundo te despreza"
+   ],
+   "setup": "faltar numa festa pra relaxar em casa",
+   "type": "GOOD"
+  },
+  {
+   "id": "108222",
+   "punchlines": [
+    "que as coisas não podiam piorar",
+    "é o título do livro de autoajuda horrível que você leu",
+    "porque o universo anda meio passivo-agressivo",
+    "bem quando o universo implode"
+   ],
+   "setup": "agradecer ao universo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108228",
+   "punchlines": [
+    "como comida, por desespero",
+    "no lixão",
+    "pro seu negócio de bijuteria horrível e sem futuro"
+   ],
+   "setup": "catar conchinhas",
+   "type": "GOOD"
+  },
+  {
+   "id": "108230",
+   "punchlines": [
+    "a natureza é só grama",
+    "estão preservando carrapatos",
+    "do outro lado da rua de uma área de destruição ambiental",
+    "mas os ursos de lá ficaram viciados em Cheetos"
+   ],
+   "setup": "você visita uma reserva ambiental",
+   "type": "GOOD"
+  },
+  {
+   "id": "108235",
+   "punchlines": [
+    "tapada por um outdoor do Carrefour",
+    "com fila pra tirar foto na frente",
+    "na foto do \"antes\""
+   ],
+   "setup": "olhar uma vista de tirar o fôlego",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108236",
+   "punchlines": [
+    "escrito por IA",
+    "por um cara que não vai ser seu amigo daqui a 1 ano",
+    "e queimando todas as pontes que você construiu",
+    "na verdade, toques inapropriados"
+   ],
+   "setup": "um discurso tocante numa festa de aposentadoria",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108238",
+   "punchlines": [
+    "de folha a cinza",
+    "nas árvores de LED que botaram no lugar das árvores de verdade",
+    "ranzinzas porque estão passando pela puberdade das folhas"
+   ],
+   "setup": "a mudança de cor das folhas",
+   "type": "GOOD"
+  },
+  {
+   "id": "108239",
+   "punchlines": [
+    "só purê de batata",
+    "e você é um camarão empanado",
+    "o chef não lava as mãos desde 1996",
+    "muitas iguarias feitas de material de tapete de ioga"
+   ],
+   "setup": "um bufê livre",
+   "type": "GOOD"
+  },
+  {
+   "id": "108240",
+   "punchlines": [
+    "roubando dentes de uma boca com um formão",
+    "é um sindicalista chamado Gary Bukowski",
+    "mas ela foi expulsa da ordem das fadas",
+    "também leva qualquer outro osso solto que você tenha embaixo do travesseiro"
+   ],
+   "setup": "a Fada do Dente",
+   "type": "GOOD"
+  },
+  {
+   "id": "108241",
+   "punchlines": [
+    "retratando o fim do mundo",
+    "feita com sangue de vaca",
+    "mas não \"merece ir pra porta da geladeira\"",
+    "do amigo imaginário dela, o sr. Desespero"
+   ],
+   "setup": "uma pintura a dedo de criança",
+   "type": "GOOD"
+  },
+  {
+   "id": "108242",
+   "punchlines": [
+    "e eles são um bando de babacas",
+    "mas o OVNI pousa na sua bunda",
+    "eles parecem meio... suecos?",
+    "ah não, será que vou me apaixonar de novo?"
+   ],
+   "setup": "um contato com um OVNI",
+   "type": "GOOD"
+  },
+  {
+   "id": "108243",
+   "punchlines": [
+    "com máscaras aterrorizantes da SUA CARA",
+    "sem fantasias de menino de rua",
+    "tem cheiro de bunda de teatro amador",
+    "é tudo collant de gato"
+   ],
+   "setup": "o armário de figurinos de um teatro amador",
+   "type": "GOOD"
+  },
+  {
+   "id": "108244",
+   "punchlines": [
+    "e todas as migalhas caem",
+    "mas de algum jeito continuar com o gesso de corpo inteiro",
+    "mas você ainda está no trabalho",
+    "o sutiã é feito de seis mil escaravelhos prestativos"
+   ],
+   "setup": "tirar o sutiã depois de um longo dia",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108250",
+   "punchlines": [
+    "lá no terceiro andar!",
+    "assombrada pelo fantasma de uma herdeira traída",
+    "no Hotel dos Percevejos"
+   ],
+   "setup": "a suíte de cobertura",
+   "type": "GOOD"
+  },
+  {
+   "id": "108253",
+   "punchlines": [
+    "que não conhece ninguém no meio artístico",
+    "com uma personalidade horrível",
+    "que leva um soco na garganta antes do grande show"
+   ],
+   "setup": "um cantor talentoso",
+   "type": "GOOD"
+  },
+  {
+   "id": "108254",
+   "punchlines": [
+    "estragada por influenciadores",
+    "que leva direto ao núcleo derretido da Terra",
+    "que é tuuuudo escada"
+   ],
+   "setup": "uma passagem secreta",
+   "type": "GOOD"
+  },
+  {
+   "id": "108255",
+   "punchlines": [
+    "muito grudenta",
+    "num evento organizado pela igreja",
+    "o DJ só toca canto gregoriano",
+    "que pisca num ritmo irregular de 13/16"
+   ],
+   "setup": "uma pista de dança iluminada",
+   "type": "GOOD"
+  },
+  {
+   "id": "108256",
+   "punchlines": [
+    "trabalhando 80 horas por semana",
+    "como palhaço",
+    "mas você morre de medo de velhinhos",
+    "mas todas as velhinhas estão brigando por você"
+   ],
+   "setup": "fazer trabalho voluntário num asilo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108275",
+   "punchlines": [
+    "presos num homem horrível",
+    "na geladeira do seu namorado?",
+    "neste ornitorrinco",
+    "mas eles parecem? pés de alce?!"
+   ],
+   "setup": "pés lindos",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108288",
+   "punchlines": [
+    "saindo do esgoto",
+    "dentro da barriga de uma baleia",
+    "igual o Gollum"
+   ],
+   "setup": "pescar um peixe",
+   "type": "GOOD"
+  },
+  {
+   "id": "108289",
+   "punchlines": [
+    "numa ilha afundando",
+    "queimada até o chão",
+    "que você comprou com um marido horroroso",
+    "no meio da rua"
+   ],
+   "setup": "a casa dos nossos sonhos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108290",
+   "punchlines": [
+    "que manda fotos pro seu chefe",
+    "dá descarga cedo demais",
+    "está viva",
+    "que está sempre feliz em te ver"
+   ],
+   "setup": "a privada do futuro",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108293",
+   "punchlines": [
+    "do Pão de Açúcar fechado",
+    "mas você atropelou alguém pra conseguir",
+    "pro seu Fusca caindo aos pedaços",
+    "pro seu triciclo"
+   ],
+   "setup": "achar vaga bem na frente",
+   "type": "GOOD"
+  },
+  {
+   "id": "108294",
+   "punchlines": [
+    "mas seu nome é Nojinho Bostanduíche",
+    "é fígado com cebola",
+    "nunca vende",
+    "só uma fatia gordurosa de mortadela entre dois pães sem graça"
+   ],
+   "setup": "um sanduíche com o seu nome",
+   "type": "GOOD"
+  },
+  {
+   "id": "108295",
+   "punchlines": [
+    "no lamaçal",
+    "cuidando de três crianças pequenas doentes",
+    "em Mosquitolândia",
+    "e você é um produtor de 50 anos da MTV, cansado de tudo"
+   ],
+   "setup": "férias de verão com a galera",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108301",
+   "punchlines": [
+    "derretendo devagar",
+    "com um narigão de palhaço que tira a atenção",
+    "e o nariz dele não para de crescer"
+   ],
+   "setup": "um âncora de telejornal de confiança",
+   "type": "GOOD"
+  },
+  {
+   "id": "108304",
+   "punchlines": [
+    "que também é seu garçom esta noite",
+    "custa 500 mil reais a consulta",
+    "perde as mãos",
+    "não consegue parar de chamar seu corpo de \"Saco de Carne\""
+   ],
+   "setup": "um clínico geral atencioso",
+   "type": "GOOD"
+  },
+  {
+   "id": "108305",
+   "punchlines": [
+    "com setenta pessoas",
+    "mas é com alguém que você despreza",
+    "a sobremesa se chama \"lixo à la mode\"",
+    "desculpa, deserto. dividir um deserto enorme de areia com sua namorada"
+   ],
+   "setup": "dividir uma sobremesa",
+   "type": "GOOD"
+  },
+  {
+   "id": "108307",
+   "punchlines": [
+    "mas um deles precisa de cirurgia no rim",
+    "o filhote só está fingindo",
+    "eles não têm nenhuma noção real de amizade, são animais",
+    "até os pais racistas intervirem"
+   ],
+   "setup": "um cachorrinho e um gatinho serem amigos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108308",
+   "punchlines": [
+    "sozinho",
+    "com seus parças demônios",
+    "às custas do seu pijama, touca e castiçal da era vitoriana",
+    "por causa do gás hilariante"
+   ],
+   "setup": "uma crise de riso de madrugada",
+   "type": "GOOD"
+  },
+  {
+   "id": "108309",
+   "punchlines": [
+    "mas todas as queimaduras de terceiro grau...",
+    "mas ele é pequeno, fraco e burro",
+    "que destrói sua cidade natal",
+    "ele come tanto carvão"
+   ],
+   "setup": "um dragão de estimação",
+   "type": "GOOD"
+  },
+  {
+   "id": "108310",
+   "punchlines": [
+    "mas eu cortei sem querer a mão de um manequim das Lojas Renner",
+    "custa 200 mil reais",
+    "mas fede a salmão"
+   ],
+   "setup": "um sabre de luz com cara de muito real",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "108312",
+   "punchlines": [
+    "arrancando um pedaço da sua panturrilha",
+    "tocando sem parar no seu casamento",
+    "virou sopa"
+   ],
+   "setup": "um tubarão bebê",
+   "type": "GOOD"
+  },
+  {
+   "id": "108313",
+   "punchlines": [
+    "é a última coisa que você vê",
+    "caindo do céu",
+    "dentro do seu intestino grosso",
+    "jogado em cima de mim de um helicóptero"
+   ],
+   "setup": "um Ford Modelo T antigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108316",
+   "punchlines": [
+    "que não te deixa beliscar nada",
+    "que se apaixonou pelo meu marido",
+    "que me conta todo dia como está o espinafre",
+    "que precisa de 40 bilhões de litros de água pra funcionar"
+   ],
+   "setup": "uma geladeira inteligente",
+   "type": "GOOD"
+  },
+  {
+   "id": "108335",
+   "punchlines": [
+    "que vira um quebra-quebra",
+    "mas é triste",
+    "que já dura 148 horas",
+    "que te arrasta pra longe de quem você ama"
+   ],
+   "setup": "um flash mob de dança",
+   "type": "GOOD"
+  },
+  {
+   "id": "108336",
+   "punchlines": [
+    "montado pelo seu irmão sem cérebro",
+    "jogado em cima de você do 11º andar",
+    "dentro da segunda casa do seu marido nada confiável",
+    "sëm ïnstrüçõës"
+   ],
+   "setup": "os bons e velhos móveis da IKEA",
+   "type": "GOOD"
+  },
+  {
+   "id": "108338",
+   "punchlines": [
+    "daqui a 10 mil anos",
+    "entregando seu primogênito pra máfia",
+    "enquanto você morre no leito de morte",
+    "com dinheiro do Banco Imobiliário",
+    "com sacrifícios rituais todo mês pro Itaú"
+   ],
+   "setup": "quitar todos os seus empréstimos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108339",
+   "punchlines": [
+    "de feijão embaixo do viaduto",
+    "sozinho com seu mogwai",
+    "que termina num baita término",
+    "com outros dezesseis homens que disputam o amor dela neste reality"
+   ],
+   "setup": "um jantar de Dia dos Namorados",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108340",
+   "punchlines": [
+    "que não cala a boca",
+    "que odeia o próprio trabalho",
+    "no acostamento da estrada",
+    "picotado em pedacinhos mágicos",
+    "que não gosta de você pessoalmente"
+   ],
+   "setup": "um unicórnio mágico falante",
+   "type": "GOOD"
+  },
+  {
+   "id": "108341",
+   "punchlines": [
+    "bebendo seu sangue",
+    "que só vê TV e usa telecinese pra pegar refrigerante",
+    "picado no meu freezer",
+    "ele é só um contador"
+   ],
+   "setup": "um alienzinho cinza",
+   "type": "GOOD"
+  },
+  {
+   "id": "108342",
+   "punchlines": [
+    "na veia",
+    "da marca de caixões tamanho família",
+    "no almoço, café e jantar pelo resto da sua vida",
+    "servido no seu jantar no Palácio do Planalto"
+   ],
+   "setup": "McDonald's",
+   "type": "GOOD"
+  },
+  {
+   "id": "108344",
+   "punchlines": [
+    "casando com o Burger King",
+    "desta sala, por seis amigos seus",
+    "a Rainha do Sorvete!"
+   ],
+   "setup": "ser coroada rainha",
+   "type": "GOOD"
+  },
+  {
+   "id": "108356",
+   "punchlines": [
+    "e ganhar das crianças de cinco anos deste time sub-6",
+    "da liga do porcobol",
+    ": Mais Vômito Possível",
+    ": Mamãe Venera seu príncipe, é você, meu amor!!!"
+   ],
+   "setup": "ser eleito MVP",
+   "type": "GOOD"
+  },
+  {
+   "id": "108357",
+   "punchlines": [
+    "com enxaqueca",
+    "e seus tímpanos estouram",
+    "mas você é só um bebezinho",
+    "chamado Baratapalooza",
+    "mas você está usando atrativo de mosquito"
+   ],
+   "setup": "ir num festival de música ao ar livre",
+   "type": "GOOD"
+  },
+  {
+   "id": "108364",
+   "punchlines": [
+    "e ser motivo de risada",
+    "de mesada da sua mãe",
+    "e conseguir! mas você continua sendo um cachorro",
+    "pra conseguir alcançar o armário de cima"
+   ],
+   "setup": "finalmente pedir aquele aumento",
+   "type": "GOOD"
+  },
+  {
+   "id": "108366",
+   "punchlines": [
+    "de um peixe-diabo empalhado",
+    "que vale menos do que você pagou",
+    "é só uma bolsa, Amber!"
+   ],
+   "setup": "um achado épico no brechó",
+   "type": "GOOD"
+  },
+  {
+   "id": "108373",
+   "punchlines": [
+    "ih, foi maldoso demais, você vai ser preso",
+    "que exige maquinário pesado",
+    "incriminando seu pai por sonegação de impostos",
+    "que termina de algum jeito com você casado com seu pior inimigo"
+   ],
+   "setup": "uma pegadinha elaborada",
+   "type": "GOOD"
+  },
+  {
+   "id": "108377",
+   "punchlines": [
+    "eita, ele é sonâmbulo",
+    "e os dez furões dele",
+    "a casa é feita de palha",
+    "mas seu melhor amigo é o Burro e você é o Shrek"
+   ],
+   "setup": "ir morar com seu melhor amigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108378",
+   "punchlines": [
+    "na areia movediça",
+    "nada, brincadeira, isso não existe",
+    "faz mukbang comendo só cacto",
+    "encrencado por desrespeitar as leis locais"
+   ],
+   "setup": "meu influenciador favorito",
+   "type": "GOOD"
+  },
+  {
+   "id": "108379",
+   "punchlines": [
+    "monetizando o ar",
+    "e perder tudo bem rápido em investimentos furados",
+    "e gastar tudo em NFT",
+    "em AMIZADE"
+   ],
+   "setup": "ficar ridiculamente rico",
+   "type": "GOOD"
+  },
+  {
+   "id": "108380",
+   "punchlines": [
+    "numa xícara de café",
+    "em cima da sua avó",
+    "em cima de uma criança de oito anos",
+    "que são só três porquinhos enrolados como uma bola"
+   ],
+   "setup": "enterrar uma bola de basquete",
+   "type": "GOOD"
+  },
+  {
+   "id": "108381",
+   "punchlines": [
+    "ela era branca",
+    "é a melhor coisa que você tem pra usar neste casamento",
+    "cheia de buracos"
+   ],
+   "setup": "uma calça de moletom cinza bonitinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "108395",
+   "punchlines": [
+    "mas dentro da sua sala",
+    "saindo da sua boca toda vez que você fala",
+    "mas você é um cachorrinho assustado",
+    "numa terça qualquer"
+   ],
+   "setup": "fogos de artifício",
+   "type": "GOOD"
+  },
+  {
+   "id": "108416",
+   "punchlines": [
+    "sendo feito sobre... mim? agora???",
+    "sobre crimes de filhote contra filhote",
+    "sobre quem pegou o biscoito do pote, DORIS?!",
+    "é sobre o Papai Noel! ...ai meu Deus, o que aconteceu"
+   ],
+   "setup": "um documentário de true crime",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108417",
+   "punchlines": [
+    "mas você tem 50 anos e está desempregado",
+    "sem leite",
+    "cereal de madeira, desenho de madeira",
+    "a única colher que você tem está muito, muito, muito suja"
+   ],
+   "setup": "uma tigelona de cereal e uns desenhos animados",
+   "type": "GOOD"
+  },
+  {
+   "id": "108418",
+   "punchlines": [
+    "antes de eu arrumar outro emprego",
+    "e tropeçar na saída",
+    "mas você é cirurgião e está no meio de uma cirurgia",
+    "porque você é pai, tchau, crianças!!!"
+   ],
+   "setup": "pedir demissão de um emprego ruim",
+   "type": "GOOD"
+  },
+  {
+   "id": "108419",
+   "punchlines": [
+    "num shopping de Uberlândia",
+    "onde todo dia é Dia de São Patrício",
+    "com batatas pestilentas autênticas",
+    "onde todos os garçons se vestem de leprechaun"
+   ],
+   "setup": "um autêntico pub irlandês",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108420",
+   "punchlines": [
+    "ops, me apaixonei de novo",
+    "que definha de tanto ouvir sobre a escuridão",
+    "mas são só seis guaxinins num paletó de tweed",
+    "manda pra sua mãe tudo que você fala"
+   ],
+   "setup": "seu terapeuta",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108421",
+   "punchlines": [
+    "pra abelhas e outras espécies de insetos",
+    "a tocha não acende",
+    "todos os atletas estão virando monstros do Cronenberg?"
+   ],
+   "setup": "os Jogos Olímpicos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108423",
+   "punchlines": [
+    "na verdade é um robô",
+    "só cenas de burocracia do governo",
+    "acaba sendo um babaca",
+    "segundo meu tio, não tem alma e não consegue fazer arte como as pessoas"
+   ],
+   "setup": "um elefante que pinta",
+   "type": "GOOD"
+  },
+  {
+   "id": "108424",
+   "punchlines": [
+    "no seu kart",
+    "e a pessoa ganhou um trilhão de reais",
+    "enquanto você distribui amostras grátis",
+    "e você parece um pedaço de bacon murcho"
+   ],
+   "setup": "esbarrar com alguém da escola",
+   "type": "GOOD"
+  },
+  {
+   "id": "108426",
+   "punchlines": [
+    "que um cara escondeu no intestino",
+    "é um relógio de sol",
+    "é inteirinho feito de algum metal tóxico",
+    "que pertenceu ao Robespierre"
+   ],
+   "setup": "herdar um relógio antigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108427",
+   "punchlines": [
+    "e você responder \"pra você também\"",
+    "mas era pra pessoa atrás de você",
+    "mas foi totalmente sarcástico"
+   ],
+   "setup": "alguém te dar \"parabéns\"",
+   "type": "GOOD"
+  },
+  {
+   "id": "108428",
+   "punchlines": [
+    "é como eu chamo um copo de xixi",
+    "que você atravessa seis fronteiras pra conseguir",
+    "pra uma condição conhecida como \"Glúteo Facial\"",
+    "é o que tem pro jantar!"
+   ],
+   "setup": "remédio bom e barato",
+   "type": "GOOD"
+  },
+  {
+   "id": "108506",
+   "punchlines": [
+    "perder sua casa",
+    "se seu cavalo perder, agora ele é seu",
+    "apostar tudo no cavalo de uma perna só",
+    "desculpa, quis dizer caça-níquel",
+    "não é uma corrida, você só está no meio do campo apostando neles"
+   ],
+   "setup": "apostar nos cavalinhos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108507",
+   "punchlines": [
+    "com o formato do bebê, sabe-se lá por quê",
+    "acertar a canela do papai",
+    "cheia de gafanhotos",
+    "mas aí libera o demônio interior"
+   ],
+   "setup": "bater numa piñata",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108508",
+   "punchlines": [
+    "chutar \"Q\" toda vez",
+    "levar vaia da assistente de palco",
+    "ficar nervoso e vomitar na roleta",
+    "ah não, você esqueceu completamente como se lê!!!!"
+   ],
+   "setup": "participar do Roda a Roda",
+   "type": "GOOD"
+  },
+  {
+   "id": "108528",
+   "punchlines": [
+    "meio decepcionante",
+    "alguém encheu de pneus",
+    "você deixa cair todas as suas coisas lá embaixo",
+    "é só um gigante no deserto de boca aberta"
+   ],
+   "setup": "visitar o Grand Canyon",
+   "type": "GOOD"
+  },
+  {
+   "id": "108530",
+   "punchlines": [
+    "roubando a de outra pessoa",
+    "porque você destruiu seus inimigos",
+    "porque seu esqueleto não te assombra mais",
+    "mas agora que você está mais confiante, virou um baita babaca"
+   ],
+   "setup": "ficar à vontade na própria pele",
+   "type": "GOOD"
+  },
+  {
+   "id": "108539",
+   "punchlines": [
+    "em que todos concordam que a criança é meio fraquinha",
+    "você descobre que todo mundo chama seu filho de \"Carpete\"",
+    "seu filho de algum jeito tirou nota \"G\" em ciências",
+    "em que as notas são explicadas por dança interpretativa"
+   ],
+   "setup": "uma reunião de pais e professores",
+   "type": "GOOD"
+  },
+  {
+   "id": "108540",
+   "punchlines": [
+    "era o Dia do Ovo Cru na cantina",
+    "a mãe de alguém mandou ouriço-do-mar na lancheira",
+    "você é o único zelador de plantão hoje",
+    "...com a economia do jeito que está??"
+   ],
+   "setup": "uma guerra de comida",
+   "type": "GOOD"
+  },
+  {
+   "id": "108551",
+   "punchlines": [
+    "de pés mais feios",
+    "e depois derreter pra pegar o ouro",
+    "por um roteiro escrito pelo ChatGPT",
+    "você chorou demais no discurso e agora virou meme"
+   ],
+   "setup": "ganhar o Oscar",
+   "type": "GOOD"
+  },
+  {
+   "id": "108578",
+   "punchlines": [
+    "preso no deserto, sabe-se lá por quê",
+    "com os ratos",
+    "é o dia 344 perdido no mar",
+    "o iate é feito de guano de morcego"
+   ],
+   "setup": "um dia maravilhoso no seu iate",
+   "type": "GOOD"
+  },
+  {
+   "id": "108579",
+   "punchlines": [
+    "substituindo seu xampu",
+    "no seu fiofó",
+    "e as abelhas estão putas",
+    "que leva o urso faminto direto pro seu acampamento"
+   ],
+   "setup": "um fio doce de mel",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108580",
+   "punchlines": [
+    "com seus amigos imaginários",
+    "todo mundo é vegano",
+    "é abril",
+    "alguém puxa assunto de política na hora"
+   ],
+   "setup": "uma ceia de fim de ano com os amigos",
+   "starterContent": false,
+   "type": "GOOD"
+  },
+  {
+   "id": "108590",
+   "punchlines": [
+    "uma matilha de hienas famintas",
+    "você não lembra se cachorro precisa comer ou não",
+    "a gaiola da tarântula está vazia",
+    "a coleção de bonecas sinistras do seu amigo"
+   ],
+   "setup": "um dia cuidando do bicho de alguém",
+   "type": "GOOD"
+  },
+  {
+   "id": "108591",
+   "punchlines": [
+    "numa ilha deserta",
+    "5 minutos antes da maré alta",
+    "os caranguejos tomam conta e fundam uma sociedade feudal de caranguejos",
+    "na caixa de areia do meu gato"
+   ],
+   "setup": "fazer um castelo de areia",
+   "type": "GOOD"
+  },
+  {
+   "id": "108594",
+   "punchlines": [
+    "sem sinalização clara",
+    "os lobos se odeiam",
+    "de 1,5 m x 1,5 m",
+    "bem do lado do refúgio dos porquinhos"
+   ],
+   "setup": "um santuário de lobos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108595",
+   "punchlines": [
+    "com 360 datas bloqueadas",
+    "pro Flamengo",
+    "pro Parque Tetanolândia",
+    "mas você sempre senta do lado do Murray Lamaceiro"
+   ],
+   "setup": "passaportes de temporada",
+   "type": "GOOD"
+  },
+  {
+   "id": "108608",
+   "punchlines": [
+    "de um parente morto há muito tempo",
+    "do diretor do seu colégio",
+    "de um robô tentando te dar golpe",
+    "que te leva a um negócio lucrativo: contrabando de animais!"
+   ],
+   "setup": "um pedido de amizade",
+   "type": "GOOD"
+  },
+  {
+   "id": "108609",
+   "punchlines": [
+    "usando só minhocas como ingrediente",
+    "onde você põe fogo no Jacquin sem querer",
+    "seu suflê está vivo e comendo os outros participantes"
+   ],
+   "setup": "um reality de culinária",
+   "type": "GOOD"
+  },
+  {
+   "id": "108621",
+   "punchlines": [
+    "nos seus bolsos",
+    "que você recebe como pagamento",
+    "no lugar da neve",
+    "enchendo sua casa vindo sabe Deus de onde"
+   ],
+   "setup": "parmesão ralado na hora",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108623",
+   "punchlines": [
+    "nada de frango de padaria!!!",
+    "você é um frango vivo sendo assado no espeto",
+    "no dia de andar devagar",
+    "mas agora você precisa achar lugar pra 50 mil rolos de papel higiênico"
+   ],
+   "setup": "uma ida ao Atacadão",
+   "starterContent": false,
+   "type": "GOOD"
+  },
+  {
+   "id": "108624",
+   "punchlines": [
+    "com orçamento de 40 reais",
+    "destruído numa perseguição de filme de espionagem",
+    "pra abrir o festival da agorafobia",
+    "é a Parada do Orgulho dos Amantes de Lixo"
+   ],
+   "setup": "um desfile festivo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108627",
+   "punchlines": [
+    "joanetes, membros e unhas do pé",
+    "o pão é feito de esgoto e alga",
+    "voando do seu prato pra boca do Orson Welles",
+    "batido numa vitamina"
+   ],
+   "setup": "um X-bacon",
+   "type": "GOOD"
+  },
+  {
+   "id": "108631",
+   "punchlines": [
+    "e solta palavrão que nem cozinheiro de chapa",
+    "regulando a batedeira na velocidade \"Matar\"",
+    "esta omelete está cheia de parafusos e microchips",
+    "desculpa, faz você DE café da manhã",
+    "mas agora você precisa arrumar outro gato, de novo"
+   ],
+   "setup": "um robô que faz seu café da manhã",
+   "type": "GOOD"
+  },
+  {
+   "id": "108632",
+   "punchlines": [
+    "cosplay que é só tinta verde e sua roupa de sempre",
+    "finalmente surta e esgana o Burro",
+    "Parte 10"
+   ],
+   "setup": "Shrek",
+   "type": "GOOD"
+  },
+  {
+   "id": "108637",
+   "punchlines": [
+    "era falso",
+    "os alienígenas de lá são uns babacas",
+    "aquilo não é uma lua! É uma Estrela da Morte",
+    "infelizmente é tudo queijo Limburger",
+    "e o Neil Armstrong de verdade ainda está lá"
+   ],
+   "setup": "pousar na Lua",
+   "type": "GOOD"
+  },
+  {
+   "id": "108638",
+   "punchlines": [
+    "mas é da padaria da esquina",
+    "e você pronuncia \"crôáçan\" e todo mundo te odeia",
+    "jogado na boca de um hipopótamo",
+    "enfiado no fundo do seu sapato"
+   ],
+   "setup": "um croissant parisiense",
+   "type": "GOOD"
+  },
+  {
+   "id": "108640",
+   "punchlines": [
+    "escrita pelo Latino",
+    "você está de macacão jeans",
+    "a situação do estacionamento é uma zona",
+    "mas você fica preso atrás da Madame Cabelão"
+   ],
+   "setup": "uma noite na ópera",
+   "type": "GOOD"
+  },
+  {
+   "id": "108641",
+   "punchlines": [
+    "sem traje espacial",
+    "mas o mundo explodiu e agora você está preso",
+    "depois de 40 anos de treino, então agora você precisa aprender outro passo"
+   ],
+   "setup": "acertar o moonwalk",
+   "type": "GOOD"
+  },
+  {
+   "id": "108643",
+   "punchlines": [
+    "chovendo o tempo todo",
+    "ah não, mas você não tem dinheiro",
+    "sua mochila é um saco de lixo",
+    "você só come no McDonald's",
+    "com seu amigo mais irritante, o Dante Pepinocantor"
+   ],
+   "setup": "mochilão pela Europa",
+   "type": "GOOD"
+  },
+  {
+   "id": "108645",
+   "punchlines": [
+    "mas ele empina e você quebra os dois fêmures",
+    "você foi a pessoa que quebrou as costas do cavalinho",
+    "porque você vai pra cadeia de vaqueiro",
+    "mas você tem quase certeza que o cavalinho está revirando os olhos pra você"
+   ],
+   "setup": "a chance de andar de cavalinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "108669",
+   "punchlines": [
+    "te passando uma tarefa horrível",
+    "pedindo pra você fazer hora extra",
+    "comeu todos os lanches da copa",
+    "te deu o apelido carinhoso de \"Fedô\""
+   ],
+   "setup": "seu crush do trabalho",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108670",
+   "punchlines": [
+    "durante a semana do \"proibido apostar\"",
+    "pra ir numa convenção de contabilidade",
+    "sediando as Olimpíadas de Inverno"
+   ],
+   "setup": "Las Vegas",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108671",
+   "punchlines": [
+    "mas o Bret continua derrubando seu chapéu fedora com um peteleco",
+    "com a gravação \"quebra fácil\"",
+    "mas você cortou sem querer todos os dedinhos do pé",
+    "mas reprovado em álgebra no sétimo ano"
+   ],
+   "setup": "dominar a katana",
+   "type": "GOOD"
+  },
+  {
+   "id": "108672",
+   "punchlines": [
+    "desculpa, quis dizer um OLHO ROXO",
+    "em que você derramou molho",
+    "que ficou branca num acidente na lavanderia"
+   ],
+   "setup": "ganhar faixa preta no caratê",
+   "type": "GOOD"
+  },
+  {
+   "id": "108673",
+   "punchlines": [
+    "pra testar os limites da síndrome do intestino irritável",
+    "pra encerrar um encontro mais cedo",
+    "de uma sorveteria"
+   ],
+   "setup": "comida tailandesa que você pediu extra-apimentada",
+   "type": "GOOD"
+  },
+  {
+   "id": "108674",
+   "punchlines": [
+    "porque vocês dois não têm outra opção",
+    "pela décima segunda vez",
+    "pra ver um documentário deprimente",
+    "e a pessoa diz não, e agora toda interação com ela é esquisita"
+   ],
+   "setup": "chamar um amigo de longa data pra sair",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108677",
+   "punchlines": [
+    "mas o hotel te multa pelas migalhas",
+    "entregue atrasado e no quarto errado",
+    "e derramar tudo na cama",
+    "neste país, \"serviço de quarto\" significa \"destrua meu quarto pfv\""
+   ],
+   "setup": "pedir um monte de serviço de quarto",
+   "type": "GOOD"
+  },
+  {
+   "id": "108678",
+   "punchlines": [
+    "\"todas as entradas pelo dobro do preço\"",
+    "com todos os seus ex",
+    "com os colegas de trabalho mais chatos",
+    "seguido do \"mês triste\""
+   ],
+   "setup": "happy hour",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108681",
+   "punchlines": [
+    "enquanto você segura sua bigorna",
+    "de três metros e meio de altura",
+    "mas seu paraquedas diz \"medroso\""
+   ],
+   "setup": "saltar de paraquedas",
+   "type": "GOOD"
+  },
+  {
+   "id": "108682",
+   "punchlines": [
+    "com seus amigos insuportáveis do teatro musical",
+    "pra fazer sua imitação da Yoko Ono",
+    "zero drinks"
+   ],
+   "setup": "pegar o microfone do karaokê",
+   "type": "GOOD"
+  },
+  {
+   "id": "108685",
+   "punchlines": [
+    "nas Montanhas dos Monstros Comedores de Carne",
+    "como local do chá de bebê",
+    "sem lanterna"
+   ],
+   "setup": "explorar uma caverna",
+   "type": "GOOD"
+  },
+  {
+   "id": "108686",
+   "punchlines": [
+    "cujo cadeado de 4 dígitos ninguém lembra a senha",
+    "sem valor, mesmo com a inflação",
+    "que são só pares de sapatos dos anos 70"
+   ],
+   "setup": "desenterrar uma cápsula do tempo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108696",
+   "punchlines": [
+    "demolido fácil por um trator",
+    "dedicado a um homem que fez coisas horríveis",
+    "com estacionamento a 25 reais, sem desconto",
+    "conhecido como o Falo de Cabrobó"
+   ],
+   "setup": "um marco histórico da cidade",
+   "type": "GOOD"
+  },
+  {
+   "id": "108822",
+   "punchlines": [
+    ": o parça, pra você poder pegar o rim dele",
+    "por acidente",
+    "quando o mestre de kung fu arranca seu coração",
+    "mas é só um daqueles pianos de tubos"
+   ],
+   "setup": "virar doador de órgãos",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108823",
+   "punchlines": [
+    "com hambúrguer de 25 reais, sem batata frita",
+    "que te faz soltar cocô artesanal de hambúrguer",
+    "a garçonete é grossa",
+    "os hambúrgueres são feitos de pepino e tofu"
+   ],
+   "setup": "uma hamburgueria artesanal",
+   "type": "GOOD"
+  },
+  {
+   "id": "108825",
+   "punchlines": [
+    "espaguete pra todo lado, enroscando nas rodas",
+    "todos os italianos estão bravos com seu estereótipo",
+    "mas sua lambreta é feita de palitinhos de pão"
+   ],
+   "setup": "andar de lambreta pela Itália",
+   "type": "GOOD"
+  },
+  {
+   "id": "108847",
+   "punchlines": [
+    "reencenando a destruição de Pompeia",
+    "mas ele quer muito ser ator de teatro musical",
+    "eles levam muito a sério"
+   ],
+   "setup": "um ator de reencenação histórica",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108907",
+   "punchlines": [
+    "nos dentes",
+    "na sua caneca de chope",
+    "e arrancar ela da mão do jogador e agora você é odiado pela torcida inteira",
+    "eca, é uma bola de beisebol esculpida num tijolo de apresuntado"
+   ],
+   "setup": "pegar uma bola rebatida",
+   "starterContent": false,
+   "type": "GOOD"
+  },
+  {
+   "id": "108908",
+   "punchlines": [
+    "pro frigorífico",
+    "pra uma montagem de \"O Rei Leão\" do ensino fundamental",
+    "você descobre que seu artista favorito dubla"
+   ],
+   "setup": "passes de camarim",
+   "type": "GOOD"
+  },
+  {
+   "id": "108911",
+   "punchlines": [
+    "sobre águas infestadas de piranhas",
+    "direto num furacão categoria 5",
+    "perder o maiô na hora"
+   ],
+   "setup": "esquiar na água",
+   "type": "GOOD"
+  },
+  {
+   "id": "108919",
+   "punchlines": [
+    "de algum jeito dentro do seu pâncreas",
+    "acompanhado do fantasma de um tiranossauro",
+    "ops, engoli",
+    "mas você doa antes de ganhar qualquer dinheiro com ele"
+   ],
+   "setup": "você encontra um fóssil de tiranossauro",
+   "type": "GOOD"
+  },
+  {
+   "id": "108942",
+   "punchlines": [
+    "são leões famintos",
+    "este doce está coberto de pelo de gato",
+    "seu garçom claramente é alérgico a gato"
+   ],
+   "setup": "um café de gatos",
+   "type": "GOOD"
+  },
+  {
+   "id": "108943",
+   "punchlines": [
+    "depois de ver um documentário sobre como se faz linguiça",
+    "disparado pelo seu esôfago com um canhão",
+    "deixado no sol por 72 horas"
+   ],
+   "setup": "um cachorro-quente completo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108944",
+   "punchlines": [
+    "ops, sua comemoração da vitória agora é meme",
+    "em que você precisa soletrar tudo com voz de bebê",
+    "contra crianças do jardim de infância"
+   ],
+   "setup": "ganhar o Soletrando",
+   "type": "GOOD"
+  },
+  {
+   "id": "108945",
+   "punchlines": [
+    "numa chuva de granizo",
+    "uma frota de gaviões leva suas roupas embora",
+    "e uma enguia morde sua bunda"
+   ],
+   "setup": "nadar pelado",
+   "starterContent": false,
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108946",
+   "punchlines": [
+    "apresentado por todos os seus ex",
+    "que é só propaganda de colchão",
+    "é o Flow Podcast"
+   ],
+   "setup": "um podcast popular",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": false,
+   "id": "108965",
+   "punchlines": [
+    "estrelado por uma turma do terceiro ano aprendendo flauta doce",
+    "quatro atos, cada um com seu intervalo",
+    "carregando......."
+   ],
+   "setup": "o show do intervalo",
+   "type": "GOOD"
+  },
+  {
+   "id": "108966",
+   "punchlines": [
+    "que deixa a pele velha pra todo lado",
+    "que brinca de \"morder a mão\"",
+    "que sibila pra todas as suas piadas"
+   ],
+   "setup": "uma cobra de estimação brincalhona",
+   "type": "GOOD"
+  },
+  {
+   "id": "108968",
+   "punchlines": [
+    "que ironicamente pegou fogo",
+    "que te encharca de colônia masculina",
+    "você só pode ir com pessoas que te deram um pé na bunda"
+   ],
+   "setup": "um brinquedo aquático enorme e cheio de respingos",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108970",
+   "punchlines": [
+    "só com prêmios de suplemento de fibra",
+    "mas os bichos de pelúcia parecem tristes",
+    "que você empurrou crianças pra alcançar",
+    "mas todos os prêmios são tijolos de apresuntado"
+   ],
+   "setup": "o balcão de prêmios do fliperama",
+   "type": "GOOD"
+  },
+  {
+   "id": "108973",
+   "punchlines": [
+    "dando na sua cara",
+    "com a gravação \"perigosamente sem habilidade\"",
+    "que sua mãe te deixou de castigo por comprar",
+    "escondido na sua bagagem de mão e você está no raio-X do aeroporto"
+   ],
+   "setup": "um nunchaku novinho",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108975",
+   "punchlines": [
+    "contra uns trapaceiros profissionais de bingo",
+    "mas você nunca aprendeu a contar acima de seis",
+    "mas você gritou \"bigno!\" sem querer"
+   ],
+   "setup": "jogar bingo na quermesse",
+   "type": "GOOD"
+  },
+  {
+   "id": "108978",
+   "punchlines": [
+    "mas agora sua casa é uma batata",
+    "mas o \"faça\" é de \"faça em pedaços\"",
+    "mas você esqueceu que sua casa precisa de privadas",
+    "seu bunker nuclear é um lixo"
+   ],
+   "setup": "reforma faça-você-mesmo em casa",
+   "type": "GOOD"
+  },
+  {
+   "id": "108985",
+   "punchlines": [
+    "eles só têm porcos-espinhos",
+    "os \"animais\" são todos velhos fantasiados de cavalo",
+    "as ovelhas gemem quando você faz carinho",
+    "todos os animais têm marcas de mão de ketchup"
+   ],
+   "setup": "uma fazendinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "108986",
+   "punchlines": [
+    "que capota quando você está no banheiro",
+    "todo mundo fica enjoado",
+    "o motorista também está buscando as crianças pra escola",
+    "as únicas bebidas são água com gás sem gás"
+   ],
+   "setup": "um ônibus de festa",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108991",
+   "punchlines": [
+    "alguém encheu o travesseiro de Lego",
+    "até a morte",
+    "que vira uma guerra de travesseiros de atrito que dura 5 anos"
+   ],
+   "setup": "guerra de travesseiros na festa do pijama",
+   "type": "GOOD"
+  },
+  {
+   "id": "108992",
+   "punchlines": [
+    "você está indo com seu colega de trabalho menos favorito",
+    "girando a Mach 3",
+    "soltando da base e rolando pro mar"
+   ],
+   "setup": "uma roda-gigante",
+   "type": "GOOD"
+  },
+  {
+   "id": "109002",
+   "punchlines": [
+    "pro golpe em que você caiu",
+    "mas você perdeu o cheque gigante",
+    "pra fazer um curta sobre bonequinhos de porquinho",
+    "pro programa \"acabe com as abelhas assassinas\" da sua escola"
+   ],
+   "setup": "bater a meta da vaquinha",
+   "type": "GOOD"
+  },
+  {
+   "id": "109003",
+   "punchlines": [
+    "então você nunca vai ganhar desconto de idoso",
+    "o nome de uma loja de água alcalina",
+    "que está coberta de alga tóxica"
+   ],
+   "setup": "encontrar a Fonte da Juventude",
+   "type": "GOOD"
+  },
+  {
+   "id": "109004",
+   "punchlines": [
+    "pra um",
+    "e SEM VULCÃO DE CEBOLA!!",
+    "com o chef substituto",
+    "o chef desmaia em cima da chapa",
+    "tudo tem gosto de salmonela"
+   ],
+   "setup": "um jantar com show de teppanyaki",
+   "type": "GOOD"
+  },
+  {
+   "id": "109006",
+   "punchlines": [
+    "mas você só sabe fazer \"minhoca\"",
+    "mas você descobre que é alérgico a látex",
+    "mais do que só o trabalho dele, tá?",
+    "ah não, lá vai a sétima criança saindo voando"
+   ],
+   "setup": "um emprego de artista de balões",
+   "type": "GOOD"
+  },
+  {
+   "id": "109008",
+   "punchlines": [
+    "bom, simpáticos uns com os outros pelo menos",
+    "ih, eles são canibais",
+    "que querem que você fique... pra sempre...",
+    "eles estão tentando roubar seus cheques de viagem"
+   ],
+   "setup": "conhecer moradores simpáticos",
+   "type": "GOOD"
+  },
+  {
+   "id": "109009",
+   "punchlines": [
+    "recheado de contrabando de presídio",
+    "jogado fora por causa de uma infestação de percevejos",
+    "que o cachorro achava que era dele"
+   ],
+   "setup": "um coelhinho de pelúcia macio",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "id": "109014",
+   "punchlines": [
+    "a maior bola de cabelo do mundo",
+    "a placa mais feia da BR-116",
+    "sem estacionamento"
+   ],
+   "setup": "parar numa atração de beira de estrada",
+   "type": "GOOD"
+  },
+  {
+   "id": "109019",
+   "punchlines": [
+    "fácil de identificar nas câmeras de segurança",
+    "até o gato fazer xixi nela",
+    "mas cheirando tanto a mofo"
+   ],
+   "setup": "uma jaqueta de inverno resistente",
+   "type": "GOOD"
+  },
+  {
+   "id": "109020",
+   "punchlines": [
+    "com fundo amarelo neon",
+    "eita... a tampa da lente estava no lugar",
+    "usado pra te chantagear daqui a 15 anos"
+   ],
+   "setup": "um retrato formal",
+   "type": "GOOD"
+  },
+  {
+   "id": "109213",
+   "punchlines": [
+    "que sussurra coisas sinistras à noite",
+    "que vive pedindo dinheiro",
+    "virou um influenciador insuportável"
+   ],
+   "setup": "seu bicho de pelúcia de infância",
+   "type": "GOOD"
+  },
+  {
+   "id": "109214",
+   "punchlines": [
+    "com vista pra um lago de fogo",
+    "famoso pelas queimaduras de corda",
+    "em que você fica entalado a festa inteira"
+   ],
+   "setup": "um balanço de pneu",
+   "type": "GOOD"
+  },
+  {
+   "id": "109215",
+   "punchlines": [
+    "que não te pagaram o aluguel do barco",
+    "que não tomam banho há uma semana",
+    "e cada um quer te vender um seguro"
+   ],
+   "setup": "um barco cheio de amigos",
+   "type": "GOOD"
+  },
+  {
+   "id": "109216",
+   "punchlines": [
+    "mas toda antiguidade é amaldiçoada",
+    "você derruba vários vasos",
+    "mas você de algum jeito pechincha o preço pra cima",
+    "e você é um touro"
+   ],
+   "setup": "um antiquário",
+   "type": "GOOD"
+  },
+  {
+   "id": "109217",
+   "punchlines": [
+    "mas a bebida é enxaguante bucal",
+    "mas é só seu ex num disfarce gato",
+    "mas só pra ganhar pontos no cartão de crédito"
+   ],
+   "setup": "um desconhecido atraente te pagar uma bebida",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "id": "109218",
+   "punchlines": [
+    "na cara da sua avó",
+    "contra crianças de 5 anos",
+    "mas você nunca mais faz nada que importa",
+    "no Metaverso"
+   ],
+   "setup": "rebater um home run",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "109219",
+   "punchlines": [
+    "que você comemora com uma dança interpretativa surreal",
+    "pro time errado",
+    "mas a bola virou um bando de pássaros"
+   ],
+   "setup": "fazer um gol de placa",
+   "type": "GOOD"
+  },
+  {
+   "id": "109220",
+   "punchlines": [
+    "por fazer coisas indizíveis",
+    "pra vender suas pernas",
+    "investir numa multipropriedade"
+   ],
+   "setup": "um cheque de 1 milhão de reais",
+   "type": "GOOD"
+  },
+  {
+   "id": "109225",
+   "punchlines": [
+    "da Faculdade de Palhaços",
+    "os vivas na verdade são gritos",
+    "eles nunca acharam que você ia conseguir"
+   ],
+   "setup": "sua família torcendo por você na formatura",
+   "type": "GOOD"
+  },
+  {
+   "id": "109226",
+   "punchlines": [
+    "e ter que pagar os impostos",
+    "é uma Cybertruck",
+    "um estoque vitalício de mortadela"
+   ],
+   "setup": "ganhar o grande prêmio de um programa de auditório",
+   "type": "GOOD"
+  },
+  {
+   "id": "109228",
+   "punchlines": [
+    "passando por cima do seu tronco",
+    "pro seu carro tunado estilo Mad Max",
+    "feitos de cabelo humano"
+   ],
+   "setup": "pneus novinhos",
+   "type": "GOOD"
+  },
+  {
+   "id": "109230",
+   "punchlines": [
+    "com um forno robô que te odeia",
+    "mas a geladeira é feia",
+    "mas você continua sem saber cozinhar",
+    "com uma lixeira específica pra sua pele descascando"
+   ],
+   "setup": "uma cozinha totalmente moderna",
+   "type": "GOOD"
+  },
+  {
+   "id": "109231",
+   "punchlines": [
+    "e agora você pode poluir o rio!",
+    "você ganha um real",
+    "inocente da acusação de ser um bobão"
+   ],
+   "setup": "ganhar seu processo na justiça",
+   "type": "GOOD"
+  },
+  {
+   "id": "109232",
+   "punchlines": [
+    "sanduíche",
+    "mas o pote de ouro dele está cheio de jornal velho",
+    "mas eles são de tamanho normal"
+   ],
+   "setup": "um leprechaun",
+   "type": "GOOD"
+  },
+  {
+   "id": "109233",
+   "punchlines": [
+    "ensopado",
+    "rastejando dentro do seu corpo, embaixo da pele",
+    "cujo poder são peidos",
+    "é um Burritle"
+   ],
+   "setup": "um Pokémon",
+   "type": "GOOD"
+  },
+  {
+   "id": "109234",
+   "punchlines": [
+    "mas você esqueceu os banheiros",
+    "com palha",
+    "você prende seu gato dentro do drywall"
+   ],
+   "setup": "reformar uma casa velha",
+   "type": "GOOD"
+  },
+  {
+   "id": "109235",
+   "punchlines": [
+    "depois que você se aposenta",
+    "mas seu negócio é máscara de gás pra cachorro",
+    "e agora você nunca vai realizar seu sonho DE VERDADE"
+   ],
+   "setup": "seu negócio decolar",
+   "type": "GOOD"
+  },
+  {
+   "id": "109236",
+   "punchlines": [
+    "bem antes de o asteroide cair",
+    "mas a pessoa é um frango de padaria",
+    "no casamento dela"
+   ],
+   "setup": "finalmente conhecer sua alma gêmea",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "109238",
+   "punchlines": [
+    "do seu cachorro, que está todo estressado",
+    "da sua mãe dizendo \"me liga\"",
+    "é a loja dos babacas"
+   ],
+   "setup": "uma mensagem surpresa",
+   "type": "GOOD"
+  },
+  {
+   "id": "109239",
+   "punchlines": [
+    "de mortadela e queijo cremoso de bisnaga",
+    "no consultório médico",
+    "arremessada pela janela de um carro",
+    "xampu perfumado",
+    "passada na sua cabeça nesta briga de bar"
+   ],
+   "setup": "uma tábua de frios",
+   "type": "GOOD"
+  },
+  {
+   "id": "109243",
+   "punchlines": [
+    "de posto de gasolina",
+    "servido no corpo nu de um gato sem pelo",
+    "batata chips sabor",
+    "colônia"
+   ],
+   "setup": "sushi",
+   "type": "GOOD"
+  },
+  {
+   "id": "109244",
+   "punchlines": [
+    "mas você leva salpicão com uva-passa",
+    "ah não, espera, era pra outra pessoa",
+    "mas você leva seu hipopótamo de apoio emocional, o Elliot.",
+    "mas você precisa responder um questionário de 25 páginas antes"
+   ],
+   "setup": "você foi convidado pro churrasco",
+   "type": "GOOD"
+  },
+  {
+   "id": "109246",
+   "punchlines": [
+    "literalmente, um dragão literal dentro de uma masmorra literal",
+    "mas você é chato e nada criativo",
+    "e é isso, essa é a sua vida",
+    "mas a sala onde vocês jogam tem níveis perigosos de cecê"
+   ],
+   "setup": "Dungeons & Dragons",
+   "type": "GOOD"
+  },
+  {
+   "id": "109247",
+   "punchlines": [
+    "é um Android",
+    "lotado de spyware",
+    "brincadeira, é um tijolo",
+    "finalmente alcança a tomada!"
+   ],
+   "setup": "um celular novinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "109249",
+   "punchlines": [
+    "mas nenhuma bússola moral pra fazer a coisa certa",
+    "poderes baseados em flatulência",
+    "só quando ninguém está olhando"
+   ],
+   "setup": "descobrir que você tem superpoderes",
+   "type": "GOOD"
+  },
+  {
+   "id": "109251",
+   "punchlines": [
+    "é Sr. Bosta",
+    "mas é só seu nome dito com voz esganiçada",
+    "e você não consegue impedir"
+   ],
+   "setup": "os colegas de trabalho te darem um apelido",
+   "type": "GOOD"
+  },
+  {
+   "id": "109252",
+   "punchlines": [
+    "porque você pede a pior bebida do mundo",
+    "porque você bateu o carro na cafeteria deles semana passada",
+    "porque seu rosto é \"único\"",
+    "e ele cospe no seu café"
+   ],
+   "setup": "o barista lembra de você",
+   "type": "GOOD"
+  },
+  {
+   "id": "109253",
+   "punchlines": [
+    "que significa Kanguru-pop",
+    "mas os integrantes da banda têm zero personalidade",
+    "agora é ilegal",
+    "mas os fãs são meio malucos"
+   ],
+   "setup": "K-pop",
+   "type": "GOOD"
+  },
+  {
+   "id": "109274",
+   "punchlines": [
+    "na capela do aeroporto de Guarulhos",
+    "comandado pelo Nicolas Cage",
+    "onde você precisa ficar sozinho com seus próprios pensamentos"
+   ],
+   "setup": "um retiro de meditação",
+   "type": "GOOD"
+  },
+  {
+   "id": "109279",
+   "punchlines": [
+    "visto no Omegle",
+    "do Reino do Hambúrguer",
+    "dando match furiosamente no Tinder"
+   ],
+   "setup": "o Príncipe Encantado",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "109280",
+   "punchlines": [
+    "correndo na sua direção",
+    "que zoa sem dó quem passa",
+    "mostrando tudo",
+    "com um sorrisão sinistro no rosto"
+   ],
+   "setup": "um anão de jardim",
+   "type": "GOOD"
+  },
+  {
+   "id": "109281",
+   "punchlines": [
+    "lubrificado com gordura de bacon",
+    "e você está jogando boliche humano",
+    "direto numa rodovia federal",
+    "pra dentro de um vulcão ativo, opa"
+   ],
+   "setup": "um escorregador de lona com sabão",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "109284",
+   "punchlines": [
+    "apresentando o quarto irmão amaldiçoado deles",
+    "demolindo sua cozinha enquanto você dorme",
+    "fazendo mitose e virando os Quadrigêmeos à Obra"
+   ],
+   "setup": "os Irmãos à Obra",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "109290",
+   "punchlines": [
+    "com uma passarela de 15 centímetros",
+    "o tema é \"Lixo\"",
+    "e nenhuma modelo levou um tombo hilário :(",
+    "todo mundo está vestindo roupa de manteiga"
+   ],
+   "setup": "um desfile de moda",
+   "type": "GOOD"
+  },
+  {
+   "id": "109292",
+   "punchlines": [
+    "a nunca cortar o cabelo",
+    "a tentar imitar em casa acrobacias perigosas feitas por profissionais",
+    "a correr atrás dos sonhos idiotas dela"
+   ],
+   "setup": "inspirar alguém",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "109334",
+   "punchlines": [
+    "cheio de Karens",
+    "encharcado de queijo cremoso de bisnaga",
+    "o vinho tem gosto de água salgada"
+   ],
+   "setup": "o Vale dos Vinhedos",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "109337",
+   "punchlines": [
+    "é, eles são ok",
+    "isso mal é um jogo",
+    "a Jackbox Games me fez perceber que meus amigos são nojentos"
+   ],
+   "setup": "jogar videogame com os melhores amigos",
+   "type": "GOOD"
+  },
+  {
+   "id": "109345",
+   "punchlines": [
+    "ai, meu Deus, agora essa música grudou na minha cabeça",
+    "chuva pesada em forma de pedra",
+    "queima!",
+    "isso não é chuva, é saliva, eles estão cuspindo na gente!"
+   ],
+   "setup": "sentir a chuva na pele",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "109352",
+   "punchlines": [
+    "mas é só um bolo assado comum num funil",
+    "coberto de sal no lugar do açúcar",
+    "mas sem prato, então você tem que carregar a massa quente e oleosa com as mãos"
+   ],
+   "setup": "churros",
+   "type": "GOOD"
+  },
+  {
+   "id": "109353",
+   "punchlines": [
+    "Ratópolis",
+    "coberto de uma película gordurosa",
+    "em estilo caldo de osso"
+   ],
+   "setup": "Nova York",
+   "type": "GOOD"
+  },
+  {
+   "id": "109354",
+   "punchlines": [
+    "na piscina",
+    "saindo pelo meu nariz",
+    "no meu café no lugar do leite"
+   ],
+   "setup": "molho rosé",
+   "type": "GOOD"
+  },
+  {
+   "id": "109416",
+   "punchlines": [
+    "vestido com um smokingzinho",
+    "comido escondido no banheiro",
+    "feito principalmente de microplástico"
+   ],
+   "setup": "um frango de padaria",
+   "type": "GOOD"
+  },
+  {
+   "id": "109710",
+   "punchlines": [
+    "ai, meu Deus, minha família e o trabalho da minha vida eram só uma simulação!?!",
+    "e a única coisa que dá pra fazer nele é o seu trabalho chato de sempre",
+    "num bebê"
+   ],
+   "setup": "um óculos de realidade virtual",
+   "type": "GOOD"
+  },
+  {
+   "id": "109711",
+   "punchlines": [
+    "só flocos de isopor",
+    "mas é um rato morto que seu gato trouxe",
+    "no Dia dos Namorados do Mal"
+   ],
+   "setup": "abrir presentes",
+   "type": "GOOD"
+  },
+  {
+   "id": "109712",
+   "punchlines": [
+    "largado a noite toda",
+    "saindo pelas suas narinas",
+    "destruiu o Coco Bambu"
+   ],
+   "setup": "camarão à vontade",
+   "type": "GOOD"
+  },
+  {
+   "id": "110103",
+   "punchlines": [
+    "tocando sem parar num alto-falante dentro da sua cabeça",
+    "é como seu tio chama os idosos",
+    "tecnicamente agora inclui Pearl Jam, foi mal",
+    "é tudo que tocam na formatura"
+   ],
+   "setup": "as antigas",
+   "type": "GOOD"
+  },
+  {
+   "id": "110108",
+   "punchlines": [
+    "pra fugir do desastre causado pelo homem que atingiu sua cidade",
+    "em que seu cabelo enrosca nas hélices",
+    "ah não, o piloto é o ALF!?"
+   ],
+   "setup": "um passeio de helicóptero",
+   "type": "GOOD"
+  },
+  {
+   "id": "110109",
+   "punchlines": [
+    "não, aquilo é o GODZILLA",
+    "aquilo é um submarino russo",
+    "as baleias pedem medida protetiva",
+    "na verdade são só 700 salmões do Alasca numa fantasia de baleia"
+   ],
+   "setup": "observar baleias",
+   "type": "GOOD"
+  },
+  {
+   "id": "110130",
+   "punchlines": [
+    "é o White Lotus",
+    "muitas aranhas venenosas enormes",
+    "as margaritas estão FERVENDO"
+   ],
+   "setup": "um resort tropical",
+   "type": "GOOD"
+  },
+  {
+   "id": "111261",
+   "punchlines": [
+    "o Brett já está chorando, meu Deus",
+    "muito levantar uns aos outros e jogar no chão",
+    "no clube de reencenação de homem das cavernas",
+    "os \"amigos\" são meus fantoches de meia"
+   ],
+   "setup": "sair com os amigos",
+   "type": "GOOD"
+  },
+  {
+   "id": "111313",
+   "punchlines": [
+    "com oito pernas lindas",
+    "mas é muito malvada por dentro",
+    "são só três modelos bem pequenas dentro de uma roupa de pele"
+   ],
+   "setup": "uma supermodelo",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "111330",
+   "punchlines": [
+    "mas a cabeça é de Tartaruga Ninja",
+    "eles acrescentam mais dezessete Cristos",
+    "e o Cristo canta a capella"
+   ],
+   "setup": "o Cristo Redentor",
+   "type": "GOOD"
+  },
+  {
+   "id": "106620",
+   "punchlines": [
+    "coberto de molho barbecue do Dr. Porco",
+    "que vai matar e matar de novo",
+    "não tem pernil suficiente pro Natal"
+   ],
+   "setup": "um miniporco",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "106657",
+   "punchlines": [
+    "que pretende te trair na primeira oportunidade",
+    "até Mordor",
+    "que fede a cecê e aspargo"
+   ],
+   "setup": "uma longa caminhada com um amigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "106678",
+   "punchlines": [
+    "num pote na sua cozinha",
+    "num rosto que já tem dezesseis olhos",
+    "no seu amor, que vai te largar por outra pessoa"
+   ],
+   "setup": "um par de olhos lindos",
+   "type": "GOOD"
+  },
+  {
+   "id": "106679",
+   "punchlines": [
+    "por uma jiboia",
+    "pelo manequim vivo que anda te perseguindo",
+    "mesmo você sabendo que é medíocre, no máximo"
+   ],
+   "setup": "ser chamado de ótimo de abraço",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "106694",
+   "punchlines": [
+    "por causa do Bud, o cão amigo, de novo",
+    "argh, mas agora você tem que ligar pro seu pai",
+    "pós-apocalipse"
+   ],
+   "setup": "seu time ganhar o Brasileirão",
+   "type": "GOOD"
+  },
+  {
+   "id": "106705",
+   "punchlines": [
+    "e você absorve o massagista no seu tecido",
+    "na mesa de jantar",
+    "que termina numa briga de tecidos profundos"
+   ],
+   "setup": "uma massagem de tecidos profundos",
+   "type": "GOOD"
+  },
+  {
+   "id": "106708",
+   "punchlines": [
+    "e nenhum deles sabe cantar",
+    "tipo, o som literal da música? isso é demais",
+    "ih, os vilões ganham"
+   ],
+   "setup": "A Noviça Rebelde",
+   "type": "GOOD"
+  },
+  {
+   "id": "106715",
+   "punchlines": [
+    "sobre suas compras recentes de coisas de anime",
+    "com a polícia",
+    "na frente da escola inteira"
+   ],
+   "setup": "uma conversa íntima",
+   "type": "GOOD"
+  },
+  {
+   "id": "106723",
+   "punchlines": [
+    "odeia seu namorado",
+    "é uma bola de vôlei",
+    "mas a pessoa não tem graça fora do Outback"
+   ],
+   "setup": "seu melhor amigo do trabalho",
+   "type": "GOOD"
+  },
+  {
+   "id": "106726",
+   "punchlines": [
+    "leiloando sua coleção de unhas do pé de celebridades",
+    "de caixas e mais caixas de lixo",
+    "feita pra Fundação Destrua o Pantanal"
+   ],
+   "setup": "uma doação beneficente gigante",
+   "type": "GOOD"
+  },
+  {
+   "id": "106733",
+   "punchlines": [
+    "mas é só interação com a plateia, só um cara falando com as pessoas numa sala escura",
+    "no seu quarto enquanto você tenta dormir",
+    "pra uma plateia de uma pessoa"
+   ],
+   "setup": "stand-up comedy",
+   "type": "GOOD"
+  },
+  {
+   "id": "106734",
+   "punchlines": [
+    "e esse pai era Átila, o Huno",
+    "contada depois que seus sequestradores explicaram a regra rígida de \"chega de trocadilho\".",
+    "mas seu pai não sabe direito o que é \"uma piada\""
+   ],
+   "setup": "uma piada de tiozão",
+   "type": "GOOD"
+  },
+  {
+   "id": "106971",
+   "punchlines": [
+    "sua refeição favorita é terra úmida e quente, porque você é uma minhoca",
+    "esse \"alguém\" é a Dona Benta Zumbi",
+    "tem muito cabelo nela"
+   ],
+   "setup": "alguém fazer sua comida favorita",
+   "type": "GOOD"
+  },
+  {
+   "id": "107387",
+   "punchlines": [
+    "na sarjeta",
+    "pra um dia de serviço comunitário determinado pela justiça",
+    "mas você estava dirigindo o ônibus escolar!!!"
+   ],
+   "setup": "acordar bem descansado",
+   "type": "GOOD"
+  },
+  {
+   "id": "107419",
+   "punchlines": [
+    "o camelo se apaixona por você",
+    "você pega a doença do camelo louco",
+    "o camelo começa a explicar cripto pra você como se você fosse burro"
+   ],
+   "setup": "andar de camelo no Saara",
+   "type": "GOOD"
+  },
+  {
+   "id": "107490",
+   "punchlines": [
+    "porque não acham o professor de verdade",
+    "agora você nunca vai aprender fração",
+    "apresentação obrigatória sobre refinanciamento imobiliário"
+   ],
+   "setup": "um dia de professor substituto",
+   "type": "GOOD"
+  },
+  {
+   "id": "107520",
+   "punchlines": [
+    "que cresce e vira um homem-urso",
+    "come 90 quilos de carne por dia",
+    "que não sai da sua cesta de piquenique"
+   ],
+   "setup": "um filhote de urso de estimação",
+   "type": "GOOD"
+  },
+  {
+   "id": "107533",
+   "punchlines": [
+    "mas você com certeza ainda está de ressaca",
+    "mas você estava tão zen que fez xixi na calça",
+    "e todo mundo em volta de algum jeito explodiu"
+   ],
+   "setup": "meditação guiada",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107542",
+   "punchlines": [
+    "e o líquido é cuspe gelado",
+    "o que faz os Gremlins se multiplicarem",
+    "mas a pressão da água é só um pinguinho"
+   ],
+   "setup": "um banho frio num dia quente",
+   "type": "GOOD"
+  },
+  {
+   "id": "107776",
+   "punchlines": [
+    "comandada pelo cara de [i]Jogos Mortais[/i]",
+    "onde cada brinquedo custa a sua alma",
+    "onde espirraram em todos os brinquedos"
+   ],
+   "setup": "uma farra de compras numa loja de brinquedos",
+   "type": "GOOD"
+  },
+  {
+   "id": "107803",
+   "punchlines": [
+    "pra disfarçar os furúnculos fedidos de pus",
+    "no homem mais inseguro do mundo",
+    "quebrou dentro da bagagem e agora este terminal do aeroporto fede"
+   ],
+   "setup": "a colônia mais máscula do mundo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107804",
+   "punchlines": [
+    "contra quem você vai ter que testemunhar daqui a cinco anos",
+    "mas basicamente você tem que fazer todo o trabalho de verdade",
+    "que chora muito, sabe-se lá por quê"
+   ],
+   "setup": "um chefe legal e de boa",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "107805",
+   "punchlines": [
+    "em junho",
+    "congelar a bunda",
+    "mas você leva um disco de hóquei nas amígdalas"
+   ],
+   "setup": "um dia de patinação no gelo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107811",
+   "punchlines": [
+    "é tudo versão a capella ruim",
+    "todas as músicas são sobre a importância da higiene bucal",
+    "chamada \"As Melhores dos Acidentes de Carro\""
+   ],
+   "setup": "seu crush fazer uma playlist pra você",
+   "type": "GOOD"
+  },
+  {
+   "id": "107812",
+   "punchlines": [
+    "com um passo chamado \"O Quebra-Costas\"",
+    "mas quebrando todos os ossos do corpo pra isso",
+    "rompendo o ligamento do joelho no processo"
+   ],
+   "setup": "vencer meu arqui-inimigo num campeonato de dança",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "107814",
+   "punchlines": [
+    "chamar ela de Shakira sem querer",
+    "mas você está com maquiagem de Minion",
+    "e vaporizar na hora como se tivesse visto um deus grego"
+   ],
+   "setup": "conhecer a Rihanna",
+   "type": "GOOD"
+  },
+  {
+   "id": "107815",
+   "punchlines": [
+    "braços humanos",
+    "é sumagre venenoso",
+    "uma espinha"
+   ],
+   "setup": "sua planta de casa está crescendo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107817",
+   "punchlines": [
+    "e agora você tem duas girafas",
+    "na Loja do Caixão",
+    "o que é conveniente pra você e pro espírito maligno que te assombra"
+   ],
+   "setup": "uma promoção \"Leve Dois, Pague Um\"",
+   "type": "GOOD"
+  },
+  {
+   "id": "107818",
+   "punchlines": [
+    "porque você está na primeira banda experimental de rock-guincho do mundo",
+    "depois de empurrar o vocalista escada abaixo",
+    "porque sua mãe está namorando o produtor musical"
+   ],
+   "setup": "conseguir um contrato com uma gravadora",
+   "type": "GOOD"
+  },
+  {
+   "id": "107823",
+   "punchlines": [
+    "com xixi",
+    "com uma mangueira de bombeiro",
+    "com um copão de formol"
+   ],
+   "setup": "se hidratar",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "107828",
+   "punchlines": [
+    "usando tubos de pasta de dente",
+    "o botão de desfazer do Cookie Haus quebrou",
+    "com os pés"
+   ],
+   "setup": "decorar biscoitos",
+   "type": "GOOD"
+  },
+  {
+   "id": "107845",
+   "punchlines": [
+    "que você nunca mais vai ver depois de hoje",
+    "ops, na verdade é uma cabine de gosma",
+    "seus amigos são hipopótamos"
+   ],
+   "setup": "uma cabine de fotos com os amigos",
+   "type": "GOOD"
+  },
+  {
+   "id": "107879",
+   "punchlines": [
+    "o sabor é marisco",
+    "mas você continua muito muito muito muito muito muito triste",
+    "grosso demais, sabe-se lá por quê"
+   ],
+   "setup": "xarope saborizado pro seu café",
+   "type": "GOOD"
+  },
+  {
+   "id": "107898",
+   "punchlines": [
+    "esmagada num para-brisa",
+    "trabalhando no Detran",
+    "comida por um gato doméstico"
+   ],
+   "setup": "uma fada",
+   "type": "GOOD"
+  },
+  {
+   "id": "107905",
+   "punchlines": [
+    "agora com MS-DOS!",
+    "que aprendeu a odiar",
+    "arremessado pela janela do seu quarto"
+   ],
+   "setup": "um computador novinho",
+   "type": "GOOD"
+  },
+  {
+   "id": "107906",
+   "punchlines": [
+    "batendo as partes íntimas no cavalo com alças",
+    "obrigado a se aposentar aos 13",
+    "mas a série de solo dela é só três minutos fazendo minhoquinha"
+   ],
+   "setup": "uma ginasta profissional",
+   "type": "GOOD"
+  },
+  {
+   "id": "107909",
+   "punchlines": [
+    "é uma edição extraordinária sobre o desastre dos gafanhotos",
+    "tudo dá medo porque você está delirando",
+    "alucinando sonhos com o Ratinho"
+   ],
+   "setup": "em casa vendo TV à tarde",
+   "type": "GOOD"
+  },
+  {
+   "id": "107910",
+   "punchlines": [
+    "na sua cama",
+    "embaixo do assoalho",
+    "comido, vomitado e depois comido de novo"
+   ],
+   "setup": "frutos do mar deliciosos",
+   "type": "GOOD"
+  },
+  {
+   "id": "107940",
+   "punchlines": [
+    "por que não tem DIA DE MARTE, HEIN?",
+    "celebrado com um post meloso no Instagram de uma petroleira",
+    "você se sente ainda pior por ter começado aquele incêndio florestal"
+   ],
+   "setup": "comemorar o Dia da Terra",
+   "type": "GOOD"
+  },
+  {
+   "id": "107972",
+   "punchlines": [
+    "falando mal de você pelas costas",
+    "me fechando no trânsito",
+    "explicando por que vão te demitir"
+   ],
+   "setup": "lontras-marinhas",
+   "type": "GOOD"
+  },
+  {
+   "id": "107973",
+   "punchlines": [
+    "te apresentando o melhor amigo DELE",
+    "te procurando pra vender seguro de vida",
+    "tentando te convencer a entrar na seita dele"
+   ],
+   "setup": "seu melhor amigo",
+   "type": "GOOD"
+  },
+  {
+   "id": "107982",
+   "punchlines": [
+    "e a tela final diz \"você precisa de amigos\"",
+    "e depois não ter mais nada na vida",
+    "vendendo o reino pra uma corporação"
+   ],
+   "setup": "zerar um videogame",
+   "type": "GOOD"
+  },
+  {
+   "id": "107986",
+   "punchlines": [
+    "mas a única comida é maionese e pastilha pra tosse",
+    "que seu cachorro comeu e vomitou",
+    "lá no Morro dos Mosquitos"
+   ],
+   "setup": "um piquenique de verão",
+   "type": "GOOD"
+  },
+  {
+   "id": "107987",
+   "punchlines": [
+    "enquanto você corre pra terminar os preparativos pro furacão",
+    "a \"tempestade\" é seus filhos brigando",
+    "porque não tem TV"
+   ],
+   "setup": "ver uma tempestade chegando",
+   "type": "GOOD"
+  },
+  {
+   "id": "107996",
+   "punchlines": [
+    "dos Pokémon genéricos \"BolsoBichos\"",
+    "totalmente pintado por um homem de 45 anos",
+    "o único livro que você já leu"
+   ],
+   "setup": "um livro de colorir",
+   "type": "GOOD"
+  },
+  {
+   "id": "108079",
+   "punchlines": [
+    "com a velocidade do brinquedo em \"arranca-cara\"",
+    "onde você está tendo sua avaliação anual de desempenho",
+    "cheio do som de adolescentes malvados"
+   ],
+   "setup": "passar pelo \"Túnel do Amor\"",
+   "type": "GOOD",
+   "x": false
+  },
+  {
+   "id": "108199",
+   "punchlines": [
+    "de doenças infecciosas",
+    "onde a pirâmide humana de 100 pessoas desaba",
+    "onde alguém dá um flic-flac duplo pro meio do trânsito"
+   ],
+   "setup": "uma coreografia divertida de líder de torcida",
+   "type": "GOOD"
+  },
+  {
+   "id": "108200",
+   "punchlines": [
+    "os lasers foram ajustados pra Matar",
+    "contra os melhores atiradores do BOPE",
+    "mas uma criança do segundo ano te nocauteia com uma coronhada"
+   ],
+   "setup": "uma partida animada de laser tag",
+   "type": "GOOD"
+  },
+  {
+   "id": "108212",
+   "punchlines": [
+    "diz que você não é digno de montar nele",
+    "chacoalhando seus países baixos",
+    "preso num trabalho chato de escritório"
+   ],
+   "setup": "um garanhão selvagem",
+   "type": "GOOD"
+  },
+  {
+   "id": "108213",
+   "punchlines": [
+    "se recusando a vender seu álbum solo",
+    "sendo demolida pra construir um hipermercado",
+    "vende prontuário médico, foi mal"
+   ],
+   "setup": "uma loja legal de discos usados",
+   "type": "GOOD"
+  },
+  {
+   "id": "108315",
+   "punchlines": [
+    "que faz um chili horrível",
+    "mãos minúsculas e unhas sujas",
+    "que tem medo de fogo"
+   ],
+   "setup": "um bombeiro bonitão",
+   "type": "GOOD"
+  },
+  {
+   "id": "108360",
+   "punchlines": [
+    "ah não, todo mundo ainda tem sentimentos",
+    "mas você não consegue arrumar ninguém",
+    "a pessoa começa a sair com o Adam Driver, que você não consegue odiar! Porque ele é legal!"
+   ],
+   "setup": "experimentar um relacionamento aberto",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108394",
+   "punchlines": [
+    "mas você não consegue tirar ele das mãos da sua criança",
+    "carregado de latas de ração de cachorro",
+    "atirando camisetas do ABBA num show do Latino"
+   ],
+   "setup": "um canhão de camisetas",
+   "type": "GOOD"
+  },
+  {
+   "id": "108556",
+   "punchlines": [
+    "mas eles são mais malvados porque não te perdoam",
+    "pra casa da sua mãe",
+    "seu ex era um carcaju com dezenove filhotes de carcaju"
+   ],
+   "setup": "seu ex te aceitar de volta",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108611",
+   "punchlines": [
+    "mas alguma criança comeu sua pilha de batata",
+    "mas não foi você",
+    "o título do seu projeto é \"Ovos Podres: Que Fedor É Esse?\""
+   ],
+   "setup": "primeiro lugar na feira de ciências",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "108633",
+   "punchlines": [
+    "você é vizinho dele, ele faz isso toda noite",
+    "gritando pra todo mundo sobre um sonho esquisito que teve",
+    "cavalgando direto penhasco abaixo"
+   ],
+   "setup": "o Grito do Ipiranga",
+   "type": "GOOD"
+  },
+  {
+   "id": "108634",
+   "punchlines": [
+    "no show do Patati Patatá",
+    "na loja de antiguidades cara",
+    "você está protegendo um ovo de galinha pra um trabalho da escola"
+   ],
+   "setup": "uma roda punk",
+   "type": "GOOD"
+  },
+  {
+   "id": "108676",
+   "punchlines": [
+    "É um Picasso feito de vômito",
+    "mas você pagou 20 mil reais num pote de cabelo do Ben Affleck",
+    "por um encontro com o Tim Atum"
+   ],
+   "setup": "ganhar um leilão",
+   "type": "GOOD"
+  },
+  {
+   "id": "108679",
+   "punchlines": [
+    "porque você foi demitido como professor deles",
+    "na banheira de hidromassagem da academia",
+    "opa, são tubarõezinhos"
+   ],
+   "setup": "mergulhar passando por um cardume de peixes",
+   "type": "GOOD"
+  },
+  {
+   "id": "108683",
+   "punchlines": [
+    "mas agora você tem que contar pra todo mundo sobre o seu crime",
+    "mas seu desafio é \"sair da festa\"",
+    "agora vocês têm que admitir que são batatas com consciência"
+   ],
+   "setup": "uma partida de Verdade ou Desafio",
+   "type": "GOOD"
+  },
+  {
+   "id": "108695",
+   "punchlines": [
+    "como seu único presente de aniversário",
+    "pouco e tarde demais",
+    "que não pode molhar"
+   ],
+   "setup": "tira-manchas",
+   "type": "GOOD"
+  },
+  {
+   "id": "108697",
+   "punchlines": [
+    "colado na maquete de uma criança do fundamental",
+    "mas seu enteado não liga",
+    "tirado de linha por causa de materiais tóxicos"
+   ],
+   "setup": "um boneco de ação de edição limitada",
+   "type": "GOOD"
+  },
+  {
+   "id": "108700",
+   "punchlines": [
+    "apanhando por causa da fantasia colorida",
+    "só impedindo crimes de colarinho branco chatos",
+    "só tentando terminar uma refeição sem ter que parar um ladrão"
+   ],
+   "setup": "um combatente do crime",
+   "type": "GOOD"
+  },
+  {
+   "id": "108967",
+   "punchlines": [
+    "engolido inteiro",
+    "com uma câmera escondida dentro",
+    "que grita \"Volta pro trabalho!\""
+   ],
+   "setup": "um cacto decorativo feliz",
+   "type": "GOOD"
+  },
+  {
+   "id": "108969",
+   "punchlines": [
+    "é o Simulador de Mãe Cozinhando pra 20",
+    "que te faz se sentir velhíssimo",
+    "é a continuação pouco conhecida de Pong, Pung"
+   ],
+   "setup": "jogar um videogame retrô",
+   "type": "GOOD"
+  },
+  {
+   "id": "108971",
+   "punchlines": [
+    "o Homem Sombra está... em todas?",
+    "quando a vovó casou com o Steve Buscemi",
+    "grudentas, sabe-se lá por quê"
+   ],
+   "setup": "fotos de casamento antigas",
+   "type": "GOOD"
+  },
+  {
+   "id": "108972",
+   "punchlines": [
+    "com uma placa escrita \"P3RD3D0R\"",
+    "estacionada na sua vaga",
+    "atravessando sua cozinha"
+   ],
+   "setup": "uma moto nova e brilhante",
+   "type": "GOOD"
+  },
+  {
+   "id": "108974",
+   "punchlines": [
+    "mas seus amigos trapaceiam no pôquer",
+    "mas sua cara de pôquer é muito pouco atraente",
+    "você perdeu uma vez por semana o ano inteiro"
+   ],
+   "setup": "noite de pôquer",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "108976",
+   "punchlines": [
+    "com que ninguém mais se compromete",
+    "em que você está resolvendo o seu próprio assassinato",
+    "mas seu personagem é \"O Traidor Fedido\""
+   ],
+   "setup": "uma festa de mistério e assassinato",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": false,
+   "id": "109011",
+   "punchlines": [
+    "vocês dois ficam presos no mesmo elevador",
+    "repulsa, repulsa pura e absoluta",
+    "vocês dois usam o mesmo perfume?!"
+   ],
+   "setup": "descobrir algo em comum com alguém",
+   "type": "GOOD"
+  },
+  {
+   "id": "109012",
+   "punchlines": [
+    "cereal",
+    "feito de gatinhos de luxo",
+    "calça, no verão"
+   ],
+   "setup": "couro de luxo",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "109052",
+   "punchlines": [
+    "mas ele é meio malvado",
+    "são seis hamsters num casaco de pele",
+    "ela só gosta de dormir num balde de gaspacho"
+   ],
+   "setup": "adotar um guaxinim de estimação",
+   "type": "GOOD"
+  },
+  {
+   "id": "109222",
+   "punchlines": [
+    "caindo nos seus dedos do pé",
+    "mas a comida é toda ovo",
+    "arremessada de um prédio em cima do seu carro"
+   ],
+   "setup": "uma geladeira cheia de comida",
+   "type": "GOOD"
+  },
+  {
+   "id": "109227",
+   "punchlines": [
+    "numa sequoia que está prestes a ser cortada",
+    "feita de papelão",
+    "farpas por todo o seu fiofó"
+   ],
+   "setup": "uma casa na árvore incrível",
+   "type": "GOOD"
+  },
+  {
+   "id": "109250",
+   "punchlines": [
+    "e ele não para de gritar",
+    "ops, você é um vampiro",
+    "pelas janelas gradeadas da fábrica de salsicha"
+   ],
+   "setup": "ver o sol nascer",
+   "type": "GOOD"
+  },
+  {
+   "id": "109295",
+   "punchlines": [
+    "que a internet estragou pra você",
+    "a reviravolta é que você é um fantasma. foi mal!",
+    "O Último Mestre do Ar 2"
+   ],
+   "setup": "um filme novo do M. Night Shyamalan",
+   "type": "GOOD"
+  },
+  {
+   "id": "109351",
+   "punchlines": [
+    "no chão",
+    "coberto de 2 mil reais em folha de ouro, sabe-se lá por quê",
+    "torrado no fogo de dragão"
+   ],
+   "setup": "um jantar com bife",
+   "type": "GOOD"
+  },
+  {
+   "id": "109455",
+   "punchlines": [
+    "mas você é mesmo um mago e transforma alguém em sapo",
+    "mas você interpreta o valente corcel",
+    "enterrando a bola na boca de um dragão"
+   ],
+   "setup": "RPG de fantasia",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "112803",
+   "punchlines": [
+    "no banco de trás deste carro quente",
+    "elas estão todas com medo e não querem ser comidas",
+    "engolido num gole só"
+   ],
+   "setup": "uma dúzia de ostras",
+   "type": "GOOD"
+  },
+  {
+   "id": "112804",
+   "punchlines": [
+    "logo antes de os gafanhotos chegarem",
+    "todos estão falando de você",
+    "argh, o pólen!"
+   ],
+   "setup": "um campo de girassóis",
+   "type": "GOOD"
+  },
+  {
+   "id": "112805",
+   "punchlines": [
+    "dito com sarcasmo",
+    "você está literalmente dentro de um saco bege",
+    "da criança-fantasma sinistra que assombra esta C&A"
+   ],
+   "setup": "um elogio pro seu look",
+   "type": "GOOD"
+  },
+  {
+   "id": "112807",
+   "punchlines": [
+    "é uma bicicleta gigante de mil lugares",
+    "tubos pneumáticos, meu bem!",
+    "um tubo subterrâneo enorme cheio de vômito"
+   ],
+   "setup": "transporte público confiável",
+   "type": "GOOD"
+  },
+  {
+   "id": "112812",
+   "punchlines": [
+    "durante a temporada de vulcões",
+    "ou, como os tubarões chamam, \"hora do almoço\"",
+    "...pelos canais, porque você nunca sai de casa"
+   ],
+   "setup": "surfar",
+   "type": "GOOD"
+  },
+  {
+   "id": "112813",
+   "punchlines": [
+    "administrado pelo Zoológico das Cobras do lado",
+    "ah não! eles só têm onças-pardas",
+    "todo gato é um malvado antissocial"
+   ],
+   "setup": "um abrigo de animais",
+   "type": "GOOD"
+  },
+  {
+   "id": "112814",
+   "punchlines": [
+    "todo mundo só diz \"meu tesouro!\"",
+    "termina numa briga com tema de pirata",
+    "tapa-olho insuficiente"
+   ],
+   "setup": "uma festa com tema de pirata",
+   "type": "GOOD"
+  },
+  {
+   "id": "112816",
+   "punchlines": [
+    "pelo no peito",
+    "mas você parece mais sujo do que descolado",
+    "você mancha tudo de tinta, inclusive seu gato"
+   ],
+   "setup": "pintar o cabelo de uma cor divertida",
+   "type": "GOOD"
+  },
+  {
+   "id": "112817",
+   "punchlines": [
+    "\"o defumador\" é seu tio",
+    "tofu em formato de costela",
+    "um único ratinho macio"
+   ],
+   "setup": "pôr a carne no defumador",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "id": "112818",
+   "punchlines": [
+    "descendo pelas costas da sua camisa do time",
+    "é tudo que você come por 18 anos",
+    "agora essa música grudou na minha cabeça, valeu",
+    "mas você está num casamento"
+   ],
+   "setup": "amendoim e pipoca doce",
+   "type": "GOOD"
+  },
+  {
+   "id": "112863",
+   "punchlines": [
+    "pra homens sem espinha dorsal",
+    "jogado num molho de guano",
+    "num saco solto dentro deste carro quente"
+   ],
+   "setup": "asinhas sem osso",
+   "type": "GOOD"
+  },
+  {
+   "id": "112864",
+   "punchlines": [
+    "mas você só pega refrigerante do frigobar",
+    "mas só quando não tem ninguém por perto",
+    "mas só funciona com coisas de comida"
+   ],
+   "setup": "mover coisas com a mente",
+   "type": "GOOD"
+  },
+  {
+   "id": "112865",
+   "punchlines": [
+    "levou 20 anos pra ler",
+    "mas você basicamente reescreveu Orgulho e Preconceito",
+    "droga, alguém arrancou a última página"
+   ],
+   "setup": "finalmente terminar aquele romance",
+   "type": "GOOD"
+  },
+  {
+   "id": "112866",
+   "punchlines": [
+    "mas é muita respiração ofegante e piscadinha descoordenada",
+    "com o que acaba sendo um manequim",
+    "grasnando e exibindo suas penas da cauda"
+   ],
+   "setup": "flertar",
+   "type": "GOOD",
+   "x": true
+  },
+  {
+   "id": "112867",
+   "punchlines": [
+    "feita de papelão e gordura",
+    "mas está tão quente que derrete o céu da sua boca",
+    "roubada por um rato"
+   ],
+   "setup": "uma fatia de pizza de 1 real",
+   "type": "GOOD"
+  },
+  {
+   "id": "112869",
+   "punchlines": [
+    "por seis meses com o Willem Dafoe",
+    "mas ele também faz um chiado irritante",
+    "luz estroboscópica!"
+   ],
+   "setup": "um farol",
+   "type": "GOOD"
+  },
+  {
+   "id": "112870",
+   "punchlines": [
+    "e brigar com o dono da padaria da esquina",
+    "limpando privadas em Hollywood",
+    "e depois acordar em Osasco"
+   ],
+   "setup": "viver o sonho de Hollywood",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": false,
+   "id": "114251",
+   "punchlines": [
+    "no lixão",
+    "\"Vários Indivíduos Porcos\"",
+    "tem vidro quebrado pra todo lado por causa do \"serviço de garrafa\""
+   ],
+   "setup": "a área VIP",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": false,
+   "id": "114252",
+   "punchlines": [
+    "R.S.V.P. = \"Recolhendo Seis Vasilhas de Pipi\"",
+    "o evento é organizado pelo Drácula",
+    "vários dinossauros te convidaram pro \"jantar\""
+   ],
+   "setup": "confirmar presença num evento",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "114253",
+   "punchlines": [
+    "mas eles não mexem mais com espaço",
+    "\"Núcleo Anexo de Salsichas com Acne\"",
+    "você prepara o Tang"
+   ],
+   "setup": "ser contratado pela NASA",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "114254",
+   "punchlines": [
+    "SBT = \"Só Bacon e Torresmo\"",
+    "plantões sobre o fim do mundo",
+    "o documentário de The Office feito pelo Werner Herzog"
+   ],
+   "setup": "um sucesso no SBT",
+   "type": "GOOD"
+  },
+  {
+   "id": "114467",
+   "punchlines": [
+    "\"Banda de Trombone Sofrível\"",
+    "todos quebram as pernas enquanto dançam",
+    "mas seu favorito, o Jung Kook, é levado embora por uma dúzia de gaivotas"
+   ],
+   "setup": "uma turnê do BTS",
+   "type": "GOOD"
+  },
+  {
+   "countrySpecific": true,
+   "id": "114695",
+   "punchlines": [
+    "o \"Domingão do Choro\"",
+    "mas a atração musical é um bebê chorando",
+    "o diretor te puxa do palco com um gancho gigante"
+   ],
+   "setup": "apresentar o Domingão",
+   "type": "GOOD"
+  },
+  {
+   "id": "107939",
+   "punchlines": [
+    "mas custa 11 reais por hora",
+    "mas o ar fresco faz sua pele borbulhar",
+    "em Marte"
+   ],
+   "setup": "tomar um ar fresco",
+   "type": "GOOD"
+  },
+  {
+   "id": "107977",
+   "punchlines": [
+    "em que uma visita acabou de peidar",
+    "com uma política rígida de \"proibido cochilar\"",
+    "onde você só lê contas atrasadas"
+   ],
+   "setup": "sua poltrona confortável de leitura",
+   "type": "GOOD"
+  }
+ ]
+}

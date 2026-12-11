@@ -1,0 +1,1403 @@
+{
+ "content": [
+  {
+   "barksIntro": [
+    "Meu Deus, vocês tão abertos?? Esse lugar NUNCA abre. Tipo, NUNCA.",
+    "Vocês abriram! Vi o telhado de vocês pegando fogo semana passada e pensei o pior!",
+    "Ei! De volta aos negócios, é? Pelo jeito o clube da luta do porão acabou!"
+   ],
+   "barksNegative": [
+    "Eca. Não larga seu emprego fixo. Ah, este É o seu emprego fixo? Xi.",
+    "Ah! Bom, com certeza este é o biscoito dos sonhos de ALGUÉM!",
+    "Isso me dá vontade de botar MEUS biscoitos pra fora. Posso vomitar na sua pia?"
+   ],
+   "barksNeutral": [
+    "É um biscoito perfeitamente ok. Culpa minha por ter expectativas!",
+    "Esse biscoito é bem bom! Meio \"tanto faz\", mas bom!",
+    "Bom! Isto é definitivamente um biscoito. Obrigada?"
+   ],
+   "barksPositive": [
+    "Que incrível! Vocês deviam trocar seus produtos por dinheiro mais vezes!",
+    "UAU! É exatamente o que eu queria! Espero que vocês fiquem abertos PRA SEMPRE!",
+    "Delicioso E inspirador! Por favor, nunca mais fechem!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Melhor eu pegar alguma coisa enquanto dá! Queria um biscoito assim:",
+    "Melhor pegar um biscoito enquanto tá quentinho! Que tal algo assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112513",
+   "key": "Capybara",
+   "name": "Kátia Pivara",
+   "redrawBarksIntro": [
+    "Voltei e tô ENTEDIADA. Me divirta com o seu trabalho!!!",
+    "Voltei! Olha, eu sou cliente de repeteco! Peço sempre dose dupla!"
+   ],
+   "redrawBarksNegative": [
+    "Me engana uma vez, a culpa é minha. Me engana duas, seu biscoito é uma DROGA."
+   ],
+   "redrawBarksNeutral": [
+    "Acho que pedi demais. Elogio o seu esforço!",
+    "Um trabalho decente! Não é nenhuma revelação, mas nem todo mundo pode ser Mozart!"
+   ],
+   "redrawBarksPositive": [
+    "Uau! Por que não fizeram bom assim da primeira vez??",
+    "Vocês deixaram esse biscoito simplesmente etéreo! Excelente trabalho!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Quero que vocês peguem o biscoito que me deram e deem esta vibe pra ele:",
+    "Preciso de um biscoito meio parecido com o de antes, só que mais assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Que energia incrível aqui! Se importam se eu recarregar meus cristais na câmara fria?",
+    "Uau! Que lugar ótimo pra relaxar, comer alguma coisa e tocar violão por cinco horas.",
+    "Vamos fazer uma troca! Você me dá um biscoito e eu te dou um folheto sobre leite cru."
+   ],
+   "barksNegative": [
+    "Esse biscoito é um lixo! Vou tirar minha van elétrica da sua tomada e seguir meu caminho!",
+    "Uma energia maligna entrou no mundo por meio deste biscoito. Corram! CORRAM!!!"
+   ],
+   "barksNeutral": [
+    "Não sei o que sentir sobre esse biscoito. Deixa eu meditar sobre ele por uma ou duas quinzenas.",
+    "Não tô vibrando muito com esse biscoito. Você tem ascendente em Escorpião? Ah, explicado."
+   ],
+   "barksPositive": [
+    "Estelar! Esse biscoito supostamente vegano é um SONHO!",
+    "Esse biscoito é tão bom que mudou toda a minha visão de mundo. Viva o capitalismo!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Num sonho lúcido, eu vi um biscoito no meu futuro. Era mais ou menos assim:",
+    "Preciso limpar minha aura com um biscoito. Um biscoito com uma energia assim:",
+    "Somos todos filhos da Mãe Natureza, então seja um bom irmão e me faça um biscoito assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112916",
+   "key": "HippyGal",
+   "name": "Holística Cânhamo",
+   "redrawBarksIntro": [
+    "Voltei! Na verdade, eu nem fui embora. Sabiam que van precisa de combustível pra andar? Quem diria!",
+    "Um espírito me disse que eu voltaria a este lugar um dia. Porque esqueci meu carregador aqui!"
+   ],
+   "redrawBarksNegative": [
+    "Nojento. Eu não daria esse biscoito nem pra pior das minhas vidas passadas."
+   ],
+   "redrawBarksNeutral": [
+    "Obrigada pelo presente do esforço. A mediocridade em mim saúda a mediocridade em você.",
+    "Hum. Eu não comeria isso, mas pelo menos daria pra uma das minhas vidas passadas!"
+   ],
+   "redrawBarksPositive": [
+    "Vocês mandaram muito bem! TÊM que fazer o bufê da próxima reunião da minha seita!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Que tal botar uma musiquinha de flauta de pã, pegar um biscoito velho e acrescentar isto:",
+    "Quero que a sua criança interior venha à tona pra refazer uns biscoitos velhos, mas com ESTA vibe:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Bom dia, cambada! Queria pegar um docinho pras minhas garotas aqui!",
+    "Ora, que me chamem de viúva de canguru... vocês tão abertos!",
+    "Vocês tão abertos! E eu achando que este lugar tinha ido pelo caminho do dodô!"
+   ],
+   "barksNegative": [
+    "Vocês me decepcionaram. Talvez eu deixe uma ou duas víboras aqui pra vocês aprenderem a lição."
+   ],
+   "barksNeutral": [
+    "Vocês tentaram! E tentar é só uma vírgula longe de vencer! Bom dia!",
+    "Parece que os cachorros não comeram a minha palma... porque eu NÃO vou sair de mãos abanando!"
+   ],
+   "barksPositive": [
+    "Excelente! Preciso contar sobre este lugar pras minhas 1.201 tarântulas!",
+    "Ora, me afogue num billabong... isso é incrível! Valeu!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Enquanto eu levo minhas cobras pra passear, por que não me arranjam um biscoito assim:",
+    "O velho Mordidinha aqui tá com vontade de um docinho, talvez algo assim:",
+    "Domar bicho o dia todo dá fome! Que tal prepararem algo assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112917",
+   "key": "Zookeeper",
+   "name": "Chip Brisbane",
+   "redrawBarksIntro": [
+    "Voltei! Ei, viram um escorpião enorme passar por aqui? Não? Bom, vão ver!",
+    "Bom dia de novo! Acabou a carne crua e fedida dos leões, então pensei que isto era a segunda melhor opção!"
+   ],
+   "redrawBarksNegative": [
+    "Eca! Vou fazer interditarem este lugar por crueldade contra um animal... eu!"
+   ],
+   "redrawBarksNeutral": [
+    "Hum. Talvez eu não tenha explicado direito. As cacatuas DIZEM mesmo que eu preciso melhorar minhas habilidades sociais.",
+    "Isso não serve nem pra jantar de cachorro! E eu faço jantares de cachorro BONS!"
+   ],
+   "redrawBarksPositive": [
+    "Caramba, que confeitaria! Valeu!",
+    "Da hora, olha só que beleza! Temos que contar pro zoológico inteiro!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Quero que peguem um biscoito que eu ia jogar no lixo e tentem fazer isto:",
+    "Tive uma ótima ideia pra deixar seus produtos irados. Peguem um biscoito velho e façam ISTO:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Contemplem! Em toda a sua glória... seu Cliente Supremo chegou!",
+    "Saudações! Entreguem-me seus produtos, enquanto minha mãe estaciona o carro!",
+    "Biscoiteiros! Ousam tentar meu paladar ursino com sua confeitaria FRACOTE?"
+   ],
+   "barksNegative": [
+    "Biscoito terrível. Os moderadores vão ficar sabendo disso!"
+   ],
+   "barksNeutral": [
+    "Esforços foram feitos. Talvez não os seus, mas os de alguém!",
+    "ACEITÁVEL! MORNO! NEUTRALIDADE ABSOLUTA!!!!",
+    "Um esforço perfeitamente ok. Cortarei suas garrafas d'água ao meio em sinal de aceitação."
+   ],
+   "barksPositive": [
+    "Bom trabalho! Cortarei suas garrafas d'água ao meio em comemoração!",
+    "Glorioso! Juro-lhe minha espada! Pegue! PEGUE MINHA ESPADA!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Venha! Use seu PODER MÁXIMO para criar um doce assim:",
+    "Desejo que use FOCO, ASTÚCIA e CONFEITOS para fazer biscoitos assim:",
+    "Encontramo-nos no campo de batalha! Eu, com minha BOCA! Você, com uma sobremesa ASSIM:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "112921",
+   "key": "Weeabear",
+   "name": "Kyle Otakuma",
+   "redrawBarksIntro": [
+    "Eu retornei!!! Ousa testar sua força outra vez??? .....Não? Bom, AZAR O SEU!",
+    "Voltei!! E voltarei quantas vezes for preciso até você me dar a chave do banheiro!"
+   ],
+   "redrawBarksNegative": [
+    "Eu sabia! Você está tentando me envenenar! MÃE!! OLHA! Eu tenho um ARQUI-INIMIGO!"
+   ],
+   "redrawBarksNeutral": [
+    "É o caminho do guerreiro elogiar quando é merecido. Bom! Tenho que ir!",
+    "Prefiro legendado e, infelizmente, este aqui é um fiasco."
+   ],
+   "redrawBarksPositive": [
+    "A energia da criação flui através de mim! É... UM BOM BISCOITO!!!",
+    "Se eu tivesse caracteres suficientes, escreveria uma ode a este biscoito. Infelizmente, não t-"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Este é seu teste final. Pegue um biscoito anterior e infunda-o com esta energia:",
+    "Chegou a hora da tarefa suprema. Refaça um biscoito anterior, mas infunda-o com isto:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Tem nugget de frango?",
+    "Eu quero nugget de frango.",
+    "Nugget de frango, por favor."
+   ],
+   "barksNegative": [
+    "Esse nugget de frango é ruim. Tchau."
+   ],
+   "barksNeutral": [
+    "Bom! Um nugget de frango. Obrigado."
+   ],
+   "barksPositive": [
+    "Eba! Um nugget de frango! Valeu!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Faz um nugget de frango assim pra mim:",
+    "Você! Vai pegar um nugget de frango e aí faz isto:",
+    "Você devia pegar um nugget (um nugget de frango, pra deixar claro) e fazer isto:"
+   ],
+   "colors": "NUGGETS",
+   "cookieTypes": "NUGGETS",
+   "id": "113066",
+   "key": "NuggetKid",
+   "name": "Menino do Nugget",
+   "redrawBarksIntro": [
+    "Voltei. Quero mais nuggets, por favor.",
+    "Oi de novo. Quero outro nugget de frango."
+   ],
+   "redrawBarksNegative": [
+    "Esse nugget de frango me deixou triste. Acho que vou ter que comer um brócolis. Muito obrigado."
+   ],
+   "redrawBarksNeutral": [
+    "Tá bom. Mas você tentou fazer um nugget de frango novo, e é isso que importa."
+   ],
+   "redrawBarksPositive": [
+    "Esse é o melhor nugget de frango que eu já comi! Valeu de novo!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Pega um dos outros nuggets de frango que você fez e aí faz isto...",
+    "Nem precisa ser um nugget de frango novo. Pega um nugget velho e..."
+   ],
+   "shapes": "NUGGETS",
+   "sprinkleTypes": "NUGGETS",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Opa! Tô sem dinheiro vivo, posso pagar em criptopolvo?",
+    "Esse lugar seria ótimo pra relaxar com os parças! Tô tão feliz que vou soltar tinta!",
+    "Já pensaram em virar franquia? Eu adoraria botar minhas ventosas no plano de cinco anos de vocês!"
+   ],
+   "barksNegative": [
+    "Que vergonha. Vou só ficar da mesma cor da parede e ir embora."
+   ],
+   "barksNeutral": [
+    "Decente! Talvez eu traga meu filho adotivo aqui... a lulinha da casa vai amar."
+   ],
+   "barksPositive": [
+    "Delicioso! Pelo jeito hoje VOCÊ é o professor polvo!",
+    "É o melhor dinheiro que eu já gastei-táculo! Bom trabalho, parceiro!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Deixa eu fazer uma cefalo-pausa e pegar um biscoito. Que tal algo assim:",
+    "Sabiam que lula tem bico? Que tal encher o meu com isto:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113069",
+   "key": "SquidMan",
+   "name": "Tentácio Ulos",
+   "redrawBarksIntro": [
+    "Vou te dar uma segunda chance de me conquistar! Igual ao Shark Tank, o tanque de tubarão onde eu morava!",
+    "Voltei! É como eu sempre digo: se não der certo de primeira, pelo menos tente cobrar uma consultoria."
+   ],
+   "redrawBarksNegative": [
+    "Esse é o pior dinheiro que eu já gastei.....-táculo."
+   ],
+   "redrawBarksNeutral": [
+    "Hum. Adoraria falar disso depois. Vou estar no beco, num buraco que parece pequeno demais pro meu corpo."
+   ],
+   "redrawBarksPositive": [
+    "Isso tá tão bom que planejo virar seu CBO: Chefe de Biscoitos e Orifícios!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Hora das grandes ideias! Pensar fora da caixa! Brainstorm! Peguem esses biscoitos velhos e façam isto:",
+    "Quero que vocês \"disruptem\" a ideia de biscoito. Primeiro, peguem um doce velho e aí façam isto:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Que fungo-bom! Tá quente E úmido aqui, do jeito que eu gosto!",
+    "Olá! Antes de pedir, pode me dar a chave do banheiro de esporos?",
+    "Shimejinho, meus amigos! Onde posso pendurar meu chapéu?"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Nada mal! Com certeza não vai fazer feio entre os porcini.",
+    "Gostei do seu estilo! Esses tão shiitake-bom!"
+   ],
+   "barksPositive": [
+    "Ah, champignon! Excelente! Vocês são mesmo uma \"Amizade\" da Floresta!",
+    "Excelente! Isso deixa meus cogumelos firmes e cheios de fluido micelial!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Eu gostaria de absorver os nutrientes de um biscoito! Um que seja meio assim:",
+    "Por acaso vocês têm um biscoito próprio para fungos? Algo assim:",
+    "Será que podem fazer surgir uns biscoitos pra mim? Algo dessa variedade:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113360",
+   "key": "MushroomMan",
+   "name": "Fungêncio Augusto",
+   "redrawBarksIntro": [
+    "Voltei! Sempre dê segundas chances, essa é a moral-gumelo da história!",
+    "Olá de novo! Seria um crime-ni não deixar vocês tentarem uma segunda vez-ni!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Tá bom... mas eu podia ter colhido isso sozinho na mata! Adeus!"
+   ],
+   "redrawBarksPositive": [
+    "Isso tá tão bom! Agora vocês fazem parte da minha família! Bem-vindos à Fungamília!",
+    "Muito obrigado! Vocês precisam passar na árvore podre onde eu moro!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Quero que peguem um biscoito velho e testem este esporo de ideia:",
+    "Vamos refazer um biscoito velho! Tenho chocado esta ideia no solo úmido e fértil:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Olhos na bolsa, parceiro!! O papai tá vendo os programas dele, então eu cuido desta negociação!",
+    "Botei o papai na frente de uma tela pra ele ficar ocupado. Vamos falar de biscoito, de filhote pra filhote.",
+    "Não incomoda meu pai! Ele disse que eu posso comer todos os biscoitos que eu quiser. Confia!"
+   ],
+   "barksNegative": [
+    "Não é isso que eu queria. Todos os adultos são incompetentes assim?"
+   ],
+   "barksNeutral": [
+    "Parabéns. Vocês fizeram um biscoito que até uma criança acha mediano!",
+    "Ah. Esse biscoito é só ok. Pai, desliga o reality das madames! Vamos!"
+   ],
+   "barksPositive": [
+    "Perfeito. Pai!!! PAI. Fala \"OBRIGADO\" pros biscoiteiros legais, tá?",
+    "Excelente! Toma o cartão de crédito do meu pai. Na verdade, pode ficar com ele!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Vamos ao que interessa: que tal encher a minha bolsa com algo assim?",
+    "Preciso que vocês \"deem um pulinho\" e me arranjem um biscoito assim:",
+    "Até onde vocês sabem, a dieta de um filhote de canguru inclui muitos biscoitos assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113361",
+   "key": "KangarooFam",
+   "name": "Bebê Joseph (NÃO é Joey!)",
+   "redrawBarksIntro": [
+    "Voltamos! O papai tá vidrado na 2ª temporada, então eu vim pro 2º round. Anda logo!",
+    "Voltamos. Fala \"Oi\", pai? Não? Desculpa. Ele é tímido."
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Isso! Toma uma gorjeta de R$ 4. É o maior número que eu conheço!"
+   ],
+   "redrawBarksPositive": [
+    "ISSO é que é biscoito! Por favor, vira a assadeira direto na minha bolsa."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Este marsupial precisa de inovação. Que tal refazerem uns biscoitos, mas assim:",
+    "Tem bastante espaço aqui dentro! Vamos pegar esses biscoitos velhos, mas agora fazer isto:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "SAUDAÇÕES. PRECISO DE UM MARISCO, UMA BATERIA, UM BISCOITO OU UM COMBO DOS TRÊS.",
+    "[MODO COMÉRCIO: ATIVADO] SAUDAÇÕES, FORNECEDOR DE BISCOITOS!",
+    "OLÁ. PRECISO REABASTECER DEPOIS DE UM DIA DE CÁLCULOS E DE BOIAR DE BARRIGA PRA CIMA."
+   ],
+   "barksNegative": [
+    "PARECE QUE VOCÊ FRACASSOU. COMO SOU UM SER PERFEITO, FAVOR INFORMAR COMO É ISSO.",
+    "ISTO ERA UM PROTÓTIPO? PERGUNTO PORQUE FOI RUIM."
+   ],
+   "barksNeutral": [
+    "ESTE BISCOITO PROVOCA RESPOSTA EMOCIONAL NEUTRA. TRANSAÇÃO CONCLUÍDA.",
+    "SINTO POUCO POR ESTE BISCOITO, MESMO COM MEU CHIP DE EMOÇÃO EM 100%."
+   ],
+   "barksPositive": [
+    "MEUS ESCANEAMENTOS INDICAM QUE ESTE BISCOITO É EXCELENTE. BOM TRABALHO, SEREIA DE TERRA FIRME.",
+    "ESTE BISCOITO INICIA \"ALEGRIA\". A INVASÃO DAS LONTRAS-ROBÔ VAI POUPAR VOCÊ."
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "PESSOA HUMANA DO SERVIÇO DE ALIMENTAÇÃO, VOCÊ OBEDECERÁ COMANDOS E CRIARÁ BISCOITOS ASSIM:",
+    "NECESSITO DE ALGO PARA ACOMPANHAR CARAMUJOS E ÓLEO DE MOTOR. TALVEZ UM DOCE ASSIM:",
+    "ALERTA! ALERTA! NÍVEIS DE BISCOITO EXIGEM REABASTECIMENTO. FAÇA BISCOITOS ASSIM:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113362",
+   "key": "Robotter",
+   "name": "L.O.N.T.R.O.B.Ô",
+   "redrawBarksIntro": [
+    "RETORNEI. REINICIANDO... REINICIANDO... REINICIANDO... SEGUNDA CHANCE: INICIADA.",
+    "ESTOU PRONTO PARA MAIS COMÉRCIO!"
+   ],
+   "redrawBarksNegative": [
+    "PALAVRAS NÃO EXPRIMEM MINHA DECEPÇÃO COM ESTE BISCOITO. ENTÃO, EM VEZ DISSO, 00101110!",
+    "VOCÊ FRACASSOU E ENFRENTARÁ O PODER DAS MINHAS AVALIAÇÕES NEGATIVAS EM MASSA GERADAS POR I.A."
+   ],
+   "redrawBarksNeutral": [
+    "ESTE BISCOITO FOI TOTALMENTE HUMANO, TERMO QUE USO PARA MEDÍOCRE.",
+    "MEU CRIADOR ME PROJETOU PARA ENTENDER O AMOR. ENTÃO, ISTO É... SABE, OK."
+   ],
+   "redrawBarksPositive": [
+    "MINHA CAUDA ESTÁ ABANANDO? SE ESTIVER, OU EU VOU EXPLODIR, OU EU AMEI ESTE BISCOITO!",
+    "ISTO É MELHOR QUE UMA CPU FEITA DE OSTRAS! [ELOGIO DESLIGANDO]"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "ESTA UNIDADE FICARIA SATISFEITA SE VOCÊ CRIASSE UM BISCOITO BETA REFEITO ASSIM:",
+    "SOLICITO QUE ATUALIZE ESTA CRIAÇÃO DA 1.0 PARA A 2.0 USANDO ESTA INSPIRAÇÃO:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Tô vendo você de olho na minha roupa! Se gostou, espera só até ver meu desfile de lado.",
+    "Eu te reconheço! Não foi você que fez o bufê da festa da Coral Chanel na Semana de Moda das Marés?",
+    "Que pitoresco! Normalmente eu não compro coisa de prateleira, mas numa emergência...",
+    "Dica de moda! Gosto da minha calça igual gosto da maré... de cintura baixa."
+   ],
+   "barksNegative": [
+    "Credo, nem morta e empanada eu seria vista com isso.",
+    "Por favor, esse estilo é TÃO da temporada de acasalamento passada."
+   ],
+   "barksNeutral": [
+    "Não vai sair no editorial de primavera, mas eu ainda abriria a carapaça pra pagar por ele!",
+    "Hummm. Biscoitos... com glacê? Revolucionário."
+   ],
+   "barksPositive": [
+    "Hum-hum! Esses doces estão vestidos pra arrasar a maré!",
+    "SIM! Esse visual de biscoito é TÃO alta-maré-costura!",
+    "Bom trabalho! Você realmente cruste-arrasou na tarefa, querida!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Tenho um pedido meio egoísta-ceo aqui. Pode me fazer um biscoito assim?",
+    "Vou precisar de uma dúzia de padeiro destes, no meu tamanho... biscoitos meio assim:",
+    "EU PRECISO de um biscoito especial. Esta é a minha visão 360 graus dele:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113363",
+   "key": "Crab",
+   "name": "Cláudia Pinça",
+   "redrawBarksIntro": [
+    "Voltei! Preciso de mais cor! Mais estampas! Mais biscoitos!",
+    "Voltei! Amores, esses biscoitos estão saindo das araras nadando. O povo quer mais!!"
+   ],
+   "redrawBarksNegative": [
+    "O que é isso, uma imitação? Eu sou uma artiste, não uma amadora."
+   ],
+   "redrawBarksNeutral": [
+    "Tá ok, mas não é nada pra trocar de carapaça por causa disso.",
+    "É sempre bom ter peças neutras na coleção. Como essas mordidas sem graça!"
+   ],
+   "redrawBarksPositive": [
+    "Aha! Isso é um grande SIM-ri da minha parte!",
+    "Excelente! Ah, sim, muito chique estilo recife. Tchauzinho!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Algumas dessas peças precisam de grandes ajustes. Refaça este modelo, mas assim:",
+    "Podemos acessorizar uns looks antigos? Pegue uns biscoitos velhos e dê um pouco disto:",
+    "Vamos modernizar umas peças vintage. Pegue um biscoito antigo e dê um brilho com isto:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Ai, meu Deus, oiii! Não lembra de mim? Sou colega de escola da prima da sua irmã!",
+    "Sem papo-furado, eu conheço o dono! Ah, você É o dono? Bom, eu SINTO que te conheço!",
+    "A Mu-nique disse que eu podia passar aqui quando quisesse pra pegar coisa de gra... QUER DIZER, apoiar a padaria!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Amei! Ah, você quer gorjeta? Hum, não amei TANTO assim.",
+    "Aaain, que fofo! E mal feitinho o bastante pra eu convencer o povo que fui eu que fiz!"
+   ],
+   "barksPositive": [
+    "Uau! Vou mostrar isso pra TODOS os meus seguidores. O que é melhor que dinheiro, se você pensar bem!",
+    "Iiiih! Minha amiga vai amar! E eu vou amar ELA ficar me devendo!",
+    "Ai, meu Deus, isso tá maravilhoooooso. Preciso contar pra todo mundo desses biscoitos DE GRAÇA!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "É uma encomenda especial. Tenho uma amiga que AMARIA um biscoito assim:",
+    "Pode me fazer rapidinho umas dez dúzias de biscoitos pra uma pessoa especial? Algo assim:",
+    "Pode doar uns biscoitos pra uma amiga necessitada? Ela ia ficar tão feliz de ganhar isto:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113566",
+   "key": "CowFriend",
+   "name": "Vacarla Perez",
+   "redrawBarksIntro": [
+    "Ai, meu Deus, oiiiii... voltei! E preciso de uma fornada novinha, pequenininha, minúscula de biscoitos.",
+    "Olá de novo!! Decidi que NÃO gostei dos biscoitos que vocês fizeram. Não se deixem enganar pelas lambidas e mordidas!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Bom, esses estão uma beleza. Agora, dá pra fazer mais 150 pro casamento que vou bufetar hoje à noite?"
+   ],
+   "redrawBarksPositive": [
+    "Fabuloso! Fabuloso! Me dá vontade de voltar amanhã pra refazer! E EU VOU."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Eu... quer dizer, minha AMIGA... ia amar se vocês refizessem os biscoitos, mas assim:",
+    "Prometo não deixar avaliação de uma estrela se vocês refizerem os biscoitos assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Meu gótico! Esse lugar é um raio de sol... e um que eu consigo curtir!",
+    "Por favor, desculpe a Suzie e a Banshee... são meus morcegos de apoio emocional!",
+    "Obrigada por me convidar pra entrar! Não que eu não pudesse entrar sozinha. Eu... com certeza consigo. Aham."
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Legal! Eu teria usado um pouco mais de sangue dos condenados, mas ainda tá bom!",
+    "Eu gosto... mas não gosto? Hum. Tô meio Joy Division.",
+    "Hum. Acho que você tava mais no \"Depeche Mode\" do que no \"Modo Chef\"."
+   ],
+   "barksPositive": [
+    "Chama esse biscoito de Robert Smith, porque ele é The Cure pra minha melancolia!",
+    "Eu sou a Galeria do Rock e esse biscoito é uma camiseta do Jack Skellington: combinação perfeita!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Agora, eu ficaria simplesmente morcegada por um biscoito assim:",
+    "Eu querrrro muito um biscoito marrravilhoso na veia de algo assim:",
+    "Eu querrro o seu sangue! Mas antes, eu querrro um biscoito delicioso! Que tal algo assim:"
+   ],
+   "colors": "GOTH",
+   "cookieTypes": "GOTH",
+   "id": "113653",
+   "key": "GothGirl",
+   "name": "Natália Feratu",
+   "redrawBarksIntro": [
+    "Saudações de novo! Vamos ressuscitar um biscoito dos mortos e tentar de novo.",
+    "Retornei! Que tal tirarmos este dia da cova e tentarmos de novo, hein?"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    ".."
+   ],
+   "redrawBarksPositive": [
+    "Esse biscoito é Evanescence? Porque ele tá me acordando por dentro."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Eu querrro que vocês ressuscitem este biscoito e façam isto!",
+    "Aposto minha estaca que vocês vão pegar esses biscoitos velhos e..."
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "GOTH",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Como é?! Meu pedido ainda não tá pronto? Vou berrar com o seu gerente!",
+    "Ô! Você tá me filmando?! Vou fazer você ser demitido! Assim que eu fizer uma dúzia de pedidos!",
+    "Só dormi 17 horas essa noite e NÃO tô de bom humor. Ah, e OLÁ!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Vocês assaram a 178,1 °C como eu pedi?? Vou levar, mas NÃO tô feliz!",
+    "Trabalho de primeira! Continuem assim... OU ENTÃO!"
+   ],
+   "barksPositive": [
+    "ISSO sim é um biscoito de coala-dade! Estou FURIOSA... mente satisfeita!",
+    "Hunf! Obrigada! São quatro polegares opositores pra cima!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Agora! Façam direito ou eu vou devolver! Me façam um biscoito ASSIM:",
+    "Chama o seu supervisor! E um biscoito com essa vibe:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113654",
+   "key": "KoalaKaren",
+   "name": "Marsu Pia",
+   "redrawBarksIntro": [
+    "Voltei! Como assim vocês não lembram de mim?! Quero o próximo pedido de cortesia!!",
+    "Retornei! Eu não devia ter que pegar fila! Sou cliente fiel!! E sou ADORÁVEL!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Minha franja assimétrica com luzes pode estar no meu olho, mas isso parece bem bom. OBRIGADA."
+   ],
+   "redrawBarksPositive": [
+    "Exijo ver o seu alvará de artesanato de biscoitos! Pra eu poder concordar com ele! Bom trabalho!",
+    "Eba! Pelo jeito fazer escândalo até conseguir o que quer funciona mesmo!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "O que vocês vão fazer pra consertar isso?? Posso sugerir fazer isto:",
+    "Sua última fornada foi extremamente amadora! Preciso que vocês refaçam assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Olá, padeiro humano! Viajei de muito longe para coletar amostras de açúcar da Terra!",
+    "Não tema, terráqueo! Venho em missão de paz e pesquisa de biscoitos!",
+    "Preciso de amostras de biscoito que eu possa levar pra minha cama de carro de corrida. Quer dizer, pro meu planeta natal!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Esse biscoito é ok. Eu colocaria ele no mesmo nível do chiclete na bolsa da minha nave-mãe.",
+    "Esse biscoito é ok, mas as tias da cantina intergaláctica que eu conheço fariam melhor."
+   ],
+   "barksPositive": [
+    "Esses biscoitos serão celebrados no meu planeta natal! Até as irmãs alienígenas vão poder provar!",
+    "Esses biscoitos são incríveis! Imagina quanto eles valem em troca na mesa do lanche galáctico!",
+    "Incrível! Um dia, quando os anciãos alienígenas me deixarem usar o forno, quero fazer algo assim!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Tenho verba de pesquisa por capinar jardins espaciais, então, por favor, me faça um biscoito assim:",
+    "Calibrei meus sensores de barriga e eles indicam que vocês devem fazer um biscoito assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113655",
+   "key": "AlienKid",
+   "name": "Blogorf, o Alienígena (vulgo Jayson)",
+   "redrawBarksIntro": [
+    "Teletransportei de volta! Minha pesquisa precisa continuar até a nave-mãe terminar a ligação importante!",
+    "Saudações de novo! Recebi um adiantamento da minha mesada espacial e quero continuar a pesquisa de biscoitos!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Esse biscoito tinha um gosto ok, mas não valeu o combustível do meu triciclo-foguete.",
+    "Foi ok, mas não valeu gastar o dinheiro do meu prêmio de bom comportamento alienígena."
+   ],
+   "redrawBarksPositive": [
+    "Esses tão ainda melhores! Deixa eu te dar a maior honraria do meu planeta, um adesivo de estrelinha sorridente!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Pegue este biscoito e aprimore-o com suas técnicas terráqueas de confeitaria, assim:",
+    "Mais umas amostras científicas não vão estragar meu jantar! Por favor, refaça esses biscoitos, mas com isto:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Glúten-tag! Haha, desculpa, é meu humor meio \"passado do ponto\". Enfim, vocês podem me fazer uma família?",
+    "Uau, uma confeitaria de biscoitos bem quando eu tô procurando companheirismo biscoiteiro!",
+    "Tô procurando novos melhores amigos biscoitos e este lugar parece feito sob medida pra isso!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Quer dizer, são biscoitos... mas serão biscoitos-amigos? Preciso pensar nisso. Obrigada!",
+    "A personalidade deles ainda parece meio crua, mas tá bom! Obrigada pela família!",
+    "Mal posso esperar pra fazer amizade com esses doces. Obrigada!"
+   ],
+   "barksPositive": [
+    "Sou perfeitamente qualificada pra declarar esta fornada perfeita! Bem-vindos ao lar, pessoal!",
+    "Ora, que biscoitos abençoados! Que trabalho ótimo! Vou adotar todos!",
+    "Ah! Esses têm um formato perfeito de amigo! Nunca vou trocar esses companheiros por sobremesa!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Tô imaginando uns companheiros biscoitos ideais, e tô visualizando algo assim:",
+    "A vida anda meio dura feito biscoito velho, então tô à procura de uns parentes meio assim:"
+   ],
+   "colors": "GINGERBREAD",
+   "cookieTypes": "GINGERBREAD",
+   "id": "113657",
+   "key": "Gingerbread",
+   "name": "Dona Gengibre",
+   "redrawBarksIntro": [
+    "Olá de novo! Faltam uns amigos pra eu montar um time de boliche, então voltei pra vocês fazerem mais!",
+    "Vamos ver o que, e QUEM mais vocês conseguem assar!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "A personalidade deles ainda parece meio crua, mas tá bom! Obrigada pela família!"
+   ],
+   "redrawBarksPositive": [
+    "Perfeito! Uma pessoa perfeitamente confeitada! Obrigada por fazer e REFAZER minha família!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Então, peguem essas pessoas de biscoito e transformem em pessoas de biscoito MELHORES, assim:",
+    "Vocês podem dar uma ajeitada nesse pessoal pra mim, algo um pouco menos feito na forminha:"
+   ],
+   "shapes": "GINGERBREAD",
+   "sprinkleTypes": "GINGERBREAD",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Alô, é do BiscoitoExpresso?? Tá me ouvindo? Chaz, chega o telefone mais perto deles!",
+    "Tem... tem alguém aí? Alô? SE TIVER ALGUÉM DO OUTRO LADO DA LINHA, ALÔ!!!",
+    "Oi, alô? Oi! Tá me ouvindo?? Tô no telefone! O telefone do pássaro!!!!",
+    "Alô! Sou eu, do outro lado da linha! Como assim \"quem\"? EU!",
+    "Alô! O BiscoitoExpresso aqui não entendeu meu pedido, então quis ligar direto pra vocês!",
+    "Chaz!!! Chaz, entrega o telefone pra eles! CHAZ, DÁ O TELEFONE PRA PESSOA DOS BISCOITOS.",
+    "Alô? Alô? Tô fazendo um pedido por este telefone! Não, eu NÃO vou sair de casa!",
+    "Alô! Esse pombo aqui tá pegando meu pedido! Deixa umas migalhas no chão pra ele, esqueci da gorjeta!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Os biscoitos da foto que vocês mandaram parecem bons o bastante pra mim! Manda de bike, rápido!",
+    "Aceitável! Chaz, me entrega isso. Mas deixa seu telefone aí pra eu continuar papeando!",
+    "Bota numa caixa e manda pra mim! Os biscoitos tão ok, mas meu gato vai AMAR a caixa.",
+    "Obrigado pelos biscoitos. Tchau! DESCULPA, TÁ ME OUVINDO? TCHAAAAAUUU.",
+    "Bom esforço biscoiteiro! Chaz, pode deixar na minha caixa postal? Isso, enfia bem apertado lá."
+   ],
+   "barksPositive": [
+    "O Chaz aqui me mandou uma foto! Tão com cara ótima! Vem entregar direto na minha boca!",
+    "Uau! Que linda... desculpa, mais alto? UMA LINDA CAIXA DE BISCOITOS!",
+    "Tô apertando \"2\" pra aplaudir! Mandem esses doces pra cá!",
+    "Ótimo! Chaz, me traz isso em... como dizem os franceses? Ah, é: PRONTO!",
+    "Ótimo trabalho! E se a entrega passar de 30 minutos é de graça, né? Ótimo! Tô em Manaus!",
+    "Consigo sentir o cheiro pelo telefone! Ou será que é outro cheiro... AH, NÃO! MINHA TORRADA!",
+    "Esses tão maravilhosos! Entreguem pra mim agora agora agora! AGORA!!!!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "SE ESTIVER ME OUVINDO, quero uns biscoitos que digam:",
+    "Quero biscoitos que digam... desculpa, tá me ouvindo? BISCOITOS QUE DIGAM:",
+    "Se tiver alguém do outro lado da linha, pode me mandar biscoitos com esta vibe?",
+    "Fiz um pedido por meio desse cérebro de passarinho aqui, de biscoitos que digam isto:",
+    "Façam o melhor que puderem pra entregar biscoitos com esta vibe:",
+    "Desculpa, perdi vocês? Antes de cair a ligação, me façam biscoitos assim:",
+    "Vou mandar o Chaz aqui mandar VOCÊS me fazerem biscoitos que digam ISTO:",
+    "Eu quero biscoito? ALÔ?? TÃO OUVINDO? QUERO BISCOITOS QUE DIGAM:",
+    "Me façam uns biscoitos e mandem voando pra cá! Algo que diga isto:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113830",
+   "key": "UGCFriend",
+   "name": "Telefone do Chaz",
+   "redrawBarksIntro": [
+    "..."
+   ],
+   "redrawBarksNegative": [
+    "..."
+   ],
+   "redrawBarksNeutral": [
+    "..."
+   ],
+   "redrawBarksPositive": [
+    "..."
+   ],
+   "redrawBarksReceived": [
+    "..."
+   ],
+   "redrawBarksSetup": [
+    "..."
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "UGC",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Tem um duelo se armando no saloon e eu tô pensando em acalmar os ânimos com biscoitos!",
+    "Todo homem da lei que se preze sabe o melhor jeito de manter a paz: com um docinho!",
+    "Duas regras pra vida: mira firme e um doce a postos!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Não tá bom. Nem ruim também. Só ok, eu acho.",
+    "Isso tá no meio do caminho. Que é um bom lugar pro seu cavalo! Agradecido!"
+   ],
+   "barksPositive": [
+    "Muito agradecido! Tô sorrindo como quem acabou de descobrir que tem dente!",
+    "Ora, vejam só. Tô feliz que nem porco na lama! Iiiiirrá!",
+    "Esse biscoito tem gosto de levar coice de cavalo na cabeça. Coisa que eu AMO."
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Neste chapéu aqui cabem setenta litros. Encham de biscoitos! Biscoitos assim:",
+    "Tô com uma vontade danada de um biscoito. Me arranjem um doce com esta sensação:",
+    "Mão firme no gatilho agora. Tô doidinho por um biscoito assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113988",
+   "key": "Sheriff",
+   "name": "Xerife Samuel Cooks",
+   "redrawBarksIntro": [
+    "Voltei, mercadores de biscoito! Que visão boa pra olhos cansados!",
+    "Olá de novo! Bandido sempre volta à cena do crime. Pelo jeito sou culpado do mesmo!",
+    "Opa, de novo! Prontos pra voltar pra sela?"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Não muda muita coisa por estas bandas. O mesmo vale pros seus biscoitos, pelo jeito!",
+    "Eu não daria isso nem pra minha égua! E ela nem é uma montaria exigente!"
+   ],
+   "redrawBarksPositive": [
+    "Iiiirrá, trabalho dos bons! Ainda vamos fazer de você um delegado.",
+    "Taberneiro, me vê um dedal de leite! Biscoitos BONS ASSIM precisam de um parceiro!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Tô caçando uma nova versão deste biscoito. Quem sabe uma sacudida assim:",
+    "Quero que você SAQUE... um desenho nestes biscoitos! Refaça-os com um tiquinho deste sabor:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Ora, ora, ora. Este lugar ainda está aberto... por enquanto.",
+    "Tirem essas mãos sem luva da minha frente! Depois voltem com luvas... e biscoitos!",
+    "Hora da inspeção! Lembrem-se: funcionários DEVEM desinfetar as superfícies antes de cuspir na minha massa.",
+    "Vocês não estão de touca? Não sabia que células de pele morta faziam parte da sua seleção de confeitos!"
+   ],
+   "barksNegative": [
+    "Que salmonelo-inferno é esse?!"
+   ],
+   "barksNeutral": [
+    "Hunf. Acho que não tem nada TECNICAMENTE errado com isso. Fora a mediocridade.",
+    "Gosto menos disso depois de ver o lugar onde foi feito. Mas obrigado mesmo assim.",
+    "Bom, não é uma infração sanitária... só artística."
+   ],
+   "barksPositive": [
+    "Isso parece gostoso E está dentro das normas! Bom trabalho!",
+    "Este biscoito tem a proporção perfeita entre \"sabor e cumprimento de regras\". Tenham um bom dia!",
+    "Gostei SÓ o bastante pra esquecer o que eu vi na área de lavagem de louça. Tchauzinho!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Muito bem, vendedores de germes, eis o que eu quero. Um biscoito igualzinho a este:",
+    "Vou querer um item assim, desde que assado, totalmente resfriado e devidamente armazenado:",
+    "Façam um biscoito pra mim, pra eu fazer uma... inspeção de sabor... isso. Algo assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113989",
+   "key": "Inspector",
+   "name": "Fiscal Sanitário",
+   "redrawBarksIntro": [
+    "Voltei! Sentiram minha falta? (Tô falando com as bactérias do balcão.)",
+    "Voltei pra uma segunda inspeção! Precisava ter certeza de que não foi só um pesadelo meu.",
+    "Voltei, e estou de folga! Ah, quem eu quero enganar? Não consigo parar de inspecionar. É quem eu sou!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Ah, já vi pior. Ah... as coisas imundas que eu já vi...",
+    "Não posso multar vocês por isso... mas queria poder.",
+    "Isto é uma Infração Criativa! Vou buscar minha caneta mais vermelha por causa disso!"
+   ],
+   "redrawBarksPositive": [
+    "Perdoem o excesso de elogio, mas este biscoito está dentro das normas. Adeus!",
+    "Lindo! Vocês deviam emoldurar isso e expor numa área bem visível ao consumidor."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Preciso que vocês corrijam estas infrações! Peguem os biscoitos velhos e consertem assim:",
+    "Numa inspeção mais minuciosa, tenho observações. Me deem os mesmos biscoitos, mas com esta melhoria:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Precisamos normalizar sair no meio da cirurgia pra comer um docinho! Autocuidado é TÃO importante!",
+    "Já entrou numa sala e esqueceu totalmente de quem são os órgãos que você tá segurando?",
+    "Atendimento a domicílio! Tem um lugar onde eu possa deixar este pâncreas?"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Não tem jeito fácil de dizer isso... então não vou! Este biscoito é perfeitamente saudável!",
+    "A gente tem um ditado na faculdade de cirurgia: o importante é se divertir!",
+    "Tá só ok, mas não se preocupem! Pra mim, toda cirurgia é um aprendizado <3"
+   ],
+   "barksPositive": [
+    "Me abram e vão achar um coração que AMA este biscoito! E sangue, eu acho!",
+    "Hora de informar a família... que este biscoito é UMA DELÍCIA!",
+    "Enfermeira, desliga essa anestesia! O paciente PRECISA provar isso! Bom trabalho!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Preciso de 300 ml de um biscoito assim, URGENTE:",
+    "Tenho certeza que o paciente não vai sentir falta desta bolsa de soro! Encham de biscoitos assim:",
+    "Deixa eu só tirar este fígado da caixa térmica... pra vocês encherem com estes biscoitos:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113990",
+   "key": "Doctor",
+   "name": "Dr. Benson Pedaçudo",
+   "redrawBarksIntro": [
+    "VOLTEI! Sabiam que a maioria das pessoas tem DOIS rins? Uau! Quem diria?",
+    "Olááá de novo! Desta vez eu tenho CERTEZA que o paciente tá dormindo. Arrasei!"
+   ],
+   "redrawBarksNegative": [
+    "Ai, eca! Acho que preciso botar este biscoito no estômago de outra pessoa!"
+   ],
+   "redrawBarksNeutral": [
+    "Enfermeira, como eu digo pra alguém que o biscoito dele tá só ok? E qual é o coração mesmo?",
+    "Tá só ok, e tudo bem! Nem todo órgão é essencial, uns são só de brincadeirinha!"
+   ],
+   "redrawBarksPositive": [
+    "Vocês conseguiram! E sem perder o baço de ninguém?! Me contem o segredo!",
+    "Meu diagnóstico: escorbuto! Espera, não. Diagnóstico: delícia! OUTRA pessoa tem escorbuto."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Na cirurgia, a gente chama isso de \"vale a outra\"! Quero que vocês refaçam estes biscoitos, mas assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Sim, a gente sabe que não engana ninguém com essa roupa. A gente só faz pelo amor ao jogo!",
+    "Pergunta rápida: se 3 pessoas fingissem ser uma só, você ficaria bravo com TODAS ou só com a de cima?",
+    "Bom dia, colegas altos! Não é um ótimo dia pra ser adulto????"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Esses tão ok! Agora, não se assustem enquanto eu passo eles pra dentro do casaco até o meu... estômago.",
+    "Hum. Não sei, não. Talvez a gente precise de mais três, só por garantia. Um quarto de dúzia de padeiro!"
+   ],
+   "barksPositive": [
+    "Amamos tanto que quase caímos dos ombros uns dos outros! Três polegares pra cima!",
+    "Uau! Preciso contar desses biscoitos pro meu irmão (que TAMBÉM é só um cara alto)!",
+    "Esses são incríveis! Como pagamento, posso te interessar num sobretudo pouco usado?"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Quero três biscoitos pra minha ÚNICA e SOLITÁRIA boca. Algo com esta energia:",
+    "Caso eu fique com muita fome mais tarde, pode me dar três biscoitos assim?",
+    "Que tal me mandar um excedente de biscoitos... talvez três? Assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "THREE",
+   "id": "113992",
+   "key": "TrenchCoat",
+   "name": "Dilly, Dally e Devin",
+   "redrawBarksIntro": [
+    ".."
+   ],
+   "redrawBarksNegative": [
+    ".."
+   ],
+   "redrawBarksNeutral": [
+    ".."
+   ],
+   "redrawBarksPositive": [
+    ".."
+   ],
+   "redrawBarksReceived": [
+    ".."
+   ],
+   "redrawBarksSetup": [
+    ".."
+   ],
+   "shapes": "THREE",
+   "sprinkleTypes": "THREE",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "E aí, docinho! Tava só passando e fui atraído pelo seu cheiro almiscarado.",
+    "Ora, olá, gracinha. Você é um colírio pros olhos. Posso pedir também um docinho pra boca?",
+    "A única coisa vermelha que eu tolero são minhas próprias bandeiras vermelhas! Sou difícil nos relacionamentos!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Ah, esses são só ok. Mas você fica tão fofinha quando acha que tá mandando bem!",
+    "Preciso consultar meus parças sobre isso. Nosso grupo se chama \"Os Brothers da Boiada\"!"
+   ],
+   "barksPositive": [
+    "Uau! Isso é melhor que jogar um palhaço de rodeio por cima da cerca! Cinco estrelas!",
+    "Esses me encantam. Devia agraciar você com minha presença desagradável mais vezes!",
+    "Eu touro-ADORO esses! Tenho que contar pro rodeio inteiro!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Tenho uma ideia de biscoito que me deixa muuuuuuuito animado. Algo assim:",
+    "Eis o que eu quero, sem boi-ada! Ha-ha! Enfim, quero esta vibe de biscoito:",
+    "Por que você não leva essa bundinha linda pra cozinha e me faz este biscoito:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113993",
+   "key": "Bull",
+   "name": "Bill Boiman",
+   "redrawBarksIntro": [
+    "Voltei! Só queria te dar a chance de admirar meu peitoral de novo. Durinho, né?",
+    "O touro voltou! Pensei em te dar outra chance de me tratar direito, boquinha de mel!",
+    "E aí de novo! Tô de intervalo na loja de porcelana onde eu trabalho. Os negócios vão muito mal, não sei por quê!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Podia ser melhor. Talvez eu devesse pegar seu número pra gente continuar trabalhando nisso, docinho!",
+    "Isso é agressivamente ok. Igual a mim!! Tchau por enquanto!"
+   ],
+   "redrawBarksPositive": [
+    "Parece que eu te \"toureei\" na direção certa! De nada, e obrigado!",
+    "Ótimo trabalho! Viu o que você consegue quando EU ponho a cabeça em alguma coisa?"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Não fica \"emotiva\", mas quero que você refaça uns biscoitos com isto em mente:",
+    "Bota essa cabecinha linda pra funcionar e refaz esses biscoitos, acrescentando isto:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Oi! Olá! Preciso de ajuda pra sair do modo luta ou fuga!! Será que um biscoito resolve??",
+    "Oi! Passei o dia pensando em todos os meus erros do passado e agora queria um docinho!",
+    "Oi!!! Preciso de biscoitos E da senha do seu wi-fi pra pesquisar meus sintomas!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Como meu terapeuta diz depois de toda sessão: \"Bom, você tentou.\"",
+    "Eu evito conflitos, mas isso foi decepcionante. Desculpa!!!",
+    "Eu... não senti nada com isso. E não no bom sentido, de meditação."
+   ],
+   "barksPositive": [
+    "Nossa, esse biscoito é tipo uma respiração profunda e relaxante! Pelo menos, eu acho que é!",
+    "Lindamente decorado e estimula meu nervo vago. Amei!",
+    "Muito bem! Eu comeria uma dúzia desses embaixo do meu cobertor pesado!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Pensei nisso tempo demais e queria um biscoito com ISTO em mente:",
+    "Aaaaaaaaah! Tá. Aaaaah! Tá! Só me faz este tipo de biscoito:",
+    "Eu... é... bom... hum... é... só... me faz isso!"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "113994",
+   "key": "NervousNellie",
+   "name": "Nelly Nervosa",
+   "redrawBarksIntro": [
+    "Oi de novo! Fiquei repassando nossa última interação sem parar na cabeça. Vamos tentar de novo!",
+    "Voltei! A falta de clientes de vocês é ótima pra minha claustrofobia!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Ai, não! Esse biscoito tá ativando minha fobia de mediocridade! Aaaaah!",
+    "Esse biscoito é igual ao que eu digo quando tô no avião: \"Tá tudo bem. Tá tudo bem. Tá tudo bem.\""
+   ],
+   "redrawBarksPositive": [
+    "É um ótimo biscoito e esta é a conversa mais longa que eu já tive! Que dia!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Hum... por favor, pega esse biscoito que você fez e autorrealiza ele assim:",
+    "Por favor, dá um banho de autocuidado nesse biscoito! Refaz assim:",
+    "Eu faço meus exercícios de respiração, você trabalha nesse biscoito! Tenta algo assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Ouvi dizer que vocês não trocam a farinha desde os anos 90! Que IRADO.",
+    "Vamos fazer mágica de biscoito! E troteia, que eu tenho umas fitas VHS empoeiradas pra devolver na locadora.",
+    "Finalmente, cheguei! O arco-íris que eu peguei pra vir pra cá tava SUPER atrasado!",
+    "Pode me deixar no shopping depois? Vou furar meu chifre no quiosque de piercing."
+   ],
+   "barksNegative": [
+    "Ah. Não, valeu. Pode jogar no lixo com uma voadora?"
+   ],
+   "barksNeutral": [
+    "AI, MEU DEUS, isso é tipo a sexta Spice Girl: a SEM GRAÇA SPICE.",
+    "Vou tentar, mas duvido que eu vá curtir isso. Valeu mesmo assim!"
+   ],
+   "barksPositive": [
+    "Hummmmmmmm... bop! Parece uma delícia! Valeu, e falou!",
+    "Ai, meu Deus! Isso é tipo nível Luau MTV de legal! Valeu mil vezes!",
+    "Esse biscoito é tipo o tetra de 94: maaaaaaaaaágico!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Tá, então, tipo, o babado é o seguinte. Preciso de um biscoito assim:",
+    "Tô com meu Tamagotchi, então que tal você me Tama-GOTE este tipo de biscoito:",
+    "Enquanto minha internet discada carrega, preciso que você me faça uns biscoitos assim:"
+   ],
+   "colors": "COLORFUL",
+   "cookieTypes": "COLORFUL",
+   "id": "114518",
+   "key": "Unicorn",
+   "name": "Fantasyca Taylor Thomas",
+   "redrawBarksIntro": [
+    "Preciso de mais biscoitos! E se vocês mandarem bem PODE rolar uma pulseira bate-enrola pra vocês!",
+    "\"Oops, I did it again!\" E por \"it\" eu quero dizer pisotear meu pedido sem querer.",
+    "A volta pra floresta foi longa e, resumindo, blá-blá-blá, preciso de biscoitos novos."
+   ],
+   "redrawBarksNegative": [
+    "Eca. Esses são um relincho de NÃO pra mim. Que vômito!",
+    "Péssimo trabalho! Não sei se vocês tinham Segundas Intenções ou são só Patricinhas de Beverly Hills, mas não contem pros meus pais que eu vi um filme pra maiores!"
+   ],
+   "redrawBarksNeutral": [
+    "Não é bem um biscoito mágico, mas dá pra ver um brilhinho! Valeu!",
+    "Esses tão mais ou menos, mas nada que uma chapinha de frisar e umas presilhas de borboleta não resolvam!"
+   ],
+   "redrawBarksPositive": [
+    "Isso é uma Fantasy! O sucesso da Mariah Carey, no caso.",
+    "Muuuito bom. Um dia esses vão valer mais que um Tazo raro."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Não quero DESSE jeito, quero DAQUELE jeito. Leva esses biscoitos pros Backstreet e tenta isto:",
+    "Hum, esses biscoitos precisam se atualizar! Dá um UPDATE nesses biscoitos ultrapassados:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "COLORFUL",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Saudações! Acabaram de me zoar sem dó na internet e preciso descontar na comida.",
+    "Olá! As pessoas costumam ficar bravas quando me veem, mas vocês não ficaram! Que maravilha.",
+    "Olá! Achou que não ia me ver?! Pense de novo. Eu estou em todo lugar. Assombro seus sonhos."
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Hum. Este aqui vai precisar de mais umas molhadinhas no meu leite desnatado.",
+    "Não chega a ser \"icônico\", mas serve. Adeus!",
+    "Este é o Gene dos biscoitos. É ok."
+   ],
+   "barksPositive": [
+    "Posso ser dentista, mas danem-se meus dentes! Isso é delicioso!",
+    "Meu amigo Todd ia adorar isso!",
+    "Isso é tão bom que fez um vinco a mais na minha calça cáqui!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Por acaso vocês não teriam algo desta variedade, teriam?",
+    "Ahhh, vou ser um menino mau e pedir algo assim:",
+    "Não que eu mereça, mas poderia me dar algo assim?"
+   ],
+   "colors": "GENE",
+   "cookieTypes": "GENE",
+   "id": "114519",
+   "key": "Gene",
+   "name": "Gene",
+   "redrawBarksIntro": [
+    ".."
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    ".."
+   ],
+   "redrawBarksPositive": [
+    ".."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    ".."
+   ],
+   "shapes": "GENE",
+   "sprinkleTypes": "GENE",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Não she mexa nem um múshculo. Tem uma vespa-de-fogo amazônica em você! E ela é DESHLUMBRANTE!",
+    "Eshte eshpécime she chama \"Hydrapincera venomaxima.\" Mas eu chamo ele de \"amigo\"!",
+    "Mais oito horas de obshervação de cashulo concluídas! Eshte é o melhor dia DA VIDA!"
+   ],
+   "barksNegative": [
+    "……………………..........Deshculpa. Eshe barulho de grilo veio do meu grilo."
+   ],
+   "barksNeutral": [
+    "Hum. Parece que eshte eshpécime precisa de mais análishe! Para o Laboratório!",
+    "Vou precisar eshtudar eshte bishcoito mais a fundo... mas minha hipótesh? Delishosidade!",
+    "Eshperava algo mais do meu eshtilo... mas acho que vai shervir!"
+   ],
+   "barksPositive": [
+    "Coloração magnífica. Morfologia ESHPLÊNDIDA. Eshte bishcoito é o eshpécime perfeito!",
+    "Fantáshtico! Quando eu deshcobrir uma eshpécie nova de inseto, vou dar o sheu nome!",
+    "Pelos besourinhos saltitantes, eshte bishcoito é mais fashinante que a taxonomia da moshca-da-fruta! Obrigado!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Eshtou procurando a eshquiva borboleta-de-chifre-grande, e ela shó come bishcoitos assim:",
+    "Eshtou cuidando de uma rara Aranha-Gritadeira do Nordeshte. A dieta dela é de bishcoitos assim:",
+    "Enquanto eu faço furinhos de ar pra eshta mariposa-gritadora coberta de agulhas, podem fazer um bishcoito assim?"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114520",
+   "key": "Frog",
+   "name": "Artur Ópode",
+   "redrawBarksIntro": [
+    "Como a humilde larva que sai renovada da crishálida, eu retornei!",
+    "Como a poderosa shigarra que shai a cada 13 anos, eu voltei pela MINHA dúzia de padeiro!",
+    "Acho que perdi meus bishouros-eshcorpião-shaltadores por aqui. Mas não she preocupem, eles she reproduzem rápido!"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Eba! Vou jogar isto na calçada e ver as formigas she amontoarem!",
+    "Me avishem se precisarem de dedetização! Meu método é fazer amizade com eles!"
+   ],
+   "redrawBarksPositive": [
+    "Comemoro eshte bishcoito com o chamado de acashalamento do pernilongo-lanoso da Antártida: bzz bzz!",
+    "Vou moshtrar isto pro Clube 'Insheto É o Melhor'. Eu shou o preshidente, e todo mundo é shócio!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Queria coletar outra amoshtra daqueles bishcoitos, mas deshta vez mais assim:",
+    "Eshtes bishcoitos vão passar por uma METAMORFOSHE!! Deixem eles mais assim:",
+    "Como inshetos trocando de pele, eshtes bishcoitos vão evoluir! Deixem eles mais assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "FIRST",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Olá, seus suflês murchos! O rei do sonho de padaria chegou!",
+    "A Mu-nique e eu temos um acordo em que vocês cobrem minhas roscas! Minhas rosquinhas, claro!",
+    "Como vão? Este lugar parecia tão triste por fora que eu tive que ver se era triste por dentro também!"
+   ],
+   "barksNegative": [],
+   "barksNeutral": [
+    "Ah, esses não são nada de mais. Mas valeu a pena atrapalhar o dia de vocês! Tchauzinho!",
+    "Trabalho ofensivo! Eu chamaria vocês de arqui-inimigos, mas pra isso teriam que ser bons no que fazem.",
+    "Esses não são nenhum sonho, mas vou levar mesmo assim! Tchau-tchau!"
+   ],
+   "barksPositive": [
+    "Ora, vejam só! Isso é ótimo! Talvez vocês ainda escapem da falência!",
+    "Pode crer! São rosquinhas deliciosas! E não tô só te dando cobertura!",
+    "Ótimo trabalho, campeão. Fica comigo que ainda faço de você um empreendedor de sucesso!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "A gente tá sobrecarregado lá na loja de rosquinhas, então dá pra fazer uma fornada pra mim? Assim:",
+    "Preciso que vocês decorem uma fornada dos meus produtos, se não se importam. Algo nesta linha:",
+    "Vou terceirizar umas rosquinhas pra vocês, tá? Façam com isto em mente:"
+   ],
+   "colors": "DONUT",
+   "cookieTypes": "DONUT",
+   "id": "114521",
+   "key": "DonutMan",
+   "name": "R.R. Rosquinha",
+   "redrawBarksIntro": [
+    ".."
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    ".."
+   ],
+   "redrawBarksPositive": [
+    ".."
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    ".."
+   ],
+   "shapes": "DONUT",
+   "sprinkleTypes": "DONUT",
+   "type": "SPECIAL",
+   "weights": "DEFAULT"
+  },
+  {
+   "barksIntro": [
+    "Olá! Pergunta: vocês fazem bufê de aniversário? Ótimo, tenho 37 chegando!",
+    "Que padaria fofa! Eu, minha esposa e nossas dezenas de filhos podíamos morar aqui? Brincadeira... talvez.",
+    "Noite looonga. Dois dos meninos perderam as asinhas de leite! Que tal um docinho pra mim e pra patroa?"
+   ],
+   "barksNegative": [
+    "Sem querer ofender, mas isto é o paninho de arroto dos doces."
+   ],
+   "barksNeutral": [
+    "Vou dizer o que eu digo pros meus filhos: pelo menos você tentou!",
+    "Ficou tão bom quanto um desenho dos meus filhos! Não é um elogio."
+   ],
+   "barksPositive": [
+    "Uau! Este biscoito tem gosto da lua de mel minha e da minha esposa: curtinha (que nem amanteigado)!",
+    "Esses são ótimos! Vocês poderiam fazer uns dois mil pras muitas vendas de bolo da escola dos meus filhos?",
+    "Eu comeria esses o dia inteiro! Imagina só? Eu, com um dia só pra mim?? Rá!"
+   ],
+   "barksReceived": [],
+   "barksSetup": [
+    "Amigão, você é puro potencial. Acredito que você consegue me fazer um biscoito assim:",
+    "Muito bem, criança, aqui vai sua lição de casa. Por favor, me faz algo assim:",
+    "Eu nunca escolho favoritos, mas ia adorar se você me fizesse um biscoito assim:"
+   ],
+   "colors": "DEFAULT",
+   "cookieTypes": "DEFAULT",
+   "id": "114522",
+   "key": "Pixi",
+   "name": "Sra. Pixi",
+   "redrawBarksIntro": [
+    "Posso pegar outro biscoito? Preciso de energia antes de assistir cinco horas de desenho animado.",
+    "Bem que eu queria mais uns minutos conversando com adultos. Que tal outro biscoito?"
+   ],
+   "redrawBarksNegative": [],
+   "redrawBarksNeutral": [
+    "Tá ok. Mas sabe de uma coisa? Biscoitos \"ok\" também merecem um \"obrigado\"!"
+   ],
+   "redrawBarksPositive": [
+    "Esse biscoito merece um troféu! Me avisa se quiser um, sou cliente fidelidade da Casa do Troféu!",
+    "Esse biscoito tava tão bom que me fez esquecer das minhas obrigações! Ai, não!! Minhas obrigações!!!"
+   ],
+   "redrawBarksReceived": [],
+   "redrawBarksSetup": [
+    "Tá bom, amigão, deixa a mamãe orgulhosa! Pega um biscoito anterior e mistura com isto:",
+    "Hora de pensar fora da caixinha e pintar DENTRO das linhas. Pega um biscoito e mistura com isto:",
+    "Hora de um biscoito de segunda mão! Pega um biscoito que já existe e deixa assim:"
+   ],
+   "shapes": "DEFAULT",
+   "sprinkleTypes": "DEFAULT",
+   "type": "SECOND",
+   "weights": "DEFAULT"
+  }
+ ]
+}

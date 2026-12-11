@@ -1,0 +1,3332 @@
+{
+ "content": [
+  {
+   "countrySpecific": true,
+   "id": "111399",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "À Meia-Noite Levarei Sua Alma",
+        "Esta Noite Encarnarei no Teu Cadáver",
+        "O Estranho Mundo de Zé do Caixão",
+        "O Despertar da Besta",
+        "Exorcismo Negro",
+        "Delírios de um Anormal"
+       ],
+       "category": "Filme com Zé do Caixão (José Mojica Marins)"
+      },
+      {
+       "answers": [
+        "Beautiful Ghosts",
+        "Who’s Afraid of Little Old Me?",
+        "Better Than Revenge",
+        "Death by a Thousand Cuts",
+        "No Body, No Crime",
+        "The Smallest Man Who Ever Lived"
+       ],
+       "category": "Música da Taylor Swift"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "August",
+        "Enchanted",
+        "Cardigan",
+        "Gasoline",
+        "Midnight Rain",
+        "Snow on the Beach"
+       ],
+       "category": "Música da Taylor Swift"
+      },
+      {
+       "answers": [
+        "Lar Doce Lar",
+        "Chuva no Campo",
+        "Coquetel de Fogueira",
+        "Flores do Deserto",
+        "Couro",
+        "Fuga para a Praia"
+       ],
+       "category": "Aroma de Vela Perfumada"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Encarnação do Demônio",
+        "A Praga",
+        "Inferno Carnal",
+        "Trilogia de Terror",
+        "As Fábulas Negras",
+        "O Segredo da Múmia"
+       ],
+       "category": "Filme com Zé do Caixão (José Mojica Marins)"
+      },
+      {
+       "answers": [
+        "Noite de Verão",
+        "Abóbora com Laranja-Sanguínea",
+        "Poção de Bruxa",
+        "Orquídea Selvagem",
+        "Um Lugar Calmo e Tranquilo",
+        "Fuga para a Praia"
+       ],
+       "category": "Aroma de Vela Perfumada"
+      }
+     ]
+    }
+   ],
+   "theme": "CEMETERY"
+  },
+  {
+   "countrySpecific": true,
+   "id": "111455",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Nolan Chance",
+        "Fletcher Kane",
+        "Turk",
+        "Cabbie",
+        "Castaway Jonesy",
+        "Willow"
+       ],
+       "category": "Personagem de Fortnite"
+      },
+      {
+       "answers": [
+        "Pip",
+        "Dodger",
+        "Quilp",
+        "Sydney Carton",
+        "Heep",
+        "Master Bates"
+       ],
+       "category": "Personagem de Charles Dickens"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Gut Bomb",
+        "Splode",
+        "Crustina",
+        "Grimbles",
+        "Big Dill",
+        "Cobb"
+       ],
+       "category": "Personagem de Fortnite"
+      },
+      {
+       "answers": [
+        "Surpresa",
+        "Ping Pong",
+        "Ploc",
+        "Confeti",
+        "Mania",
+        "Fricote"
+       ],
+       "category": "Guloseima dos Anos 80/90 que Saiu de Linha"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Diplomata",
+        "Feitiço",
+        "Sedução",
+        "Huevitos",
+        "Rocky",
+        "Croquete"
+       ],
+       "category": "Guloseima dos Anos 80/90 que Saiu de Linha"
+      },
+      {
+       "answers": [
+        "Sowerberry",
+        "Jerry Cruncher",
+        "Creakle",
+        "Mealy Potatoes",
+        "Noggs",
+        "P. Toots"
+       ],
+       "category": "Personagem de Charles Dickens"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "112265",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Esquadrão da Vingança",
+        "Metallo",
+        "Bizarro",
+        "Banshee Prateada",
+        "Caveira Atômica",
+        "Blaze & Satanus"
+       ],
+       "category": "Vilões do Superman"
+      },
+      {
+       "answers": [
+        "The Brain Busters",
+        "The Ultimate Warrior",
+        "Mr. Perfect",
+        "The Miz",
+        "Sergeant Slaughter",
+        "The Undertaker"
+       ],
+       "category": "Lutadores da WWE"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "O Reformatório Nickel",
+        "Tinkers",
+        "A Estrada",
+        "Lonesome Dove",
+        "The Killer Angels",
+        "The Magnificent Ambersons"
+       ],
+       "category": "Romances Vencedores do Pulitzer"
+      },
+      {
+       "answers": [
+        "Mankind",
+        "The New Day",
+        "The Fabulous Freebirds",
+        "Big Show",
+        "The Heartbreak Kid",
+        "Edge"
+       ],
+       "category": "Lutadores da WWE"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Night Watch",
+        "Demon Copperhead",
+        "O Simpatizante",
+        "The Fixer",
+        "Laughing Boy",
+        "Arrowsmith"
+       ],
+       "category": "Romances Vencedores do Pulitzer"
+      },
+      {
+       "answers": [
+        "Parasita",
+        "Apocalypse",
+        "Rainha Inseto",
+        "Mercy Graves",
+        "Brincalhão",
+        "Bloodsport"
+       ],
+       "category": "Vilão do Superman"
+      }
+     ]
+    }
+   ],
+   "theme": "MOUNTAIN"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112271",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "A Marca",
+        "A Vida em Si",
+        "Oldboy: Dias de Vingança",
+        "Jumper",
+        "O Cara",
+        "187"
+       ],
+       "category": "Filme com Samuel L. Jackson"
+      },
+      {
+       "answers": [
+        "Misery",
+        "Her Majesty",
+        "Now and Then",
+        "Shout",
+        "Get Back",
+        "Glass Onion"
+       ],
+       "category": "Música dos Beatles"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Help",
+        "Yesterday",
+        "Girl",
+        "Revolution",
+        "Because",
+        "Something"
+       ],
+       "category": "Música dos Beatles"
+      },
+      {
+       "answers": [
+        "União",
+        "Deus",
+        "Fé",
+        "Pluralista",
+        "Domingos",
+        "Harmonia"
+       ],
+       "category": "Palavra da Constituição Brasileira"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Violação de Conduta",
+        "Espiral: O Legado de Jogos Mortais",
+        "Vidro",
+        "Ameaça Terrorista",
+        "1408",
+        "Corpo Fechado"
+       ],
+       "category": "Filme com Samuel L. Jackson"
+      },
+      {
+       "answers": [
+        "Justiça",
+        "Dever",
+        "Execução",
+        "Sete",
+        "Invasão",
+        "Moeda"
+       ],
+       "category": "Palavra da Constituição Brasileira"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112285",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Sou indecente, que comece a festa",
+        "Por que você ia querer me testar?",
+        "Eu vim pra arrasar",
+        "Mantenha sempre a classe",
+        "Só alguém de verdade conseguiria me domar",
+        "Eu vivo pra poder morrer com você"
+       ],
+       "category": "Letra da Beyoncé"
+      },
+      {
+       "answers": [
+        "Preciso ser cruel só para ser bondoso",
+        "Que sejamos melhores estranhos",
+        "Vamos matar todos os advogados",
+        "Homens de poucas palavras são os melhores homens",
+        "O princípio e o fim de tudo",
+        "O que está feito não pode ser desfeito"
+       ],
+       "category": "Citação de Shakespeare"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Seja VOCÊ",
+        "Crie uma pequena polêmica",
+        "Não pare até sentir orgulho",
+        "Compre os dois",
+        "Tudo bem não dar conta de tudo",
+        "Não dá pra escrever “sobremesa” sem “mesa”"
+       ],
+       "category": "Mensagem em Embalagem de Chocolate"
+      },
+      {
+       "answers": [
+        "Bota uma aliança no dedo",
+        "Ninguém pode me julgar além de mim",
+        "Eu sou única",
+        "Única, é isso que você é",
+        "De agora em diante, vou ser minha melhor amiga",
+        "Eu floresço e cresço tão linda"
+       ],
+       "category": "Letra da Beyoncé"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Satisfaça todas as suas vontades",
+        "Você nunca é velho demais, e nunca é tarde demais",
+        "Abrace a luz do sol",
+        "Sempre há tempo para o amor",
+        "Preocupação desperdiça sabedoria",
+        "Quem dá com alegria tem a alegria como recompensa"
+       ],
+       "category": "Mensagem em Embalagem de Chocolate"
+      },
+      {
+       "answers": [
+        "Nem tudo que reluz é ouro",
+        "A brevidade é a alma da sagacidade",
+        "Odiamos aquilo que muitas vezes tememos",
+        "O mundo inteiro é um palco",
+        "Vou usar meu coração na manga",
+        "Não há herança tão rica quanto a honestidade"
+       ],
+       "category": "Citação de Shakespeare"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112666",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Lava Jato",
+        "Carne Fraca",
+        "Satiagraha",
+        "Zelotes",
+        "Spoofing",
+        "Greenfield"
+       ],
+       "category": "Operação da Polícia Federal"
+      },
+      {
+       "answers": [
+        "Sienna",
+        "Origin",
+        "Gaia",
+        "Tank",
+        "Crown",
+        "Sequoia"
+       ],
+       "category": "Modelos de Carro da Toyota"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Montezum",
+        "Katapul",
+        "Vurang",
+        "Giranda Mundi",
+        "Rio Bravo",
+        "Spleshi"
+       ],
+       "category": "Atração do Hopi Hari"
+      },
+      {
+       "answers": [
+        "Celsior",
+        "Sprinter",
+        "Vista",
+        "Macho",
+        "Space Cruiser",
+        "Scepter"
+       ],
+       "category": "Modelos de Carro da Toyota"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Castelo de Areia",
+        "Monte Carlo",
+        "Calicute",
+        "Sanguessuga",
+        "Navalha",
+        "Furna da Onça"
+       ],
+       "category": "Operação da Polícia Federal"
+      },
+      {
+       "answers": [
+        "Simulákron",
+        "Ekatomb",
+        "Vulaviking",
+        "Hadikali",
+        "Ghosti Hotel",
+        "Jambalaia"
+       ],
+       "category": "Atração do Hopi Hari"
+      }
+     ]
+    }
+   ],
+   "theme": "DESERT"
+  },
+  {
+   "id": "112677",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "The Lonely",
+        "Living Doll",
+        "The Chaser",
+        "The Man in the Bottle",
+        "It’s a Good Life",
+        "Mute"
+       ],
+       "category": "Episódios de [i]Além da Imaginação[/i]"
+      },
+      {
+       "answers": [
+        "The Town",
+        "Red Terror",
+        "Baptized in Fear",
+        "Dark Times",
+        "The Hills",
+        "In the Night"
+       ],
+       "category": "Músicas do The Weeknd"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Four O’Clock",
+        "Mirror Image",
+        "Dust",
+        "Shadow Play",
+        "Static",
+        "Still Valley"
+       ],
+       "category": "Episódios de [i]Além da Imaginação[/i]"
+      },
+      {
+       "answers": [
+        "Always Morphing",
+        "Behind the Glass",
+        "Wink of Sleep",
+        "Seize the Minute",
+        "In Plane View",
+        "In the Time Zone"
+       ],
+       "category": "Cores de Esmalte da Essie"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Tell Your Friends",
+        "As You Are",
+        "Niagara Falls",
+        "Snowchild",
+        "Blinding Lights",
+        "True Colors"
+       ],
+       "category": "Músicas do The Weeknd"
+      },
+      {
+       "answers": [
+        "Catch a Vibe",
+        "Check Your Baggage",
+        "Daily Grind",
+        "Crave the Chaos",
+        "Hands in the Air",
+        "Strut With It"
+       ],
+       "category": "Cores de esmalte da Essie"
+      }
+     ]
+    }
+   ],
+   "theme": "CEMETERY"
+  },
+  {
+   "id": "112685",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Shadowshaper",
+        "Cidade dos Ossos",
+        "Graceling",
+        "Lightlark",
+        "Caraval",
+        "Six of Crows"
+       ],
+       "category": "Livros Jovem Adulto (YA)"
+      },
+      {
+       "answers": [
+        "Immortal",
+        "Children of Bodom",
+        "Sepultura",
+        "Morbid Angel",
+        "Darkthrone",
+        "Iced Earth"
+       ],
+       "category": "Bandas de Heavy Metal"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Dio",
+        "Gorguts",
+        "Emperor",
+        "At the Gates",
+        "White Zombie",
+        "Mercyful Fate"
+       ],
+       "category": "Bandas de Heavy Metal"
+      },
+      {
+       "answers": [
+        "Dono da Raia",
+        "Quarteto de Cordas",
+        "Voador Magee",
+        "Bal a Bali",
+        "Belo Acteon",
+        "Top Hat"
+       ],
+       "category": "Cavalos Vencedores do Grande Prêmio Brasil"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Caraval",
+        "Maze Runner: Correr ou Morrer",
+        "Coração de Tinta",
+        "A Rainha Vermelha",
+        "Wings of Starlight",
+        "Lendários"
+       ],
+       "category": "Livros Jovem Adulto (YA)"
+      },
+      {
+       "answers": [
+        "Mossoró",
+        "Albatroz",
+        "Narvik",
+        "Jeune-Turc",
+        "Didimo",
+        "Moryba"
+       ],
+       "category": "Cavalos Vencedores do Grande Prêmio Brasil"
+      }
+     ]
+    }
+   ],
+   "theme": "MOUNTAIN"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112698",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Noite com Estrelas",
+        "Mulher com a Palma Virada para Cima",
+        "Coração Anatômico",
+        "Táxi se Aproximando",
+        "Mulheres com Orelhas de Coelho",
+        "Rosto Angustiado"
+       ],
+       "category": "Nome Oficial de Emoji"
+      },
+      {
+       "answers": [
+        "Homem de Cabelo Preto",
+        "Mulher Reclinada",
+        "Onda se Aproximando",
+        "Homem Pesando Ouro",
+        "Mulher com um Gato"
+       ],
+       "category": "Obra de Arte do Museu Met"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Soldado a Cavalo",
+        "Jenny, a Pirata",
+        "Um Pastor e um Cavaleiro numa Estrada do Campo",
+        "Exorcista de Demônios",
+        "Duas Jovens Camponesas",
+        "Pã Tocando Flauta"
+       ],
+       "category": "Obra de Arte do Museu Met"
+      },
+      {
+       "answers": [
+        "Gata das Forças Especiais",
+        "Capitão de Iate",
+        "Bobo da Corte Assustador",
+        "Templário Medieval",
+        "Roupão de Casanova",
+        "Rei Nobre"
+       ],
+       "category": "Fantasia de Loja de Halloween"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Tratador de Zoológico",
+        "Entregador",
+        "Padre",
+        "Árbitro",
+        "Faraó",
+        "Colegial"
+       ],
+       "category": "Fantasia de Loja de Halloween"
+      },
+      {
+       "answers": [
+        "Mulher com Lenço na Cabeça",
+        "Operária",
+        "Cientista Mulher",
+        "Supervilão Homem",
+        "Gênio",
+        "Guaxinim"
+       ],
+       "category": "Nome Oficial de Emoji"
+      }
+     ]
+    }
+   ],
+   "theme": "MOUNTAIN"
+  },
+  {
+   "id": "112753",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Barotrauma",
+        "Doença de Devic",
+        "Língua Geográfica",
+        "Brotoeja",
+        "Língua Presa",
+        "Dedo em Gatilho"
+       ],
+       "category": "Condição Médica (segundo a Mayo Clinic)"
+      },
+      {
+       "answers": [
+        "Augúrio",
+        "Pele de Árvore",
+        "Toque Arrepiante",
+        "Visão no Escuro",
+        "Bordão Místico",
+        "Respirar na Água"
+       ],
+       "category": "Magia de Dungeons & Dragons (5ª Edição)"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Trismo",
+        "Pé Torto",
+        "Pé Chato",
+        "Dedo em Martelo",
+        "Joelho de Saltador",
+        "Yips"
+       ],
+       "category": "Condição Médica (segundo a Mayo Clinic)"
+      },
+      {
+       "answers": [
+        "Carioca",
+        "Hully Gully",
+        "Watusi",
+        "Caramelldansen",
+        "Shoulder Lean",
+        "Harlem Shake"
+       ],
+       "category": "Dança da Moda"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Thunder Clap",
+        "Bump",
+        "Time Warp",
+        "Daggering",
+        "Dutty Wine",
+        "Shoot"
+       ],
+       "category": "Dança da Moda"
+      },
+      {
+       "answers": [
+        "Mãos Flamejantes",
+        "Arrombar",
+        "Relâmpago",
+        "Passos Longos",
+        "Passo Nebuloso",
+        "Patas de Aranha"
+       ],
+       "category": "Magia de Dungeons & Dragons (5ª Edição)"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112754",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Pedra",
+        "Fantasma",
+        "Dragão",
+        "Fada",
+        "Psíquico",
+        "Inseto"
+       ],
+       "category": "Tipo de Pokémon"
+      },
+      {
+       "answers": [
+        "Nino",
+        "Zequinha",
+        "Pedro",
+        "Biba",
+        "Penélope",
+        "Celeste"
+       ],
+       "category": "Personagens de [i]Castelo Rá-Tim-Bum[/i] (anos 90)"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Fogo",
+        "Aço",
+        "Pássaro",
+        "Sombrio",
+        "Elétrico",
+        "Venenoso"
+       ],
+       "category": "Tipo de Pokémon"
+      },
+      {
+       "answers": [
+        "Timão",
+        "Verdão",
+        "Peixe",
+        "Mengão",
+        "Fogão",
+        "Raposa"
+       ],
+       "category": "Apelido de Clube Brasileiro de Futebol"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Colorado",
+        "Furacão",
+        "Vozão",
+        "Papão",
+        "Coxa",
+        "Vascão"
+       ],
+       "category": "Apelido de Clube Brasileiro de Futebol"
+      },
+      {
+       "answers": [
+        "Morgana",
+        "Bongô",
+        "Etevaldo",
+        "Caipora",
+        "Tíbio",
+        "Dr. Abobrinha"
+       ],
+       "category": "Personagens do [i]Castelo Rá-Tim-Bum[/i]"
+      }
+     ]
+    }
+   ],
+   "theme": "CEMETERY"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112889",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Altair",
+        "Bellatrix",
+        "Castula",
+        "Vega",
+        "Pollux"
+       ],
+       "category": "Nome de Estrela"
+      },
+      {
+       "answers": [
+        "Dralion",
+        "Alegria",
+        "Quidam",
+        "Ka",
+        "Zarkana"
+       ],
+       "category": "Espetáculo do Cirque du Soleil"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Abrilada",
+        "Humatin",
+        "Revatio",
+        "Septra",
+        "Elelyso"
+       ],
+       "category": "Remédio da Pfizer"
+      },
+      {
+       "answers": [
+        "Zumanity",
+        "Varekai",
+        "Saltimbanco",
+        "O",
+        "Luzia"
+       ],
+       "category": "Espetáculo do Cirque du Soleil"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Mirzam",
+        "Rigel",
+        "Syrma",
+        "Adhil",
+        "Chara"
+       ],
+       "category": "Nome de Estrela"
+      },
+      {
+       "answers": [
+        "Xalatan",
+        "Geodon",
+        "Eliquis",
+        "Eraxis",
+        "Calan"
+       ],
+       "category": "Remédios da Pfizer"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "112985",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Banzai Drop",
+        "Sweet Chin Music",
+        "3D",
+        "Attitude Adjustment",
+        "Hell’s Gate",
+        "Glam Slam"
+       ],
+       "category": "Golpes de Finalização do Wrestling"
+      },
+      {
+       "answers": [
+        "Guaraná Antarctica",
+        "Guaraná Jesus",
+        "Cajuína São Geraldo",
+        "Mineirinho",
+        "Itubaína",
+        "Baré"
+       ],
+       "category": "Refrigerante Brasileiro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "RKO",
+        "Razor’s Edge",
+        "F-5",
+        "Rock Bottom",
+        "Frog Splash",
+        "Batista Bomb"
+       ],
+       "category": "Golpes de Finalização do Wrestling"
+      },
+      {
+       "answers": [
+        "Overlord",
+        "Aurora Vermelha",
+        "Tempestade no Deserto",
+        "Barbarossa",
+        "Dínamo",
+        "Beastmaster"
+       ],
+       "category": "Codinomes de Operações Militares"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Dolly",
+        "Pureza",
+        "Sukita",
+        "Kuat",
+        "Soda Limonada",
+        "H2OH!"
+       ],
+       "category": "Refrigerante Brasileiro"
+      },
+      {
+       "answers": [
+        "Rolling Thunder",
+        "Fúria Urgente",
+        "Ira de Deus",
+        "Drácula",
+        "Power Geyser",
+        "Filhote de Leão"
+       ],
+       "category": "Codinomes de Operações Militares"
+      }
+     ]
+    }
+   ],
+   "theme": "FOREST"
+  },
+  {
+   "id": "112986",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Alaïa",
+        "Moschino",
+        "Celine",
+        "DSQUARED2",
+        "Givenchy",
+        "Loewe"
+       ],
+       "category": "Grife de Moda"
+      },
+      {
+       "answers": [
+        "Hooli",
+        "Weyland-Yutani",
+        "Blue Sun",
+        "InGen",
+        "Hyperion",
+        "Shinra"
+       ],
+       "category": "Corporação Maligna Fictícia"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Balmain",
+        "Burberry",
+        "Chloé",
+        "Fendi",
+        "Lanvin",
+        "Moncler"
+       ],
+       "category": "Grife de Moda"
+      },
+      {
+       "answers": [
+        "Bennifer",
+        "Speidi",
+        "Kimye",
+        "Spederline",
+        "Zanessa",
+        "Zigi"
+       ],
+       "category": "Apelido de Casal de Famosos"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Globex",
+        "Lexcorp",
+        "Biosyn",
+        "Oscorp",
+        "Vault-Tec",
+        "UAC"
+       ],
+       "category": "Corporação Maligna Fictícia"
+      },
+      {
+       "answers": [
+        "Brangelina",
+        "Jelena",
+        "Robsten",
+        "Desilu",
+        "Shefani",
+        "Swelce"
+       ],
+       "category": "Apelido de Casal de Famosos"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "113097",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Mute City",
+        "Wild Woods",
+        "Big Blue",
+        "Grumble Volcano",
+        "Donut Plains",
+        "Sunshine Airport"
+       ],
+       "category": "Pistas de [i]Mario Kart[/i]"
+      },
+      {
+       "answers": [
+        "Níquel Náusea",
+        "Piratas do Tietê",
+        "Armandinho",
+        "Malvados",
+        "Geraldão",
+        "Radical Chic"
+       ],
+       "category": "Tirinhas Brasileiras"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Rainha da Sucata",
+        "Explode Coração",
+        "Vamp",
+        "Kubanacan",
+        "Fera Ferida",
+        "Mandala"
+       ],
+       "category": "Novelas da Globo"
+      },
+      {
+       "answers": [
+        "Maple Treeway",
+        "Delfino Square",
+        "Broken Pier",
+        "Dolphin Shoals",
+        "Desert Hills",
+        "Twisted Mansion"
+       ],
+       "category": "Pistas de [i]Mario Kart[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Rê Bordosa",
+        "Los Três Amigos",
+        "Aline",
+        "Fradim",
+        "Wood & Stock",
+        "Um Sábado Qualquer"
+       ],
+       "category": "Tirinhas Brasileiras"
+      },
+      {
+       "answers": [
+        "Que Rei Sou Eu?",
+        "Barriga de Aluguel",
+        "Top Model",
+        "Deus nos Acuda",
+        "Sassaricando",
+        "Bang Bang"
+       ],
+       "category": "Novelas da Globo"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113140",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Biquíni de Abelhas",
+        "Patins a Jato",
+        "Triturador de Madeira",
+        "Dancinha no Bungee Jump",
+        "Turbina de Avião",
+        "Raio-X do Bumbum"
+       ],
+       "category": "Proeza do [i]Jackass[/i]"
+      },
+      {
+       "answers": [
+        "Naked and Famous",
+        "Corpse Reviver No. 2",
+        "Monkey Gland",
+        "Jungle Bird",
+        "Rusty Nail",
+        "Zombie"
+       ],
+       "category": "Coquetel"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Indy Nosebone",
+        "Kickflip",
+        "Melon",
+        "Fandangle",
+        "Big Hitter II",
+        "Wall Plant"
+       ],
+       "category": "Manobra do [i]Tony Hawk’s Pro Skater[/i]"
+      },
+      {
+       "answers": [
+        "Bee’s Knees",
+        "French 75",
+        "Grasshopper",
+        "Moscow Mule",
+        "Paper Plane",
+        "Sidecar"
+       ],
+       "category": "Coquetel"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Cortes de Papel",
+        "Corda Bamba sobre Jacarés",
+        "Cabo de Guerra de BMX",
+        "O “Toca Aqui”",
+        "O Anzol",
+        "Prenda o Rabo no Burro"
+       ],
+       "category": "Proeza do [i]Jackass[/i]"
+      },
+      {
+       "answers": [
+        "Pizza Guy",
+        "Coffin",
+        "Hospital Flip",
+        "Switcheroo",
+        "Rocket Air",
+        "Benihana"
+       ],
+       "category": "Manobra do [i]Tony Hawk’s Pro Skater[/i]"
+      }
+     ]
+    }
+   ],
+   "theme": "MOUNTAIN",
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "id": "113142",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "O Talismã",
+        "O Homem do Cortador de Grama",
+        "Doutor Sono",
+        "Outsider",
+        "O Concorrente",
+        "Mr. Mercedes"
+       ],
+       "category": "História de Stephen King"
+      },
+      {
+       "answers": [
+        "O Fenômeno",
+        "O Imperador",
+        "O Bruxo",
+        "O Baixinho",
+        "O Animal",
+        "O Doutor"
+       ],
+       "category": "Apelido de Craque Brasileiro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "A Zona Morta",
+        "Christine",
+        "O Macaco",
+        "Trocas Macabras",
+        "Achados e Perdidos",
+        "Não Pisque"
+       ],
+       "category": "História de Stephen King"
+      },
+      {
+       "answers": [
+        "O Farol",
+        "A Despedida",
+        "Clímax",
+        "Faça Ela Voltar",
+        "A Bruxa",
+        "Sob a Pele"
+       ],
+       "category": "Filme da A24"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Galinho de Quintino",
+        "Anjo de Pernas Tortas",
+        "Enciclopédia do Futebol",
+        "Diamante Negro",
+        "Canhotinha de Ouro",
+        "O Divino"
+       ],
+       "category": "Apelido de Craque Brasileiro"
+      },
+      {
+       "answers": [
+        "Garra de Ferro",
+        "O Brutalista",
+        "The Sixth",
+        "A Lenda do Cavaleiro Verde",
+        "Saint Maud",
+        "A Rota Selvagem"
+       ],
+       "category": "Filme da A24"
+      }
+     ]
+    }
+   ],
+   "theme": "CEMETERY"
+  },
+  {
+   "countrySpecific": true,
+   "id": "113280",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Baba de Moça",
+        "Papo de Anjo",
+        "Olho de Sogra",
+        "Maria-Mole",
+        "Toucinho do Céu",
+        "Bom-Bocado"
+       ],
+       "category": "Doce Brasileiro"
+      },
+      {
+       "answers": [
+        "Alaska",
+        "June Jambalaya",
+        "Shea Couleé",
+        "Silky Nutmeg Ganache",
+        "Honey Davenport",
+        "BenDeLaCreme"
+       ],
+       "category": "Participante de [i]RuPaul’s Drag Race[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Romeu e Julieta",
+        "Suspiro",
+        "Quindim",
+        "Beijinho",
+        "Cartola",
+        "Pé de Moleque"
+       ],
+       "category": "Doce Brasileiro"
+      },
+      {
+       "answers": [
+        "Sévérine",
+        "Mary Goodnight",
+        "Moneypenny",
+        "Gala Brand",
+        "Honey Ryder",
+        "Solitaire"
+       ],
+       "category": "Bond Girl"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Jiggly Caliente",
+        "Jinkx Monsoon",
+        "Serena ChaCha",
+        "Hormona Lisa",
+        "Nymphia Wind",
+        "Kahmora Hall"
+       ],
+       "category": "Participante de [i]RuPaul’s Drag Race[/i]"
+      },
+      {
+       "answers": [
+        "Wai Lin",
+        "Kissy Suzuki",
+        "Pussy Galore",
+        "Vesper Lynd",
+        "Tatiana Romanova",
+        "Giacinta “Jinx” Johnson"
+       ],
+       "category": "Bond Girl"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "id": "113281",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Industrial",
+        "Helix",
+        "Orbital",
+        "Auricle",
+        "Tragus",
+        "Antitragus"
+       ],
+       "category": "Tipo de Piercing de Orelha"
+      },
+      {
+       "answers": [
+        "Ratchet",
+        "Arcee",
+        "Hound",
+        "Jazz",
+        "Sideswipe",
+        "Galvatron"
+       ],
+       "category": "Personagem de [i]Transformers[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Snakebite",
+        "Lóbulo",
+        "Scapha",
+        "Daith",
+        "Conch",
+        "Snug"
+       ],
+       "category": "Tipo de Piercing de Orelha"
+      },
+      {
+       "answers": [
+        "Rastrilho",
+        "Talude",
+        "Latrina",
+        "Masmorra",
+        "Janela de Sacada",
+        "Balcão de Matacães"
+       ],
+       "category": "Parte de Castelo Medieval"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Ironhide",
+        "Wheeljack",
+        "Ramjet",
+        "Grimlock",
+        "Cliffjumper",
+        "Bonecrusher"
+       ],
+       "category": "Personagem de [i]Transformers[/i]"
+      },
+      {
+       "answers": [
+        "Barbacã",
+        "Matacães",
+        "Baluarte",
+        "Revelim",
+        "Buraco da Morte",
+        "Guarita"
+       ],
+       "category": "Parte de Castelo Medieval"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "113282",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Jacqueline Kennedy: Os Anos na Casa Branca",
+        "A Mulher do Século XVIII",
+        "China: Através do Espelho",
+        "Trajes da Índia Real",
+        "O Mundo de Balenciaga"
+       ],
+       "category": "Tema do Met Gala"
+      },
+      {
+       "answers": [
+        "Ratos e Urubus, Larguem Minha Fantasia",
+        "Kizomba, Festa da Raça",
+        "Bum Bum Paticumbum Prugurundum",
+        "Liberdade! Liberdade! Abre as Asas Sobre Nós",
+        "História pra Ninar Gente Grande"
+       ],
+       "category": "Enredo de Escola de Samba"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Dança",
+        "O Homem e o Cavalo",
+        "La Belle Époque",
+        "Deusa: O Estilo Clássico",
+        "Mulheres Americanas de Estilo"
+       ],
+       "category": "Tema do Met Gala"
+      },
+      {
+       "answers": [
+        "Belas da Tarde",
+        "A Garota de Rosa-Chilique",
+        "Oi, Sociedade",
+        "Alguém Muito Especial de Verão",
+        "Último Tango, Depois Paris"
+       ],
+       "category": "Episódio de [i]Gossip Girl: A Garota do Blog[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Peguei um Ita no Norte",
+        "Tupinicópolis",
+        "Fala, Majeté! Sete Chaves de Exu",
+        "Aquarela Brasileira",
+        "Sonho de um Sonho"
+       ],
+       "category": "Enredo de Escola de Samba"
+      },
+      {
+       "answers": [
+        "A Época da Dissonância",
+        "Os Caçadores da Arte Perdida",
+        "O Salão dos Mortos",
+        "Retrato de uma Lady Alexander",
+        "A Fogueira da Vaidade"
+       ],
+       "category": "Episódio de [i]Gossip Girl: A Garota do Blog[/i]"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "113284",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Brooke Taylor-Windham",
+        "Emmett Richmond",
+        "Warner Huntington III",
+        "Vivian Kensington",
+        "Aaron Callahan"
+       ],
+       "category": "Personagem de [i]Legalmente Loira[/i]"
+      },
+      {
+       "answers": [
+        "Jean Wyllys",
+        "Thelma Assis",
+        "Juliette Freire",
+        "Max Porto",
+        "Arthur Aguiar"
+       ],
+       "category": "Campeão do [i]Big Brother Brasil[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Enrique Salvatore",
+        "Paulette Bonafonté",
+        "Margot Chapman",
+        "Enid Wexler",
+        "David Kidney"
+       ],
+       "category": "Personagem de [i]Legalmente Loira[/i]"
+      },
+      {
+       "answers": [
+        "Adhemar Ferreira da Silva",
+        "Joaquim Cruz",
+        "Robert Scheidt",
+        "Maurren Maggi",
+        "Sarah Menezes"
+       ],
+       "category": "Medalhista de Ouro Olímpico Brasileiro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Rebeca Andrade",
+        "Ítalo Ferreira",
+        "Isaquias Queiroz",
+        "Thiago Braz",
+        "Rafaela Silva"
+       ],
+       "category": "Medalhista de Ouro Olímpico Brasileiro"
+      },
+      {
+       "answers": [
+        "Gleici Damasceno",
+        "Fernanda Keulla",
+        "Paula von Sperling",
+        "Amanda Meirelles",
+        "Davi Brito"
+       ],
+       "category": "Campeão do [i]Big Brother Brasil[/i]"
+      }
+     ]
+    }
+   ],
+   "theme": "MOUNTAIN"
+  },
+  {
+   "countrySpecific": true,
+   "id": "113289",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "O Escaravelho do Diabo",
+        "O Mistério do Cinco Estrelas",
+        "Um Cadáver Ouve Rádio",
+        "O Caso da Borboleta Atíria",
+        "Enigma na Televisão"
+       ],
+       "category": "Livro da Série Vaga-Lume"
+      },
+      {
+       "answers": [
+        "A Favorita",
+        "Vale Tudo",
+        "Verdades Secretas",
+        "O Outro Lado do Paraíso",
+        "Mulheres Apaixonadas"
+       ],
+       "category": "Novela da Globo"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "O Rapto do Garoto de Ouro",
+        "A Ilha Perdida",
+        "O Mistério dos Morros Dourados",
+        "Doze Horas de Terror",
+        "O Diabo no Porta-Malas"
+       ],
+       "category": "Livro da Série Vaga-Lume"
+      },
+      {
+       "answers": [
+        "Crystal Caper",
+        "Mystery of the Abbey",
+        "Ticket to Ride",
+        "The Vale of Eternity",
+        "The Night Cage"
+       ],
+       "category": "Jogos de Tabuleiro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Paraíso Tropical",
+        "Insensato Coração",
+        "Avenida Brasil",
+        "Senhora do Destino",
+        "Fina Estampa"
+       ],
+       "category": "Novela da Globo"
+      },
+      {
+       "answers": [
+        "Mansions of Madness",
+        "Love is Dead",
+        "Betrayal at House on the Hill",
+        "The Castles of Burgundy",
+        "Deep Regrets"
+       ],
+       "category": "Jogos de Tabuleiro"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "113319",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "A Espiã que Sabia de Menos",
+        "Redenção",
+        "Blitz",
+        "Efeito Dominó",
+        "Caos",
+        "Snatch: Porcos e Diamantes"
+       ],
+       "category": "Filme com Jason Statham"
+      },
+      {
+       "answers": [
+        "For Free?",
+        "XXX",
+        "How Much a Dollar Cost?",
+        "Father Time",
+        "Opposites Attract",
+        "30 for 30"
+       ],
+       "category": "Música do Kendrick Lamar"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Carta Selvagem",
+        "O Código",
+        "13",
+        "Rogue: O Assassino",
+        "Vencendo na Marra",
+        "O Confronto"
+       ],
+       "category": "Filme com Jason Statham"
+      },
+      {
+       "answers": [
+        "Show de Calouros",
+        "Qual É a Música?",
+        "Jogo dos Pontinhos",
+        "Porta da Esperança",
+        "Namoro na TV",
+        "Roda a Roda"
+       ],
+       "category": "Atração do Programa Silvio Santos"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Rich",
+        "Big Shot",
+        "Now or Never",
+        "Count Me Out",
+        "For Sale?",
+        "Good Credit"
+       ],
+       "category": "Música do Kendrick Lamar"
+      },
+      {
+       "answers": [
+        "Topa Tudo por Dinheiro",
+        "Show do Milhão",
+        "Jogo das Três Pistas",
+        "Cuidado com a Buzina",
+        "Não Erre a Letra",
+        "Tentação"
+       ],
+       "category": "Atração do Programa Silvio Santos"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113320",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Alegria",
+        "Boo",
+        "Russell",
+        "Dory",
+        "Hopper",
+        "Buzz"
+       ],
+       "category": "Personagem da Pixar"
+      },
+      {
+       "answers": [
+        "Steeler",
+        "Flint",
+        "Spirit",
+        "Scarlett",
+        "Helix",
+        "Clutch"
+       ],
+       "category": "Personagem de G.I. Joe"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Flecha",
+        "Merida",
+        "Crush",
+        "Gelado",
+        "Remy",
+        "Síndrome"
+       ],
+       "category": "Personagem da Pixar"
+      },
+      {
+       "answers": [
+        "Maverick",
+        "Edsel",
+        "Thunderbird",
+        "Courier",
+        "Durango",
+        "Probe"
+       ],
+       "category": "Veículo da Ford"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Roadblock",
+        "Firefly",
+        "Destro",
+        "Stalker",
+        "Banzai",
+        "Dart"
+       ],
+       "category": "Personagem de G.I. Joe"
+      },
+      {
+       "answers": [
+        "Fiesta",
+        "Contour",
+        "Edge",
+        "Bronco",
+        "Scorpio",
+        "Freestyle"
+       ],
+       "category": "Veículo da Ford"
+      }
+     ]
+    }
+   ],
+   "theme": ""
+  },
+  {
+   "id": "113505",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Shoot-through",
+        "Bom-Dia",
+        "Caminhada do Fazendeiro",
+        "Burpee",
+        "Skin the Cat",
+        "Wall Walk"
+       ],
+       "category": "Exercício de CrossFit"
+      },
+      {
+       "answers": [
+        "Jogar o Bebê",
+        "Estrela de Uma Mão",
+        "Passear com o Cachorro",
+        "Boing-Boing Horizontal",
+        "Montada Houdini",
+        "Brent"
+       ],
+       "category": "Manobra de Ioiô"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Split Jerk",
+        "Hang Snatch",
+        "Levantamento Turco",
+        "Box Jump",
+        "Agachamento Livre",
+        "Thruster"
+       ],
+       "category": "Exercício de CrossFit"
+      },
+      {
+       "answers": [
+        "Arabesco",
+        "Elevação Laço",
+        "Pirueta Layback",
+        "Salto Lutz",
+        "Salto Espacate Russo",
+        "Volta Três"
+       ],
+       "category": "Movimento de Patinação Artística"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Trapézio Duplo",
+        "Armadilha de Perna",
+        "Órbitas por Trás das Costas",
+        "Cata-Vento",
+        "Oito Maluco",
+        "Nó no Cérebro"
+       ],
+       "category": "Manobra de Ioiô"
+      },
+      {
+       "answers": [
+        "Pirueta Camelo",
+        "Espiral da Morte",
+        "Pirueta Cabeleireiro",
+        "Axel Triplo",
+        "Volta Rocker",
+        "Tiro ao Pato"
+       ],
+       "category": "Movimento de Patinação Artística"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113530",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Mongraal",
+        "TheGrefg",
+        "Tarik",
+        "Rubius",
+        "Ibai",
+        "Juansguarnizo"
+       ],
+       "category": "Streamer Famoso da Twitch"
+      },
+      {
+       "answers": [
+        "Lustigt",
+        "Stockholm",
+        "Skruvby",
+        "Varmblixt",
+        "Dejsa",
+        "Nordkisa"
+       ],
+       "category": "Produto da IKEA"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Jynxzi",
+        "Pokimane",
+        "Clix",
+        "Shroud",
+        "Alanzoka",
+        "Sykkuno"
+       ],
+       "category": "Streamer Famoso da Twitch"
+      },
+      {
+       "answers": [
+        "Rodiano",
+        "Ewok",
+        "Zabrak",
+        "Anzellano",
+        "Wookiee",
+        "Sarlacc"
+       ],
+       "category": "Espécie Alienígena de [i]Star Wars[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Kallax",
+        "Tonstad",
+        "Smågöra",
+        "Vattenkar",
+        "Hauga",
+        "Vedbo"
+       ],
+       "category": "Produto da IKEA"
+      },
+      {
+       "answers": [
+        "Gungan",
+        "Togruta",
+        "Jawa",
+        "Hutt",
+        "Tauntaun",
+        "Nautolano"
+       ],
+       "category": "Espécie Alienígena de [i]Star Wars[/i]"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113541",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Hinterland",
+        "Rillington Place",
+        "Wolf Hall",
+        "Shetland",
+        "Virdee",
+        "Wisting"
+       ],
+       "category": "Série Dramática da BBC"
+      },
+      {
+       "answers": [
+        "Harrenhal",
+        "Fosso Cailin",
+        "Terras Fluviais",
+        "Terras da Coroa",
+        "Winterfell",
+        "Monte Chifre"
+       ],
+       "category": "Lugar de [i]Game of Thrones[/i]"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Ridley Road",
+        "Poldark",
+        "Bannan",
+        "Campion",
+        "Granite Harbour",
+        "Middlemarch"
+       ],
+       "category": "Série Dramática da BBC"
+      },
+      {
+       "answers": [
+        "Tetley",
+        "Bigelow",
+        "Typhoo",
+        "Glengettie",
+        "Whittard",
+        "Tavalon"
+       ],
+       "category": "Marca de Chá"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Tavalon",
+        "Rochedo Casterly",
+        "Pyke",
+        "Correrrio",
+        "Jardim de Cima",
+        "Ilha dos Ursos"
+       ],
+       "category": "Lugar de [i]Game of Thrones[/i]"
+      },
+      {
+       "answers": [
+        "Vahdam",
+        "Twinings",
+        "Yorkshire",
+        "Dilmah",
+        "Numi",
+        "Luzianne"
+       ],
+       "category": "Marca de Chá"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113584",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Corfu",
+        "Ítaca",
+        "Tera",
+        "Paxos",
+        "Samotrácia"
+       ],
+       "category": "Ilhas Gregas"
+      },
+      {
+       "answers": [
+        "Synopsys",
+        "Ansys",
+        "Okta",
+        "Kyndryl",
+        "Oracle"
+       ],
+       "category": "Grandes Empresas de Software"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Baly",
+        "TNT",
+        "Fusion",
+        "Vibe",
+        "Extra Power"
+       ],
+       "category": "Energéticos"
+      },
+      {
+       "answers": [
+        "Citera",
+        "Salamina",
+        "Quios",
+        "Lêucade",
+        "Ceos"
+       ],
+       "category": "Ilhas Gregas"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Twilio",
+        "Splunk",
+        "Toast",
+        "Fiserv",
+        "Atlassian"
+       ],
+       "category": "Grandes Empresas de Software"
+      },
+      {
+       "answers": [
+        "Flying Horse",
+        "Prime",
+        "Burn",
+        "Monster",
+        "Red Bull"
+       ],
+       "category": "Energéticos"
+      }
+     ]
+    }
+   ],
+   "theme": "MOUNTAIN"
+  },
+  {
+   "id": "113586",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Mappy",
+        "Tekken",
+        "Navarone",
+        "Rolling Thunder",
+        "Time Crisis"
+       ],
+       "category": "Fliperamas Clássicos da Namco"
+      },
+      {
+       "answers": [
+        "Eartheater",
+        "Flight Facilities",
+        "Orbital",
+        "Skepta",
+        "Clown Core"
+       ],
+       "category": "Atrações do Coachella 2024"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Sky Kid",
+        "Point Blank",
+        "Convoy",
+        "Blazer",
+        "Steel Gunner"
+       ],
+       "category": "Fliperamas Clássicos da Namco"
+      },
+      {
+       "answers": [
+        "Tombstone: A Justiça Está Chegando",
+        "Bravura Indômita",
+        "O Último Pistoleiro",
+        "O Indomado",
+        "Homens Indomáveis"
+       ],
+       "category": "Filmes de Faroeste"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Gorgon City",
+        "Taking Back Sunday",
+        "Black Country, New Road",
+        "Mandy, Indiana",
+        "feeble little horse"
+       ],
+       "category": "Atrações do Coachella 2024"
+      },
+      {
+       "answers": [
+        "Sete Homens e um Destino",
+        "Vera Cruz",
+        "Por um Punhado de Dólares",
+        "Matar ou Morrer",
+        "Meu Ódio Será Sua Herança"
+       ],
+       "category": "Filmes de Faroeste"
+      }
+     ]
+    }
+   ],
+   "theme": "DESERT"
+  },
+  {
+   "id": "113591",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Golden",
+        "Origens",
+        "Guabi Natural",
+        "Pedigree",
+        "Special Dog"
+       ],
+       "category": "Marcas de Ração para Cachorro"
+      },
+      {
+       "answers": [
+        "Kora Organics",
+        "Stripes",
+        "S’able Labs",
+        "Sienna Naturals",
+        "Rhode",
+        "Kind Science"
+       ],
+       "category": "Marcas de Beleza de Celebridades"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "KSHMR",
+        "Topic",
+        "Black Coffee",
+        "Hardwell",
+        "R3HAB",
+        "Skrillex"
+       ],
+       "category": "DJs Famosos"
+      },
+      {
+       "answers": [
+        "Goop",
+        "LolaVie",
+        "Homecourt",
+        "SKKN",
+        "The Outset"
+       ],
+       "category": "Marcas de Beleza de Celebridades"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Premier",
+        "Quatree",
+        "Magnus",
+        "Biofresh",
+        "GranPlus"
+       ],
+       "category": "Marcas de Ração para Cachorro"
+      },
+      {
+       "answers": [
+        "Marshmello",
+        "Dubdogz",
+        "Pink Panda",
+        "W&W",
+        "Alok"
+       ],
+       "category": "DJs Famosos"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113658",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Tocantins",
+        "Bornéu",
+        "Caramoan",
+        "Palau",
+        "Vanuatu",
+        "Fiji"
+       ],
+       "category": "Local de Temporada de [i]Survivor[/i]"
+      },
+      {
+       "answers": [
+        "Solana",
+        "Cardano",
+        "Toncoin",
+        "Monero",
+        "Shiba Inu",
+        "Aptos"
+       ],
+       "category": "Criptomoeda"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Gabão",
+        "Kaôh Rōng",
+        "Cagayan",
+        "San Juan del Sur",
+        "Ilhas Cook",
+        "Marquesas"
+       ],
+       "category": "Local de Temporada de [i]Survivor[/i]"
+      },
+      {
+       "answers": [
+        "Reale",
+        "Jungsik",
+        "Le Palais",
+        "Lasarte",
+        "L’Ambroisie",
+        "Maaemo"
+       ],
+       "category": "Restaurante com Três Estrelas Michelin"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Ethereum",
+        "BNB",
+        "Polkadot",
+        "Hyperliquid",
+        "Avalanche",
+        "Bitcoin"
+       ],
+       "category": "Criptomoeda"
+      },
+      {
+       "answers": [
+        "Providence",
+        "Alinea",
+        "Sorn",
+        "Quintessence",
+        "Geranium",
+        "Noma"
+       ],
+       "category": "Restaurante com Três Estrelas Michelin"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113790",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Summer of Soul (...ou, Quando a Revolução Não Pôde Ser Televisionada)",
+        "O Equilibrista",
+        "Grey Gardens",
+        "The Cave",
+        "Spellbound",
+        "Procurando Sugar Man"
+       ],
+       "category": "Documentário Indicado ao Oscar"
+      },
+      {
+       "answers": [
+        "O Gato na Sacola de Compras",
+        "Um Homem que Morava em Leeds",
+        "Alguém Caiu lá de Cima",
+        "A Má Notícia",
+        "O Que Você Veio Buscar?",
+        "A Mancha Vermelha"
+       ],
+       "category": "Conto de Histórias Assustadoras para Contar no Escuro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Saída pela Loja de Presentes",
+        "Professor Polvo",
+        "Food, Inc.",
+        "SOS Saúde",
+        "Lixo Extraordinário",
+        "Super Size Me: A Dieta do Palhaço"
+       ],
+       "category": "Documentário Indicado ao Oscar"
+      },
+      {
+       "answers": [
+        "Amish Paradise",
+        "Headline News",
+        "Christmas at Ground Zero",
+        "Trapped in the Drive-Thru",
+        "First World Problems",
+        "Word Crimes"
+       ],
+       "category": "Música do Weird Al"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Linguiça Deliciosa",
+        "A Canção do Carro Funerário",
+        "Posso Carregar Sua Cesta?",
+        "Um Cavalo Novo",
+        "A Babá",
+        "Sopa de Cemitério"
+       ],
+       "category": "Conto de Histórias Assustadoras para Contar no Escuro"
+      },
+      {
+       "answers": [
+        "Handy",
+        "I Can’t Watch This",
+        "Pancreas",
+        "Ricky",
+        "Toothless People",
+        "The White Stuff"
+       ],
+       "category": "Música do Weird Al"
+      }
+     ]
+    }
+   ],
+   "theme": "CEMETERY"
+  },
+  {
+   "id": "113795",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "A Mulher da Casa Abandonada",
+        "Projeto Humanos",
+        "Modus Operandi",
+        "Praia dos Ossos",
+        "Café com Crime",
+        "Fábrica de Crimes"
+       ],
+       "category": "Podcast de True Crime"
+      },
+      {
+       "answers": [
+        "Are You the One? Brasil",
+        "Em Nome do Amor",
+        "Fica Comigo",
+        "Beija Sapo",
+        "Casamento às Cegas Brasil",
+        "Namoro na TV"
+       ],
+       "category": "Reality Show de Namoro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Xaveco",
+        "Ilhados com a Sogra",
+        "Brincando com Fogo Brasil",
+        "De Férias com o Ex",
+        "Soltos em Floripa",
+        "Solteiros, Ilhados e Desesperados"
+       ],
+       "category": "Reality Show de Namoro"
+      },
+      {
+       "answers": [
+        "Atirei o Pau no Gato",
+        "Ciranda, Cirandinha",
+        "Escravos de Jó",
+        "O Cravo Brigou com a Rosa",
+        "Pirulito que Bate Bate",
+        "Se Essa Rua Fosse Minha"
+       ],
+       "category": "Cantiga Infantil"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Terezinha de Jesus",
+        "Samba Lelê",
+        "A Canoa Virou",
+        "Marcha Soldado",
+        "Peixe Vivo",
+        "Fui no Itororó"
+       ],
+       "category": "Cantiga Infantil"
+      },
+      {
+       "answers": [
+        "1001 Crimes",
+        "Quinta Misteriosa",
+        "Arquivo Mistério",
+        "Cena do Crime",
+        "Ficha Criminal",
+        "Linha Direta"
+       ],
+       "category": "Podcast de True Crime"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE",
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "id": "113829",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Moisés",
+        "Napoleão",
+        "Sansão",
+        "Mínimus",
+        "Ferrabrás"
+       ],
+       "category": "Personagem de [i]A Revolução dos Bichos[/i]"
+      },
+      {
+       "answers": [
+        "Pavão",
+        "Sabiá",
+        "Bem-te-vi",
+        "Quero-quero",
+        "Seriema"
+       ],
+       "category": "Ave"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Major",
+        "Garganta",
+        "Benjamim",
+        "Quitéria",
+        "Sr. Whymper"
+       ],
+       "category": "Personagem de [i]A Revolução dos Bichos[/i]"
+      },
+      {
+       "answers": [
+        "Dollynho",
+        "Baixinho da Kaiser",
+        "Zé Gotinha",
+        "Sujismundo",
+        "Fuleco"
+       ],
+       "category": "Mascote Brasileiro"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Tico-tico",
+        "Curió",
+        "Canário",
+        "Tucano",
+        "Arara"
+       ],
+       "category": "Ave"
+      },
+      {
+       "answers": [
+        "Lu do Magalu",
+        "Baianinho",
+        "Leão da Receita",
+        "Vinicius",
+        "Tom"
+       ],
+       "category": "Mascote Brasileiro"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "113833",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Silo",
+        "Servant",
+        "Murderbot",
+        "Surface",
+        "See",
+        "Echo 3"
+       ],
+       "category": "Série da Apple TV"
+      },
+      {
+       "answers": [
+        "Newton",
+        "Cyberdog",
+        "AirPort",
+        "Copland",
+        "Time Capsule"
+       ],
+       "category": "Produto descontinuado da Apple"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Palm Royale",
+        "Acapulco",
+        "Bad Monkey",
+        "Monarch",
+        "Dickinson",
+        "Pachinko"
+       ],
+       "category": "Série da Apple TV"
+      },
+      {
+       "answers": [
+        "Pink Lady",
+        "Braeburn",
+        "Spartan",
+        "Northern Spy",
+        "Gravenstein"
+       ],
+       "category": "Variedade de maçã"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Lisa",
+        "Pippin",
+        "Ping",
+        "Mouse redondo",
+        "Xserve"
+       ],
+       "category": "Produto descontinuado da Apple"
+      },
+      {
+       "answers": [
+        "Spartan",
+        "Gala",
+        "Ambrosia",
+        "SweeTango",
+        "Idared",
+        "Jazz"
+       ],
+       "category": "Variedade de maçã"
+      }
+     ]
+    }
+   ],
+   "theme": "FOREST"
+  },
+  {
+   "id": "114055",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "VSX",
+        "PINK",
+        "Signature",
+        "Bombshell",
+        "Rapture"
+       ],
+       "category": "Produto da Victoria’s Secret"
+      },
+      {
+       "answers": [
+        "Jitterbug",
+        "Mate",
+        "Edge",
+        "Galaxy",
+        "Chocolate"
+       ],
+       "category": "Modelo de celular"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Cricket",
+        "Firefly",
+        "Soul",
+        "Wave",
+        "Pixel"
+       ],
+       "category": "Modelo de celular"
+      },
+      {
+       "answers": [
+        "Skinamarink",
+        "Grimcutty",
+        "Cuckoo",
+        "Pooka!",
+        "Acompanhante Perfeita"
+       ],
+       "category": "Filme de terror do Hulu"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Tease",
+        "Dream Angels",
+        "Insatiable",
+        "Temptation",
+        "Secret Dream"
+       ],
+       "category": "Produto da Victoria’s Secret"
+      },
+      {
+       "answers": [
+        "Little Monsters",
+        "Appendage",
+        "Matriarch",
+        "Fresh",
+        "Fuja"
+       ],
+       "category": "Filme de terror do Hulu"
+      }
+     ]
+    }
+   ],
+   "theme": "CEMETERY",
+   "x": true
+  },
+  {
+   "countrySpecific": true,
+   "id": "114080",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Bad Medicine",
+        "Cherry Pie",
+        "Dr. Feelgood",
+        "November Rain",
+        "Fantasy",
+        "Naughty Naughty"
+       ],
+       "category": "Hino do rock farofa"
+      },
+      {
+       "answers": [
+        "Pegador",
+        "Lenha",
+        "Prestige",
+        "Wolfthorn",
+        "VIP",
+        "Aqua Reef"
+       ],
+       "category": "Fragrância da Old Spice"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Black Clover",
+        "Fire Force",
+        "Bleach",
+        "Wind Breaker",
+        "Berserk",
+        "Chainsaw Man"
+       ],
+       "category": "Anime da Crunchyroll"
+      },
+      {
+       "answers": [
+        "Matador",
+        "Deep Sea",
+        "Steel Titan",
+        "Raptorstrike",
+        "Krakengard",
+        "Cabra Macho"
+       ],
+       "category": "Fragrância da Old Spice"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Lord of Mysteries",
+        "Demon Slayer",
+        "Hellsing",
+        "My Dress-Up Darling",
+        "The Seven Deadly Sins",
+        "A Condition Called Love"
+       ],
+       "category": "Anime da Crunchyroll"
+      },
+      {
+       "answers": [
+        "The Final Countdown",
+        "Youth Gone Wild",
+        "Jet City Woman",
+        "Heaven’s on Fire",
+        "Modern Day Cowboy",
+        "Too Young to Fall in Love"
+       ],
+       "category": "Hino do rock farofa"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "id": "114084",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Totem da imortalidade",
+        "Frasco de experiência",
+        "Estrela do Nether",
+        "Membrana de phantom",
+        "Cristal do End",
+        "Vara de blaze"
+       ],
+       "category": "Item do Minecraft"
+      },
+      {
+       "answers": [
+        "Bastão de Controle Cósmico",
+        "Cofre dos Invernos Antigos",
+        "Todo-Negro, a Necroespada",
+        "Cubo Cósmico",
+        "Olho de Agamotto",
+        "Rompe-Tormentas"
+       ],
+       "category": "Objeto fictício da Marvel Comics"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Goleiro de Aluguel",
+        "Kuba",
+        "Getmore",
+        "Poppin",
+        "Moradigna",
+        "Projer"
+       ],
+       "category": "Empresa do Shark Tank Brasil"
+      },
+      {
+       "answers": [
+        "Balde de lava",
+        "Enciclopédia",
+        "Fruta do coro",
+        "Bote de cerejeira",
+        "Baú de ender",
+        "Bafo do dragão"
+       ],
+       "category": "Item do Minecraft"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Bomba da Loucura",
+        "Anulador Supremo",
+        "Braceletes Quânticos",
+        "Modelo de Vida Artificial",
+        "Plataforma do Tempo",
+        "Moléculas Instáveis"
+       ],
+       "category": "Objeto fictício da Marvel Comics"
+      },
+      {
+       "answers": [
+        "Nutfree",
+        "Rio Claro Lúpulos",
+        "Vale Formoso Jabuticabas",
+        "Insider",
+        "Yapuana",
+        "Pure Shower"
+       ],
+       "category": "Empresa do Shark Tank Brasil"
+      }
+     ]
+    }
+   ],
+   "theme": "CASTLE"
+  },
+  {
+   "countrySpecific": true,
+   "id": "114085",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Mundo Giz",
+        "Porco Cabra Banana Grilo",
+        "Middlemost Aventura Postal",
+        "Mr. Meaty",
+        "Just for Kicks",
+        "Game Shakers"
+       ],
+       "category": "Série da Nickelodeon"
+      },
+      {
+       "answers": [
+        "Renner",
+        "Riachuelo",
+        "Havan",
+        "Pernambucanas",
+        "Hering",
+        "Cacau Show"
+       ],
+       "category": "Rede de lojas brasileira"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Big Nate",
+        "Brilhante Victória",
+        "Marvin Marvin",
+        "Sunny Day",
+        "T.U.F.F. Puppy",
+        "Catscratch"
+       ],
+       "category": "Série da Nickelodeon"
+      },
+      {
+       "answers": [
+        "Débora",
+        "Santa Cruz",
+        "Carmen",
+        "Italiano",
+        "Coração de Boi",
+        "Caqui"
+       ],
+       "category": "Tipo de tomate"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Marisa",
+        "Chilli Beans",
+        "Ri Happy",
+        "Reserva",
+        "Kalunga",
+        "Centauro"
+       ],
+       "category": "Rede de lojas brasileira"
+      },
+      {
+       "answers": [
+        "Andréa",
+        "Cereja",
+        "Grape",
+        "Saladete",
+        "Santa Clara",
+        "Pera"
+       ],
+       "category": "Tipo de tomate"
+      }
+     ]
+    }
+   ],
+   "theme": "FOREST"
+  },
+  {
+   "countrySpecific": true,
+   "id": "114088",
+   "matchups": [
+    {
+     "topics": [
+      {
+       "answers": [
+        "Os Aspones",
+        "Separação?!",
+        "A Mulher do Prefeito",
+        "O Dentista Mascarado",
+        "Shippados",
+        "Doce de Mãe"
+       ],
+       "category": "Série de comédia brasileira (com uma só temporada)"
+      },
+      {
+       "answers": [
+        "Em Guerra com o Vovô",
+        "Sócias em Guerra",
+        "7 Desejos",
+        "Surpresa em Dobro",
+        "Chappie",
+        "O Guru do Amor"
+       ],
+       "category": "Filme (com crítica de uma estrela)"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Faça Sua História",
+        "Dicas de um Sedutor",
+        "Lara com Z",
+        "Pais de Primeira",
+        "Batendo Ponto",
+        "Brasil a Bordo"
+       ],
+       "category": "Série de comédia brasileira (com uma só temporada)"
+      },
+      {
+       "answers": [
+        "Lovefool",
+        "Me and Mrs. Jones",
+        "How Do You Talk to an Angel?",
+        "Two of Hearts",
+        "Mickey",
+        "What’s Up"
+       ],
+       "category": "Música (de quem só emplacou um sucesso)"
+      }
+     ]
+    },
+    {
+     "topics": [
+      {
+       "answers": [
+        "Borderlands",
+        "Doce Novembro",
+        "Invasão ao Serviço Secreto",
+        "Bright",
+        "Jack Frost",
+        "Esposa de Mentirinha"
+       ],
+       "category": "Filme (com crítica de uma estrela)"
+      },
+      {
+       "answers": [
+        "Spirit in the Sky",
+        "I Know What Boys Like",
+        "In a Big Country",
+        "Barbie Girl",
+        "Just a Friend",
+        "Genius of Love"
+       ],
+       "category": "Música (de quem só emplacou um sucesso)"
+      }
+     ]
+    }
+   ],
+   "theme": "DESERT"
+  }
+ ]
+}

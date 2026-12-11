@@ -1,0 +1,7292 @@
+{
+ "content": [
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "New Hampshire"
+     ],
+     "answer": "Maranhão"
+    },
+    {
+     "altSpellings": [
+      "Nova Lusitânia",
+      "Massetchusetts",
+      "Massachusetts"
+     ],
+     "answer": "Pernambuco"
+    },
+    {
+     "altSpellings": [
+      "Rhode Island"
+     ],
+     "answer": "Ceará"
+    },
+    {
+     "altSpellings": [
+      "Bahia",
+      "Conneticut",
+      "Connecticut"
+     ],
+     "answer": "Baía de Todos os Santos"
+    },
+    {
+     "altSpellings": [
+      "New York"
+     ],
+     "answer": "Itamaracá"
+    },
+    {
+     "altSpellings": [
+      "New Jersey"
+     ],
+     "answer": "Ilhéus"
+    },
+    {
+     "altSpellings": [
+      "Pennsylvania"
+     ],
+     "answer": "Porto Seguro"
+    },
+    {
+     "altSpellings": [
+      "Delaware"
+     ],
+     "answer": "Espírito Santo"
+    },
+    {
+     "altSpellings": [
+      "Maryland"
+     ],
+     "answer": "Santo Amaro"
+    },
+    {
+     "altSpellings": [
+      "Virginia"
+     ],
+     "answer": "Santana"
+    },
+    {
+     "altSpellings": [
+      "Sao Vicente",
+      "N Carolina",
+      "S. Vicente",
+      "NC",
+      "North Carolina"
+     ],
+     "answer": "São Vicente"
+    },
+    {
+     "altSpellings": [
+      "Sao Tome",
+      "S Carolina",
+      "Paraíba do Sul",
+      "SC",
+      "South Carolina"
+     ],
+     "answer": "São Tomé"
+    },
+    {
+     "altSpellings": [
+      "Georgia"
+     ],
+     "answer": "Rio Grande"
+    }
+   ],
+   "category": "HISTÓRIA DO BRASIL",
+   "countrySpecific": true,
+   "id": "109995",
+   "question": "As capitanias hereditárias originais (nomes)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Tatus",
+      "Armadillos",
+      "Armadillo"
+     ],
+     "answer": "Tatu"
+    },
+    {
+     "altSpellings": [
+      "Camelos",
+      "Camels",
+      "Camel"
+     ],
+     "answer": "Camelo"
+    },
+    {
+     "altSpellings": [
+      "Gatos",
+      "Cats",
+      "Cat"
+     ],
+     "answer": "Gato"
+    },
+    {
+     "altSpellings": [
+      "Burros",
+      "Donkeys",
+      "Donkey"
+     ],
+     "answer": "Burro"
+    },
+    {
+     "altSpellings": [
+      "Cavalos",
+      "Horses",
+      "Horse"
+     ],
+     "answer": "Cavalo"
+    },
+    {
+     "altSpellings": [
+      "Lhamas",
+      "Llamas",
+      "Llama"
+     ],
+     "answer": "Lhama"
+    },
+    {
+     "altSpellings": [
+      "Mulas",
+      "Mules",
+      "Mule"
+     ],
+     "answer": "Mula"
+    },
+    {
+     "altSpellings": [
+      "Papagaios",
+      "Parrots",
+      "Parrot"
+     ],
+     "answer": "Papagaio"
+    },
+    {
+     "altSpellings": [
+      "Lobos",
+      "Wolves",
+      "Wolf"
+     ],
+     "answer": "Lobo"
+    }
+   ],
+   "category": "Amigos Digitais",
+   "id": "109997",
+   "question": "Animais que você pode domar no [i]Minecraft[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Hydrogen"
+     ],
+     "answer": "Hidrogênio"
+    },
+    {
+     "altSpellings": [
+      "Helium"
+     ],
+     "answer": "Hélio"
+    },
+    {
+     "altSpellings": [
+      "Lithium"
+     ],
+     "answer": "Lítio"
+    },
+    {
+     "altSpellings": [
+      "Berilio",
+      "Berylium",
+      "Beryllium"
+     ],
+     "answer": "Berílio"
+    },
+    {
+     "altSpellings": [
+      "Boron"
+     ],
+     "answer": "Boro"
+    },
+    {
+     "altSpellings": [
+      "Carbon"
+     ],
+     "answer": "Carbono"
+    },
+    {
+     "altSpellings": [
+      "Nitrogen"
+     ],
+     "answer": "Nitrogênio"
+    },
+    {
+     "altSpellings": [
+      "Oxygen"
+     ],
+     "answer": "Oxigênio"
+    },
+    {
+     "altSpellings": [
+      "Fluoreto",
+      "Fluoride",
+      "Fluorine"
+     ],
+     "answer": "Flúor"
+    },
+    {
+     "altSpellings": [
+      "Neon"
+     ],
+     "answer": "Neônio"
+    }
+   ],
+   "category": "CIÊNCIAS",
+   "id": "109998",
+   "question": "Os dez primeiros elementos da tabela periódica"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "T-Swift"
+     ],
+     "answer": "Taylor Swift"
+    },
+    {
+     "altSpellings": [
+      "The Weekend"
+     ],
+     "answer": "The Weeknd"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Drake"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Bad Bunny"
+    },
+    {
+     "altSpellings": [
+      "Billy Eilish",
+      "Eilish"
+     ],
+     "answer": "Billie Eilish"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Ariana Grande"
+    }
+   ],
+   "category": "BARDOS POPULARES",
+   "id": "110000",
+   "question": "Seis dos dez artistas mais ouvidos no Spotify em 2024"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "West"
+     ],
+     "answer": "Adam West"
+    },
+    {
+     "altSpellings": [
+      "Keaton"
+     ],
+     "answer": "Michael Keaton"
+    },
+    {
+     "altSpellings": [
+      "Kilmer"
+     ],
+     "answer": "Val Kilmer"
+    },
+    {
+     "altSpellings": [
+      "Clooney"
+     ],
+     "answer": "George Clooney"
+    },
+    {
+     "altSpellings": [
+      "Bale"
+     ],
+     "answer": "Christian Bale"
+    },
+    {
+     "altSpellings": [
+      "Affleck"
+     ],
+     "answer": "Ben Affleck"
+    },
+    {
+     "altSpellings": [
+      "Pattinson"
+     ],
+     "answer": "Robert Pattinson"
+    }
+   ],
+   "category": "CRUZADOS ENCAPUZADOS",
+   "id": "110004",
+   "question": "Atores que já interpretaram o Batman em filmes live-action"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Toad"
+    },
+    {
+     "altSpellings": [
+      "Rei Koopa",
+      "King Koopa"
+     ],
+     "answer": "Bowser"
+    },
+    {
+     "altSpellings": [
+      "Donkey Kong"
+     ],
+     "answer": "Donkey Kong Jr."
+    },
+    {
+     "altSpellings": [
+      "Koopa"
+     ],
+     "answer": "Koopa Troopa"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Luigi"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Mario"
+    },
+    {
+     "altSpellings": [
+      "Peach",
+      "Princesa",
+      "Princess",
+      "Princesa Toadstool",
+      "Princess Toadstool",
+      "Princess Peach"
+     ],
+     "answer": "Princesa Peach"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Yoshi"
+    }
+   ],
+   "category": "Jogos Velozes",
+   "id": "111306",
+   "question": "Pilotos do [i]Mario Kart[/i] original"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Cuiaba",
+      "OC",
+      "Orange County"
+     ],
+     "answer": "Cuiabá"
+    },
+    {
+     "altSpellings": [
+      "Goiania",
+      "NYC",
+      "New York City"
+     ],
+     "answer": "Goiânia"
+    },
+    {
+     "altSpellings": [
+      "Atlanta"
+     ],
+     "answer": "Manaus"
+    },
+    {
+     "altSpellings": [
+      "New Jersey"
+     ],
+     "answer": "Belém"
+    },
+    {
+     "altSpellings": [
+      "Brasilia",
+      "District of Columbia",
+      "DF",
+      "DC",
+      "D.C."
+     ],
+     "answer": "Brasília"
+    },
+    {
+     "altSpellings": [
+      "Beverly Hills"
+     ],
+     "answer": "Rio Branco"
+    },
+    {
+     "altSpellings": [
+      "Miami"
+     ],
+     "answer": "Campo Grande"
+    },
+    {
+     "altSpellings": [
+      "Potomac"
+     ],
+     "answer": "Porto Velho"
+    },
+    {
+     "altSpellings": [
+      "Dallas"
+     ],
+     "answer": "Boa Vista"
+    },
+    {
+     "altSpellings": [
+      "Macapa",
+      "SLC",
+      "Salt Lake City"
+     ],
+     "answer": "Macapá"
+    },
+    {
+     "altSpellings": [
+      "Rhode Island"
+     ],
+     "answer": "Palmas"
+    }
+   ],
+   "category": "Capitais do Brasil",
+   "countrySpecific": true,
+   "id": "111366",
+   "question": "As onze capitais do Norte [i]e[/i] do Centro-Oeste (contando Brasília)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "SP",
+      "NYC",
+      "New York"
+     ],
+     "answer": "São Paulo"
+    },
+    {
+     "altSpellings": [
+      "Rio",
+      "LA",
+      "Los Angeles"
+     ],
+     "answer": "Rio de Janeiro"
+    },
+    {
+     "altSpellings": [
+      "Chicago"
+     ],
+     "answer": "Brasília"
+    },
+    {
+     "altSpellings": [
+      "Houston"
+     ],
+     "answer": "Fortaleza"
+    },
+    {
+     "altSpellings": [
+      "Phoenix"
+     ],
+     "answer": "Salvador"
+    },
+    {
+     "altSpellings": [
+      "Philadelphia"
+     ],
+     "answer": "Manaus"
+    },
+    {
+     "altSpellings": [
+      "San Antonio"
+     ],
+     "answer": "Curitiba"
+    },
+    {
+     "altSpellings": [
+      "San Diego"
+     ],
+     "answer": "Recife"
+    },
+    {
+     "altSpellings": [
+      "Dallas"
+     ],
+     "answer": "Goiânia"
+    },
+    {
+     "altSpellings": [
+      "San Jose"
+     ],
+     "answer": "Porto Alegre"
+    },
+    {
+     "altSpellings": [
+      "Jacksonville"
+     ],
+     "answer": "Belém"
+    },
+    {
+     "altSpellings": [
+      "BH",
+      "Fort Worth",
+      "Ft. Worth"
+     ],
+     "answer": "Belo Horizonte"
+    }
+   ],
+   "category": "Cidades Grandes",
+   "countrySpecific": true,
+   "id": "111393",
+   "question": "Cidades brasileiras com mais de 1,3 milhão de habitantes (Censo 2022)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Rato",
+      "Mouse",
+      "Rat"
+     ],
+     "answer": "Rato"
+    },
+    {
+     "altSpellings": [
+      "Ox"
+     ],
+     "answer": "Boi"
+    },
+    {
+     "altSpellings": [
+      "Tiger"
+     ],
+     "answer": "Tigre"
+    },
+    {
+     "altSpellings": [
+      "Rabbit"
+     ],
+     "answer": "Coelho"
+    },
+    {
+     "altSpellings": [
+      "Dragon"
+     ],
+     "answer": "Dragão"
+    },
+    {
+     "altSpellings": [
+      "Snake"
+     ],
+     "answer": "Cobra"
+    },
+    {
+     "altSpellings": [
+      "Horse"
+     ],
+     "answer": "Cavalo"
+    },
+    {
+     "altSpellings": [
+      "Ovelha",
+      "Sheep",
+      "Carneiro",
+      "Ram",
+      "Goat"
+     ],
+     "answer": "Bode"
+    },
+    {
+     "altSpellings": [
+      "Monkey"
+     ],
+     "answer": "Macaco"
+    },
+    {
+     "altSpellings": [
+      "Galinha",
+      "Chicken",
+      "Rooster"
+     ],
+     "answer": "Galo"
+    },
+    {
+     "altSpellings": [
+      "Dog"
+     ],
+     "answer": "Cachorro"
+    },
+    {
+     "altSpellings": [
+      "Pig"
+     ],
+     "answer": "Porco"
+    }
+   ],
+   "category": "Zodíaco",
+   "id": "111394",
+   "question": "Os animais do horóscopo chinês"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Creepy"
+    },
+    {
+     "altSpellings": [
+      "cooky"
+     ],
+     "answer": "Kooky"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Mysterious"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Spooky"
+    },
+    {
+     "altSpellings": [
+      "ookie"
+     ],
+     "answer": "Ooky"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Neat"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Sweet"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Petite"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Strange"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Deranged"
+    }
+   ],
+   "category": "Canções Sinistras",
+   "id": "111395",
+   "question": "Palavras (em inglês) que descrevem a Família Addams na música-tema"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Tomates",
+      "Tomatoes",
+      "Tomato"
+     ],
+     "answer": "Tomate"
+    },
+    {
+     "altSpellings": [
+      "Cenouras",
+      "Carrots",
+      "Carrot"
+     ],
+     "answer": "Cenoura"
+    },
+    {
+     "altSpellings": [
+      "Aipo",
+      "Celerey",
+      "Celery"
+     ],
+     "answer": "Salsão"
+    },
+    {
+     "altSpellings": [
+      "Beterrabas",
+      "Beets",
+      "Beteraba",
+      "Beetroot",
+      "Beet"
+     ],
+     "answer": "Beterraba"
+    },
+    {
+     "altSpellings": [
+      "Alface-americana",
+      "Iceberg lettuce",
+      "Lettuce"
+     ],
+     "answer": "Alface"
+    },
+    {
+     "altSpellings": [
+      "Agriao",
+      "Watercrest",
+      "Watercress"
+     ],
+     "answer": "Agrião"
+    },
+    {
+     "altSpellings": [
+      "Espinafre",
+      "Spinach"
+     ],
+     "answer": "Espinafre"
+    },
+    {
+     "altSpellings": [
+      "Salsa",
+      "Parsly",
+      "Parsley"
+     ],
+     "answer": "Salsinha"
+    }
+   ],
+   "category": "Ingredientes de Produtos",
+   "id": "112020",
+   "question": "Os sete vegetais (e uma fruta) do suco americano V8"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Fantasma",
+      "Phantom",
+      "Fantasma da Ópera",
+      "Phantom of the opera",
+      "The Phantom of the Opera"
+     ],
+     "answer": "O Fantasma da Ópera"
+    },
+    {
+     "altSpellings": [
+      "Chicago!"
+     ],
+     "answer": "Chicago"
+    },
+    {
+     "altSpellings": [
+      "Rei Leão",
+      "Lion King",
+      "The Lion King"
+     ],
+     "answer": "O Rei Leão"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Wicked"
+    },
+    {
+     "altSpellings": [
+      "Cats!"
+     ],
+     "answer": "Cats"
+    },
+    {
+     "altSpellings": [
+      "Les Misérables",
+      "Les Miserables",
+      "Les Mis",
+      "Miseráveis",
+      "Les Miz"
+     ],
+     "answer": "Os Miseráveis"
+    },
+    {
+     "altSpellings": [
+      "Chorus Line"
+     ],
+     "answer": "A Chorus Line"
+    }
+   ],
+   "category": "Marcos dos Musicais",
+   "id": "112114",
+   "question": "Até 2025, os sete espetáculos há mais tempo em cartaz na Broadway"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Ameaça Fantasma",
+      "Phantom Menace",
+      "The Phantom Menace"
+     ],
+     "answer": "A Ameaça Fantasma"
+    },
+    {
+     "altSpellings": [
+      "O Ataque dos Clones",
+      "The Attack of the Clones",
+      "Attack of the Clones"
+     ],
+     "answer": "Ataque dos Clones"
+    },
+    {
+     "altSpellings": [
+      "Vingança dos Sith",
+      "The Revenge of the Sith",
+      "Revenge of the Sith"
+     ],
+     "answer": "A Vingança dos Sith"
+    },
+    {
+     "altSpellings": [
+      "Nova Esperança",
+      "New Hope",
+      "A New Hope"
+     ],
+     "answer": "Uma Nova Esperança"
+    },
+    {
+     "altSpellings": [
+      "Império Contra-Ataca",
+      "Empire Strikes Back",
+      "The Empire Strikes Back"
+     ],
+     "answer": "O Império Contra-Ataca"
+    },
+    {
+     "altSpellings": [
+      "Retorno de Jedi",
+      "The Return of the Jedi",
+      "Return of the Jedi"
+     ],
+     "answer": "O Retorno de Jedi"
+    },
+    {
+     "altSpellings": [
+      "Despertar da Força",
+      "Force Awakens",
+      "The Force Awakens"
+     ],
+     "answer": "O Despertar da Força"
+    },
+    {
+     "altSpellings": [
+      "Últimos Jedi",
+      "Last Jedi",
+      "The Last Jedi"
+     ],
+     "answer": "Os Últimos Jedi"
+    },
+    {
+     "altSpellings": [
+      "Ascensão Skywalker",
+      "Rise of Skywalker",
+      "The Rise of Skywalker"
+     ],
+     "answer": "A Ascensão Skywalker"
+    }
+   ],
+   "category": "Franquia de Ficção Científica",
+   "id": "112116",
+   "question": "Os 9 subtítulos dos Episódios I–IX de [i]Star Wars[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "France"
+     ],
+     "answer": "França"
+    },
+    {
+     "altSpellings": [
+      "Germany"
+     ],
+     "answer": "Alemanha"
+    },
+    {
+     "altSpellings": [
+      "Luxenburgo",
+      "Luxamburg",
+      "Luxemburg",
+      "Luxembourg",
+      "Luxemborg",
+      "Luxemburgu",
+      "Luxambourg"
+     ],
+     "answer": "Luxemburgo"
+    },
+    {
+     "altSpellings": [
+      "Iceland"
+     ],
+     "answer": "Islândia"
+    },
+    {
+     "altSpellings": [
+      "Grecia",
+      "Greek",
+      "Greece"
+     ],
+     "answer": "Grécia"
+    },
+    {
+     "altSpellings": [
+      "Finland"
+     ],
+     "answer": "Finlândia"
+    },
+    {
+     "altSpellings": [
+      "Italy"
+     ],
+     "answer": "Itália"
+    },
+    {
+     "altSpellings": [
+      "Switzerland"
+     ],
+     "answer": "Suíça"
+    },
+    {
+     "altSpellings": [
+      "Tchéquia",
+      "Czechia",
+      "Czech Republic"
+     ],
+     "answer": "República Tcheca"
+    },
+    {
+     "altSpellings": [
+      "Estonia"
+     ],
+     "answer": "Estônia"
+    },
+    {
+     "altSpellings": [
+      "Os Países Baixos",
+      "The Netherlands",
+      "Holanda",
+      "Holland",
+      "Netherlands"
+     ],
+     "answer": "Países Baixos"
+    }
+   ],
+   "category": "Culinária Internacional",
+   "id": "112119",
+   "question": "Países que mais consomem queijo por pessoa"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Homem",
+      "Man",
+      "Person"
+     ],
+     "answer": "Pessoa"
+    },
+    {
+     "altSpellings": [
+      "Si mesmos",
+      "Themselves",
+      "Ele mesmo",
+      "Himself",
+      "Ela mesma",
+      "Herself",
+      "Si próprio",
+      "Themself",
+      "Self"
+     ],
+     "answer": "Si mesmo"
+    },
+    {
+     "altSpellings": [
+      "Nature"
+     ],
+     "answer": "Natureza"
+    },
+    {
+     "altSpellings": [
+      "Society"
+     ],
+     "answer": "Sociedade"
+    },
+    {
+     "altSpellings": [
+      "Deus",
+      "God",
+      "Fate"
+     ],
+     "answer": "Destino"
+    },
+    {
+     "altSpellings": [
+      "Supernatural"
+     ],
+     "answer": "Sobrenatural"
+    },
+    {
+     "altSpellings": [
+      "Máquina",
+      "Machine",
+      "Technology"
+     ],
+     "answer": "Tecnologia"
+    }
+   ],
+   "category": "Convenções da Escrita",
+   "id": "112120",
+   "question": "Os 7 conflitos literários básicos (também chamados de “Pessoa contra...”)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "FB"
+     ],
+     "answer": "Facebook"
+    },
+    {
+     "altSpellings": [
+      "You Tube"
+     ],
+     "answer": "YouTube"
+    },
+    {
+     "altSpellings": [
+      "Whats App"
+     ],
+     "answer": "WhatsApp"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Instagram"
+    },
+    {
+     "altSpellings": [
+      "Tik Tok"
+     ],
+     "answer": "TikTok"
+    },
+    {
+     "altSpellings": [
+      "We chat"
+     ],
+     "answer": "WeChat"
+    },
+    {
+     "altSpellings": [
+      "Linked In",
+      "Linkdin"
+     ],
+     "answer": "LinkedIn"
+    }
+   ],
+   "category": "Suas Redes",
+   "id": "112263",
+   "question": "Até 2025, redes sociais com 1 bilhão de usuários ativos"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Louco",
+      "Fool",
+      "A Loucura",
+      "Folly",
+      "O Crocodilo",
+      "The Crocodile",
+      "The Fool"
+     ],
+     "answer": "O Louco"
+    },
+    {
+     "altSpellings": [
+      "Mago",
+      "Magician",
+      "O Malabarista",
+      "The Juggler",
+      "O Saltimbanco",
+      "The Mountebank",
+      "O Mágico",
+      "The Magus",
+      "The Magician"
+     ],
+     "answer": "O Mago"
+    },
+    {
+     "altSpellings": [
+      "Sacerdotisa",
+      "Priestess",
+      "Grã-Sacerdotisa",
+      "High Priestess",
+      "A Grã-Sacerdotisa",
+      "The Priestess",
+      "A Papisa",
+      "The Popess",
+      "The High Priestess"
+     ],
+     "answer": "A Sacerdotisa"
+    },
+    {
+     "altSpellings": [
+      "Imperatriz",
+      "Empress",
+      "The Empress"
+     ],
+     "answer": "A Imperatriz"
+    },
+    {
+     "altSpellings": [
+      "Imperador",
+      "Emperor",
+      "The Emperor"
+     ],
+     "answer": "O Imperador"
+    },
+    {
+     "altSpellings": [
+      "Hierofante",
+      "Hierophant",
+      "O Papa",
+      "The Pope",
+      "The Hierophant"
+     ],
+     "answer": "O Hierofante"
+    },
+    {
+     "altSpellings": [
+      "Enamorados",
+      "Lovers",
+      "Os Amantes",
+      "Marriage",
+      "Os Dois Caminhos",
+      "The Two Roads",
+      "The Lovers"
+     ],
+     "answer": "Os Enamorados"
+    },
+    {
+     "altSpellings": [
+      "Carro",
+      "Chariot",
+      "O Carro de Osíris",
+      "The Chariot of Osiris",
+      "Osíris Triunfante",
+      "Osiris Triumphant",
+      "The Chariot"
+     ],
+     "answer": "O Carro"
+    },
+    {
+     "altSpellings": [
+      "Fortaleza",
+      "Fortitude",
+      "Strength"
+     ],
+     "answer": "Força"
+    },
+    {
+     "altSpellings": [
+      "Eremita",
+      "Hermit",
+      "O Sábio",
+      "The Sage",
+      "O Velho Sábio",
+      "The Wise Man",
+      "A Lâmpada Velada",
+      "The Veiled Lamp",
+      "The Hermit"
+     ],
+     "answer": "O Eremita"
+    },
+    {
+     "altSpellings": [
+      "Roda da Fortuna",
+      "The Wheel of Fortune",
+      "A Esfinge",
+      "The Sphinx",
+      "Wheel of Fortune"
+     ],
+     "answer": "A Roda da Fortuna"
+    },
+    {
+     "altSpellings": [
+      "Têmis",
+      "Themis",
+      "Justice"
+     ],
+     "answer": "Justiça"
+    },
+    {
+     "altSpellings": [
+      "Enforcado",
+      "Hanged Man",
+      "Prudência",
+      "Prudence",
+      "O Povo",
+      "The People",
+      "The Hanged Man"
+     ],
+     "answer": "O Enforcado"
+    },
+    {
+     "altSpellings": [
+      "Ceifador",
+      "Grim Reaper",
+      "O Ceifador",
+      "The Reaper",
+      "A Foice",
+      "The Scythe",
+      "Death"
+     ],
+     "answer": "Morte"
+    },
+    {
+     "altSpellings": [
+      "Temperança",
+      "Temprance",
+      "Temperance"
+     ],
+     "answer": "A Temperança"
+    },
+    {
+     "altSpellings": [
+      "Lúcifer",
+      "Lucifer",
+      "Satanás",
+      "Satan",
+      "Tífon",
+      "Typhon",
+      "Diabo",
+      "Devil",
+      "The Devil"
+     ],
+     "answer": "O Diabo"
+    },
+    {
+     "altSpellings": [
+      "Torre",
+      "Tower",
+      "A Casa de Deus",
+      "The House of God",
+      "A Torre Fulminada",
+      "The Blasted Tower",
+      "A Torre Decapitada",
+      "The Beheaded Tower",
+      "The Tower"
+     ],
+     "answer": "A Torre"
+    },
+    {
+     "altSpellings": [
+      "Estrela",
+      "Star",
+      "Sírius",
+      "The Dog Star",
+      "Osíris",
+      "Osiris",
+      "The Star"
+     ],
+     "answer": "A Estrela"
+    },
+    {
+     "altSpellings": [
+      "Lua",
+      "Moon",
+      "Crepúsculo",
+      "Twilight",
+      "O Crepúsculo",
+      "The Twilight",
+      "The Moon"
+     ],
+     "answer": "A Lua"
+    },
+    {
+     "altSpellings": [
+      "Sol",
+      "Sun",
+      "A Luz Ardente",
+      "The Blazing Light",
+      "The Sun"
+     ],
+     "answer": "O Sol"
+    },
+    {
+     "altSpellings": [
+      "Julgamento",
+      "Judgment",
+      "Judgement"
+     ],
+     "answer": "O Julgamento"
+    },
+    {
+     "altSpellings": [
+      "Mundo",
+      "World",
+      "O Universo",
+      "The Universe",
+      "Universo",
+      "Universe",
+      "The World"
+     ],
+     "answer": "O Mundo"
+    }
+   ],
+   "category": "ESOTERISMO",
+   "id": "112444",
+   "question": "Os Arcanos Maiores do tarô",
+   "x": true
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Cardiovascular",
+      "Circulatório",
+      "Circulatory",
+      "Cardiovascular System"
+     ],
+     "answer": "Sistema Cardiovascular"
+    },
+    {
+     "altSpellings": [
+      "Digestório",
+      "Digestive",
+      "Digestivo",
+      "Gastrointestinal",
+      "Sistema Digestivo",
+      "Digestion",
+      "Digestive System"
+     ],
+     "answer": "Sistema Digestório"
+    },
+    {
+     "altSpellings": [
+      "Endócrino",
+      "Endocrine",
+      "Endocrine System"
+     ],
+     "answer": "Sistema Endócrino"
+    },
+    {
+     "altSpellings": [
+      "Imunológico",
+      "Immune",
+      "Linfático",
+      "Lymphatic",
+      "Sistema Linfático",
+      "Lymphatic System",
+      "Immune System"
+     ],
+     "answer": "Sistema Imunológico"
+    },
+    {
+     "altSpellings": [
+      "Muscular",
+      "Muscular System"
+     ],
+     "answer": "Sistema Muscular"
+    },
+    {
+     "altSpellings": [
+      "Nervoso",
+      "Nervous",
+      "Nervos",
+      "Nerves",
+      "Nervous System"
+     ],
+     "answer": "Sistema Nervoso"
+    },
+    {
+     "altSpellings": [
+      "Tegumentar",
+      "Integumentary",
+      "Pele",
+      "Skin",
+      "Derme",
+      "Dermis",
+      "Integumentary System"
+     ],
+     "answer": "Sistema Tegumentar"
+    },
+    {
+     "altSpellings": [
+      "Reprodutor",
+      "Reproductive",
+      "Reprodução",
+      "Reproduction",
+      "Reproductive System"
+     ],
+     "answer": "Sistema Reprodutor"
+    },
+    {
+     "altSpellings": [
+      "Respiratório",
+      "Respiratory",
+      "Respiração",
+      "Respiration",
+      "Respiratory System"
+     ],
+     "answer": "Sistema Respiratório"
+    },
+    {
+     "altSpellings": [
+      "Esquelético",
+      "Skeletal",
+      "Esqueleto",
+      "Skeleton",
+      "Skeletal System"
+     ],
+     "answer": "Sistema Esquelético"
+    },
+    {
+     "altSpellings": [
+      "Urinário",
+      "Urinary",
+      "Excretor",
+      "Waste",
+      "Urinary System"
+     ],
+     "answer": "Sistema Urinário"
+    }
+   ],
+   "category": "O CORPO HUMANO",
+   "id": "112445",
+   "question": "Os sistemas do corpo humano"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Carneiros",
+      "Rams",
+      "Ram"
+     ],
+     "answer": "Carneiro"
+    },
+    {
+     "altSpellings": [
+      "Touros",
+      "Bulls",
+      "Bull"
+     ],
+     "answer": "Touro"
+    },
+    {
+     "altSpellings": [
+      "Gêmeo",
+      "Twin",
+      "Twins"
+     ],
+     "answer": "Gêmeos"
+    },
+    {
+     "altSpellings": [
+      "Caranguejos",
+      "Crabs",
+      "Crab"
+     ],
+     "answer": "Caranguejo"
+    },
+    {
+     "altSpellings": [
+      "Leões",
+      "Lions",
+      "Lion"
+     ],
+     "answer": "Leão"
+    },
+    {
+     "altSpellings": [
+      "Donzela",
+      "Virgin",
+      "Maiden"
+     ],
+     "answer": "Virgem"
+    },
+    {
+     "altSpellings": [
+      "Balanças",
+      "Balance",
+      "Balança de pratos",
+      "Scale",
+      "Scales"
+     ],
+     "answer": "Balança"
+    },
+    {
+     "altSpellings": [
+      "Escorpiões",
+      "Scorpions",
+      "Scorpion"
+     ],
+     "answer": "Escorpião"
+    },
+    {
+     "altSpellings": [
+      "Flecha",
+      "Arrow",
+      "Arco e flecha",
+      "Bow and arrow",
+      "Arco & flecha",
+      "Bow & Arrow",
+      "Archer"
+     ],
+     "answer": "Arqueiro"
+    },
+    {
+     "altSpellings": [
+      "Bode",
+      "Goats",
+      "Goat"
+     ],
+     "answer": "Bode"
+    },
+    {
+     "altSpellings": [
+      "Aguadeiro",
+      "Water holder",
+      "Água",
+      "Water",
+      "Carregador de água",
+      "Waterbearer",
+      "Cântaro",
+      "Water pot",
+      "Jarro",
+      "Jug",
+      "Water Bearer"
+     ],
+     "answer": "Portador de Água"
+    },
+    {
+     "altSpellings": [
+      "Peixes",
+      "Fishes",
+      "Dois peixes",
+      "Two fish",
+      "2 peixes",
+      "2 fish",
+      "Fish"
+     ],
+     "answer": "Peixe"
+    }
+   ],
+   "category": "ASTROLOGIA",
+   "id": "112446",
+   "question": "Símbolos astrológicos ocidentais (os símbolos, não os nomes)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Brancadeneve",
+      "Snowwhite",
+      "Branca",
+      "Snow",
+      "Snow White"
+     ],
+     "answer": "Branca de Neve"
+    },
+    {
+     "altSpellings": [
+      "Cinderella",
+      "Cindarella"
+     ],
+     "answer": "Cinderela"
+    },
+    {
+     "altSpellings": [
+      "A Bela Adormecida",
+      "Sleeping Beauty"
+     ],
+     "answer": "Aurora"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Ariel"
+    },
+    {
+     "altSpellings": [
+      "Belle"
+     ],
+     "answer": "Bela"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Jasmine"
+    },
+    {
+     "altSpellings": [
+      "Pocohontas",
+      "Pocahantas",
+      "Pocahontos",
+      "Pocohontos",
+      "Pocahontiss",
+      "Pocohontiss"
+     ],
+     "answer": "Pocahontas"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Mulan"
+    },
+    {
+     "altSpellings": [
+      "Tiyana",
+      "Tianna"
+     ],
+     "answer": "Tiana"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Rapunzel"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Merida"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Moana"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Raya"
+    }
+   ],
+   "category": "MÍDIA INFANTIL",
+   "id": "112447",
+   "question": "As princesas oficiais da linha “Princesas Disney”"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Orgulho",
+      "Prideful",
+      "Vaidade",
+      "Vainglory",
+      "Pride"
+     ],
+     "answer": "Soberba"
+    },
+    {
+     "altSpellings": [
+      "Ganância",
+      "Greedy",
+      "Cobiça",
+      "Covetousness",
+      "Greed"
+     ],
+     "answer": "Avareza"
+    },
+    {
+     "altSpellings": [
+      "Lust"
+     ],
+     "answer": "Luxúria"
+    },
+    {
+     "altSpellings": [
+      "Ciúme",
+      "Jealously",
+      "Invejoso",
+      "Jealous",
+      "Invejosa",
+      "Envious",
+      "Envy"
+     ],
+     "answer": "Inveja"
+    },
+    {
+     "altSpellings": [
+      "Preguiçosos",
+      "Lazy",
+      "Preguiçoso",
+      "Laziness",
+      "Sloth"
+     ],
+     "answer": "Preguiça"
+    },
+    {
+     "altSpellings": [
+      "Raiva",
+      "Anger",
+      "Fúria",
+      "Wraith",
+      "Wrath"
+     ],
+     "answer": "Ira"
+    },
+    {
+     "altSpellings": [
+      "Gluttony"
+     ],
+     "answer": "Gula"
+    }
+   ],
+   "category": "TEOLOGIA",
+   "id": "112448",
+   "question": "Os 7 pecados capitais",
+   "x": true
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Artico",
+      "Artic",
+      "Arctic"
+     ],
+     "answer": "Ártico"
+    },
+    {
+     "altSpellings": [
+      "South Atlantic"
+     ],
+     "answer": "Atlântico Sul"
+    },
+    {
+     "altSpellings": [
+      "North Pacific"
+     ],
+     "answer": "Pacífico Norte"
+    },
+    {
+     "altSpellings": [
+      "South Pacific"
+     ],
+     "answer": "Pacífico Sul"
+    },
+    {
+     "altSpellings": [
+      "Indian"
+     ],
+     "answer": "Índico"
+    },
+    {
+     "altSpellings": [
+      "Austral",
+      "Southern",
+      "Antartico",
+      "Anartic",
+      "Antarctic"
+     ],
+     "answer": "Antártico"
+    },
+    {
+     "altSpellings": [
+      "North Atlantic"
+     ],
+     "answer": "Atlântico Norte"
+    }
+   ],
+   "category": "Geografia Mundial",
+   "id": "112449",
+   "question": "Os 7 mares"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "A",
+      "Vitamin A"
+     ],
+     "answer": "Vitamina A"
+    },
+    {
+     "altSpellings": [
+      "C",
+      "Vitamin C"
+     ],
+     "answer": "Vitamina C"
+    },
+    {
+     "altSpellings": [
+      "D",
+      "Vitamin D"
+     ],
+     "answer": "Vitamina D"
+    },
+    {
+     "altSpellings": [
+      "E",
+      "Vitamin E"
+     ],
+     "answer": "Vitamina E"
+    },
+    {
+     "altSpellings": [
+      "K",
+      "Vitamin K"
+     ],
+     "answer": "Vitamina K"
+    },
+    {
+     "altSpellings": [
+      "Thiamine"
+     ],
+     "answer": "Tiamina"
+    },
+    {
+     "altSpellings": [
+      "Riboflavin"
+     ],
+     "answer": "Riboflavina"
+    },
+    {
+     "altSpellings": [
+      "Niacin"
+     ],
+     "answer": "Niacina"
+    },
+    {
+     "altSpellings": [
+      "Pantothenic Acid"
+     ],
+     "answer": "Ácido Pantotênico"
+    },
+    {
+     "altSpellings": [
+      "Biotin"
+     ],
+     "answer": "Biotina"
+    },
+    {
+     "altSpellings": [
+      "B-6"
+     ],
+     "answer": "B6"
+    },
+    {
+     "altSpellings": [
+      "B-12"
+     ],
+     "answer": "B12"
+    },
+    {
+     "altSpellings": [
+      "Folate"
+     ],
+     "answer": "Folato"
+    }
+   ],
+   "category": "O CORPO HUMANO",
+   "id": "112450",
+   "question": "As 13 vitaminas essenciais"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Germany"
+     ],
+     "answer": "Alemanha"
+    },
+    {
+     "altSpellings": [
+      "Italy"
+     ],
+     "answer": "Itália"
+    },
+    {
+     "altSpellings": [
+      "Japan"
+     ],
+     "answer": "Japão"
+    },
+    {
+     "altSpellings": [
+      "Hungary"
+     ],
+     "answer": "Hungria"
+    },
+    {
+     "altSpellings": [
+      "Romania"
+     ],
+     "answer": "Romênia"
+    },
+    {
+     "altSpellings": [
+      "Bulgaria"
+     ],
+     "answer": "Bulgária"
+    },
+    {
+     "altSpellings": [
+      "Slovakia"
+     ],
+     "answer": "Eslováquia"
+    },
+    {
+     "altSpellings": [
+      "Croatia"
+     ],
+     "answer": "Croácia"
+    }
+   ],
+   "category": "HISTÓRIA DA 2ª GUERRA",
+   "id": "112454",
+   "question": "Países do Eixo na Segunda Guerra Mundial"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Beagle"
+    },
+    {
+     "altSpellings": [
+      "Braco de Pelo Curto",
+      "Shorthaired Pointer",
+      "Pointer",
+      "Braco Alemão",
+      "Shorthair Pointer",
+      "Pointer Alemão",
+      "German Shorthaired",
+      "German Shorthaired Pointer"
+     ],
+     "answer": "Braco Alemão de Pelo Curto"
+    },
+    {
+     "altSpellings": [
+      "PA",
+      "GSD",
+      "Pastor Alemão",
+      "German Shepherd",
+      "Pastor Alemao",
+      "German Shephard",
+      "German Shepherd Dog"
+     ],
+     "answer": "Pastor-Alemão"
+    },
+    {
+     "altSpellings": [
+      "Bichon",
+      "Bichon Frise"
+     ],
+     "answer": "Bichon Frisé"
+    },
+    {
+     "altSpellings": [
+      "Terrier",
+      "Wire Fox Terrier"
+     ],
+     "answer": "Fox Terrier de Pelo Duro"
+    },
+    {
+     "altSpellings": [
+      "Poodle",
+      "Standard Poodle"
+     ],
+     "answer": "Poodle Gigante"
+    },
+    {
+     "altSpellings": [
+      "Pequines",
+      "Pekinese",
+      "Pekingese",
+      "Pekanese"
+     ],
+     "answer": "Pequinês"
+    },
+    {
+     "altSpellings": [
+      "Cão de Santo Humberto",
+      "Blood Hound"
+     ],
+     "answer": "Bloodhound"
+    },
+    {
+     "altSpellings": [
+      "PBGV",
+      "Petit",
+      "Basset",
+      "Roughie",
+      "Griffon",
+      "Petit Basset Griffon Vendeen",
+      "Griffon Vendéen",
+      "Griffon Vendeen"
+     ],
+     "answer": "Petit Basset Griffon Vendéen"
+    },
+    {
+     "altSpellings": [
+      "Poodle",
+      "Miniature Poodle"
+     ],
+     "answer": "Poodle Miniatura"
+    },
+    {
+     "altSpellings": [
+      "Schnauzer",
+      "Giant Schnauzer"
+     ],
+     "answer": "Schnauzer Gigante"
+    }
+   ],
+   "category": "RAÇAS DE CÃES",
+   "id": "112455",
+   "question": "Raças vencedoras do Best in Show do Westminster (EUA), 2015–25"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Zoolander"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Zoolander 2"
+    },
+    {
+     "altSpellings": [
+      "Starsky e Hutch",
+      "Starsky and Hutch",
+      "Starsky & Hutch",
+      "Starsky + Hutch"
+     ],
+     "answer": "Starsky & Hutch: Justiça em Dobro"
+    },
+    {
+     "altSpellings": [
+      "Night at the Museum"
+     ],
+     "answer": "Uma Noite no Museu"
+    },
+    {
+     "altSpellings": [
+      "Noite no Museu 2",
+      "Battle of the Smithsonian",
+      "Uma Noite no Museu II",
+      "Battle at the Smithonsian",
+      "Night at the Museum: Battle of the Smithsonian"
+     ],
+     "answer": "Uma Noite no Museu 2"
+    },
+    {
+     "altSpellings": [
+      "Night at the Museum: Secret of the Tomb"
+     ],
+     "answer": "Uma Noite no Museu 3: O Segredo da Tumba"
+    },
+    {
+     "altSpellings": [
+      "Pentelho",
+      "Cable Guy",
+      "The Cable Guy"
+     ],
+     "answer": "O Pentelho"
+    },
+    {
+     "altSpellings": [
+      "Meet the Parents"
+     ],
+     "answer": "Entrando numa Fria"
+    },
+    {
+     "altSpellings": [
+      "Meet the Fockers"
+     ],
+     "answer": "Entrando numa Fria Maior Ainda"
+    },
+    {
+     "altSpellings": [
+      "Little Fockers"
+     ],
+     "answer": "Entrando numa Fria Maior Ainda com a Família"
+    },
+    {
+     "altSpellings": [
+      "Permanent Midnight"
+     ],
+     "answer": "Uma Vida Alucinante"
+    },
+    {
+     "altSpellings": [
+      "Excêntricos Tenenbaums",
+      "Royal Tenenbaums",
+      "The Royal Tenenbaums"
+     ],
+     "answer": "Os Excêntricos Tenenbaums"
+    }
+   ],
+   "category": "ATORES DE COMÉDIA",
+   "id": "112457",
+   "question": "Filmes com Ben Stiller e Owen Wilson juntos"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Universidade Federal do Espírito Santo",
+      "Brown",
+      "Brown University"
+     ],
+     "answer": "UFES"
+    },
+    {
+     "altSpellings": [
+      "Universidade Federal Fluminense",
+      "Columbia",
+      "Columbia University"
+     ],
+     "answer": "UFF"
+    },
+    {
+     "altSpellings": [
+      "Universidade Federal do Estado do Rio de Janeiro",
+      "Cornell",
+      "Cornell University"
+     ],
+     "answer": "UNIRIO"
+    },
+    {
+     "altSpellings": [
+      "Rural",
+      "Dartmouth",
+      "Dartmouth College"
+     ],
+     "answer": "UFRRJ"
+    },
+    {
+     "altSpellings": [
+      "Universidade Federal de São Carlos",
+      "Harvard",
+      "Harvard University"
+     ],
+     "answer": "UFSCar"
+    },
+    {
+     "altSpellings": [
+      "Universidade Federal do Rio de Janeiro",
+      "UPenn",
+      "Federal do Rio de Janeiro",
+      "University of Pennsylvania",
+      "Federal do Rio",
+      "Pennsylvania University",
+      "The University of Pennsylvania"
+     ],
+     "answer": "UFRJ"
+    },
+    {
+     "altSpellings": [
+      "Universidade Federal de São Paulo",
+      "Princeton",
+      "Princeton University"
+     ],
+     "answer": "UNIFESP"
+    },
+    {
+     "altSpellings": [
+      "Universidade Federal do ABC",
+      "Yale",
+      "Yale University"
+     ],
+     "answer": "UFABC"
+    }
+   ],
+   "category": "UNIVERSIDADES BRASILEIRAS",
+   "countrySpecific": true,
+   "id": "112502",
+   "question": "Universidades federais com sede em SP, RJ ou ES"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Zeuz",
+      "Zues"
+     ],
+     "answer": "Zeus"
+    },
+    {
+     "altSpellings": [
+      "Hêra",
+      "Herra"
+     ],
+     "answer": "Hera"
+    },
+    {
+     "altSpellings": [
+      "Posseidon",
+      "Poseiden",
+      "Posêidon",
+      "Posidon"
+     ],
+     "answer": "Poseidon"
+    },
+    {
+     "altSpellings": [
+      "Tanatos",
+      "Thanos",
+      "Thanatos"
+     ],
+     "answer": "Tânatos"
+    },
+    {
+     "altSpellings": [
+      "Athena",
+      "Athina"
+     ],
+     "answer": "Atena"
+    },
+    {
+     "altSpellings": [
+      "Helios",
+      "Hellios"
+     ],
+     "answer": "Hélios"
+    },
+    {
+     "altSpellings": [
+      "Hefestos",
+      "Hephastus",
+      "Hephaestus"
+     ],
+     "answer": "Hefesto"
+    },
+    {
+     "altSpellings": [
+      "Áries",
+      "Aries"
+     ],
+     "answer": "Ares"
+    },
+    {
+     "altSpellings": [
+      "Persefone",
+      "Persophone",
+      "Persephone"
+     ],
+     "answer": "Perséfone"
+    },
+    {
+     "altSpellings": [
+      "Hermmes"
+     ],
+     "answer": "Hermes"
+    },
+    {
+     "altSpellings": [
+      "Haddes"
+     ],
+     "answer": "Hades"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Ceryx"
+    },
+    {
+     "altSpellings": [
+      "Crono",
+      "Cronus"
+     ],
+     "answer": "Cronos"
+    }
+   ],
+   "category": "MITOLOGIA GREGA",
+   "id": "112503",
+   "question": "Deuses gregos que você mata nos jogos de [i]God of War[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Verdão",
+      "Illinois",
+      "University of Illinois"
+     ],
+     "answer": "Palmeiras"
+    },
+    {
+     "altSpellings": [
+      "CAM",
+      "Indiana",
+      "Atlético-MG",
+      "IU",
+      "Galo",
+      "Indiana University Bloomington",
+      "Indiana University"
+     ],
+     "answer": "Atlético Mineiro"
+    },
+    {
+     "altSpellings": [
+      "Criciuma",
+      "Iowa",
+      "University of Iowa"
+     ],
+     "answer": "Criciúma"
+    },
+    {
+     "altSpellings": [
+      "Athletico-PR",
+      "UMD",
+      "Furacão",
+      "Maryland",
+      "Athletico",
+      "University of Maryland, College Park",
+      "Atlético Paranaense",
+      "University of Maryland College Park",
+      "University of Maryland"
+     ],
+     "answer": "Athletico Paranaense"
+    },
+    {
+     "altSpellings": [
+      "Sao Paulo",
+      "Michigan",
+      "SPFC",
+      "U of M",
+      "University of Michigan"
+     ],
+     "answer": "São Paulo"
+    },
+    {
+     "altSpellings": [
+      "Raposa",
+      "Michigan State",
+      "Cruzeiro EC",
+      "MSU",
+      "Michigan State University"
+     ],
+     "answer": "Cruzeiro"
+    },
+    {
+     "altSpellings": [
+      "Corintians",
+      "UMN",
+      "SCCP",
+      "University of Minnesota Twin Cities",
+      "University of Minnesota"
+     ],
+     "answer": "Corinthians"
+    },
+    {
+     "altSpellings": [
+      "Inter",
+      "Nebraska",
+      "SC Internacional",
+      "University of Nebraska",
+      "Internacional-RS",
+      "University of Nebraska Lincoln",
+      "University of Nebraska–Lincoln"
+     ],
+     "answer": "Internacional"
+    },
+    {
+     "altSpellings": [
+      "Gremio",
+      "OSU",
+      "Grêmio FBPA",
+      "Ohio State",
+      "Imortal",
+      "Ohio",
+      "Ohio State University"
+     ],
+     "answer": "Grêmio"
+    },
+    {
+     "altSpellings": [
+      "Vasco",
+      "Oregon",
+      "CRVG",
+      "UO",
+      "Vascão",
+      "U of O",
+      "University of Oregon"
+     ],
+     "answer": "Vasco da Gama"
+    },
+    {
+     "altSpellings": [
+      "Santo Andre",
+      "PSU",
+      "EC Santo André",
+      "Penn State",
+      "Pennsylvania State University"
+     ],
+     "answer": "Santo André"
+    },
+    {
+     "altSpellings": [
+      "EC Juventude",
+      "Rutgers",
+      "Rutgers University"
+     ],
+     "answer": "Juventude"
+    },
+    {
+     "altSpellings": [
+      "Flu",
+      "UCLA",
+      "Fluminence",
+      "University of California Los Angeles",
+      "University of California, Los Angeles"
+     ],
+     "answer": "Fluminense"
+    },
+    {
+     "altSpellings": [
+      "Sport",
+      "USC",
+      "Leão da Ilha",
+      "SC",
+      "Sport Recife",
+      "Southern Cal",
+      "University of Southern California"
+     ],
+     "answer": "Sport Club do Recife"
+    },
+    {
+     "altSpellings": [
+      "Fogão",
+      "UW Madison",
+      "BFR",
+      "UW",
+      "Botafogo-RJ",
+      "UW–Madison",
+      "University of Wisconsin–Madison"
+     ],
+     "answer": "Botafogo"
+    },
+    {
+     "altSpellings": [
+      "Santos FC",
+      "Washington",
+      "University of Washington"
+     ],
+     "answer": "Santos"
+    },
+    {
+     "altSpellings": [
+      "Paulista FC",
+      "Purdue",
+      "Purdue University"
+     ],
+     "answer": "Paulista"
+    },
+    {
+     "altSpellings": [
+      "Mengão",
+      "Northwestern",
+      "Fla",
+      "NU",
+      "Northwestern University"
+     ],
+     "answer": "Flamengo"
+    }
+   ],
+   "category": "FUTEBOL",
+   "countrySpecific": true,
+   "id": "112515",
+   "question": "Clubes brasileiros campeões da Libertadores ou da Copa do Brasil (até 2025)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "EUA",
+      "U.S.",
+      "E.U.A.",
+      "US",
+      "Os Estados Unidos",
+      "The United States",
+      "Estados Unidos da América",
+      "The States",
+      "Os EUA",
+      "The U.S.",
+      "USA",
+      "U.S.A.",
+      "United States"
+     ],
+     "answer": "Estados Unidos"
+    },
+    {
+     "altSpellings": [
+      "Canada"
+     ],
+     "answer": "Canadá"
+    },
+    {
+     "altSpellings": [
+      "France"
+     ],
+     "answer": "França"
+    },
+    {
+     "altSpellings": [
+      "Italy"
+     ],
+     "answer": "Itália"
+    },
+    {
+     "altSpellings": [
+      "Germany"
+     ],
+     "answer": "Alemanha"
+    },
+    {
+     "altSpellings": [
+      "Japan"
+     ],
+     "answer": "Japão"
+    },
+    {
+     "altSpellings": [
+      "UK",
+      "U.K.",
+      "O Reino Unido",
+      "The United Kingdom",
+      "Inglaterra",
+      "England",
+      "U.K.",
+      "The U.K.",
+      "Grã Bretanha",
+      "Britain",
+      "Grã-Bretanha",
+      "Great Britain",
+      "United Kingdom"
+     ],
+     "answer": "Reino Unido"
+    }
+   ],
+   "category": "PAÍSES",
+   "id": "112532",
+   "question": "Os sete países que formam o G7"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Nemo",
+      "Procurando Nemo",
+      "Finding Nemo"
+     ],
+     "answer": "Procurando Nemo"
+    },
+    {
+     "altSpellings": [
+      "Incríveis",
+      "Incredibles",
+      "Os Incríveis",
+      "The Incredibles"
+     ],
+     "answer": "Os Incríveis"
+    },
+    {
+     "altSpellings": [
+      "Ratatui",
+      "Ratatooie",
+      "Ratatouille"
+     ],
+     "answer": "Ratatouille"
+    },
+    {
+     "altSpellings": [
+      "Wall E",
+      "Wally"
+     ],
+     "answer": "WALL-E"
+    },
+    {
+     "altSpellings": [
+      "Up: Altas Aventuras",
+      "Up"
+     ],
+     "answer": "Up: Altas Aventuras"
+    },
+    {
+     "altSpellings": [
+      "Toy Story Três",
+      "Toy Story Three",
+      "Toy Story 3"
+     ],
+     "answer": "Toy Story 3"
+    },
+    {
+     "altSpellings": [
+      "Valente",
+      "Brave"
+     ],
+     "answer": "Valente"
+    },
+    {
+     "altSpellings": [
+      "Divertida Mente",
+      "Inside Out"
+     ],
+     "answer": "Divertida Mente"
+    },
+    {
+     "altSpellings": [
+      "Viva",
+      "Coco",
+      "Viva",
+      "Cocoa"
+     ],
+     "answer": "Viva"
+    },
+    {
+     "altSpellings": [
+      "Toy Story Quatro",
+      "Toy Story Four",
+      "Toy Story 4"
+     ],
+     "answer": "Toy Story 4"
+    },
+    {
+     "altSpellings": [
+      "Soul"
+     ],
+     "answer": "Soul"
+    }
+   ],
+   "category": "FILMES ANIMADOS",
+   "id": "112533",
+   "question": "Até 2025, filmes da Pixar que ganharam o Oscar de “Melhor Animação”"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Pitcher"
+     ],
+     "answer": "Arremessador"
+    },
+    {
+     "altSpellings": [
+      "Catcher"
+     ],
+     "answer": "Receptor"
+    },
+    {
+     "altSpellings": [
+      "1ª base",
+      "1st base",
+      "Jogador de primeira base",
+      "First baseman",
+      "Primeira-base",
+      "1st baseman",
+      "Primeira",
+      "First",
+      "First base"
+     ],
+     "answer": "Primeira base"
+    },
+    {
+     "altSpellings": [
+      "2ª base",
+      "2nd base",
+      "Segunda-base",
+      "2nd baseman",
+      "Jogador de segunda base",
+      "Second baseman",
+      "Segunda",
+      "Second",
+      "Second base"
+     ],
+     "answer": "Segunda base"
+    },
+    {
+     "altSpellings": [
+      "Shortstop"
+     ],
+     "answer": "Interbases"
+    },
+    {
+     "altSpellings": [
+      "3ª base",
+      "3rd base",
+      "Terceira-base",
+      "3rd baseman",
+      "Jogador de terceira base",
+      "Third baseman",
+      "Terceira",
+      "Third",
+      "Third base"
+     ],
+     "answer": "Terceira base"
+    },
+    {
+     "altSpellings": [
+      "Jardineiro esquerdo",
+      "Left fielder",
+      "Jardim esquerdo",
+      "leftfield",
+      "Left field"
+     ],
+     "answer": "Campo esquerdo"
+    },
+    {
+     "altSpellings": [
+      "Jardineiro central",
+      "Center fielder",
+      "Jardim central",
+      "Centerfield",
+      "Center field"
+     ],
+     "answer": "Campo central"
+    },
+    {
+     "altSpellings": [
+      "Jardineiro direito",
+      "Right fielder",
+      "Jardim direito",
+      "Rightfield",
+      "Right field"
+     ],
+     "answer": "Campo direito"
+    }
+   ],
+   "category": "BEISEBOL",
+   "id": "112534",
+   "question": "As nove posições de defesa do beisebol"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Leite 2%",
+      "2% milk",
+      "2%",
+      "Desnatado",
+      "Skim",
+      "Integral",
+      "Whole",
+      "Sem gordura",
+      "Nonfat",
+      "Leite desnatado",
+      "Skim milk",
+      "Leite integral",
+      "Whole milk",
+      "Leite sem gordura",
+      "Nonfat milk",
+      "Leite semidesnatado",
+      "Semi-skimmed milk",
+      "Semidesnatado",
+      "Trim milk",
+      "Leite magro",
+      "Skimmed milk",
+      "Milk"
+     ],
+     "answer": "Leite"
+    },
+    {
+     "altSpellings": [
+      "Leite de amêndoas",
+      "Almond milk",
+      "Almond"
+     ],
+     "answer": "Amêndoas"
+    },
+    {
+     "altSpellings": [
+      "Leite de coco",
+      "Coconut milk",
+      "Coconut"
+     ],
+     "answer": "Coco"
+    },
+    {
+     "altSpellings": [
+      "Leite de aveia",
+      "Oat milk",
+      "Bebida de aveia",
+      "Oatmilk",
+      "Oat"
+     ],
+     "answer": "Aveia"
+    },
+    {
+     "altSpellings": [
+      "Meio leite, meio creme",
+      "Half and half",
+      "Breve"
+     ],
+     "answer": "Half & Half"
+    },
+    {
+     "altSpellings": [
+      "Leite de soja",
+      "Soy milk",
+      "Bebida de soja",
+      "Soya",
+      "Soy"
+     ],
+     "answer": "Soja"
+    },
+    {
+     "altSpellings": [
+      "Creme doce",
+      "Sweet cream",
+      "Cream"
+     ],
+     "answer": "Creme"
+    }
+   ],
+   "category": "BEBIDAS",
+   "countrySpecific": true,
+   "id": "112536",
+   "question": "Os tipos de leite que dá pra pedir na sua bebida no Starbucks dos EUA"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Discurso do Rei",
+      "The Kings Speech",
+      "The King's Speech",
+      "King’s Speech",
+      "O Discurso",
+      "Kings Speech",
+      "The King’s Speech"
+     ],
+     "answer": "O Discurso do Rei"
+    },
+    {
+     "altSpellings": [
+      "Artista",
+      "Artist",
+      "The Artist"
+     ],
+     "answer": "O Artista"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Argo"
+    },
+    {
+     "altSpellings": [
+      "Doze Anos de Escravidão",
+      "Twelve Years a Slave",
+      "12 Years a Slave"
+     ],
+     "answer": "12 Anos de Escravidão"
+    },
+    {
+     "altSpellings": [
+      "Birdman",
+      "Birdman or (The Unexpected Virtue of Ignorance)"
+     ],
+     "answer": "Birdman ou (A Inesperada Virtude da Ignorância)"
+    },
+    {
+     "altSpellings": [
+      "Spotlight"
+     ],
+     "answer": "Spotlight: Segredos Revelados"
+    },
+    {
+     "altSpellings": [
+      "Moonlight"
+     ],
+     "answer": "Moonlight: Sob a Luz do Luar"
+    },
+    {
+     "altSpellings": [
+      "Forma da Água",
+      "Shape of Water",
+      "The Shape of Water"
+     ],
+     "answer": "A Forma da Água"
+    },
+    {
+     "altSpellings": [
+      "Green Book"
+     ],
+     "answer": "Green Book: O Guia"
+    },
+    {
+     "altSpellings": [
+      "Parasite"
+     ],
+     "answer": "Parasita"
+    }
+   ],
+   "category": "Filmes Nota 10",
+   "id": "112549",
+   "question": "Os 10 vencedores do Oscar de Melhor Filme nos anos 2010"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "100 m rasos",
+      "100 meter dash",
+      "100 metros",
+      "100 meters",
+      "100 m",
+      "100 meter",
+      "Corrida de 100 metros",
+      "100-metre dash",
+      "Corrida de 100 m",
+      "100 metre dash",
+      "Cem metros",
+      "100 metres",
+      "Cem metros rasos",
+      "100 metre",
+      "100",
+      "100m",
+      "100-meter dash"
+     ],
+     "answer": "100 metros rasos"
+    },
+    {
+     "altSpellings": [
+      "400 m rasos",
+      "400 meter dash",
+      "400 metros",
+      "400 meters",
+      "400 m",
+      "400 meter",
+      "Corrida de 400 metros",
+      "400-metre dash",
+      "Corrida de 400 m",
+      "400 metre dash",
+      "Quatrocentos metros",
+      "400 metres",
+      "Quatrocentos metros rasos",
+      "400 metre",
+      "400",
+      "400m",
+      "400-meter dash"
+     ],
+     "answer": "400 metros rasos"
+    },
+    {
+     "altSpellings": [
+      "1500 m",
+      "1500 meter run",
+      "1500 metros",
+      "1500 meters",
+      "1.500 m",
+      "1500 meter",
+      "Corrida de 1500 metros",
+      "1500-metre run",
+      "Corrida de 1.500 m",
+      "1500 metre run",
+      "Mil e quinhentos metros",
+      "1500 metres",
+      "1.500 metros",
+      "1500 metre",
+      "1500",
+      "1500m",
+      "1500-meter run"
+     ],
+     "answer": "Corrida de 1.500 metros"
+    },
+    {
+     "altSpellings": [
+      "110 m com barreiras",
+      "110 meter hurdles",
+      "110 metros barreiras",
+      "110-metre hurdles",
+      "110m com barreiras",
+      "110 metre hurdles",
+      "Barreiras",
+      "Hurdles",
+      "110-meter hurdles"
+     ],
+     "answer": "110 metros com barreiras"
+    },
+    {
+     "altSpellings": [
+      "Peso",
+      "Shotput",
+      "Shot put"
+     ],
+     "answer": "Arremesso de peso"
+    },
+    {
+     "altSpellings": [
+      "Long jump"
+     ],
+     "answer": "Salto em distância"
+    },
+    {
+     "altSpellings": [
+      "High jump"
+     ],
+     "answer": "Salto em altura"
+    },
+    {
+     "altSpellings": [
+      "Vara",
+      "Vault",
+      "Pole vault"
+     ],
+     "answer": "Salto com vara"
+    },
+    {
+     "altSpellings": [
+      "Disco",
+      "Discus",
+      "Discus throw"
+     ],
+     "answer": "Lançamento de disco"
+    },
+    {
+     "altSpellings": [
+      "Dardo",
+      "Javelin",
+      "Javelin throw"
+     ],
+     "answer": "Lançamento de dardo"
+    }
+   ],
+   "category": "Atletismo",
+   "id": "112550",
+   "question": "Provas do decatlo"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Santos FC",
+      "Cleveland",
+      "Peixe",
+      "Browns",
+      "Cleveland Browns"
+     ],
+     "answer": "Santos"
+    },
+    {
+     "altSpellings": [
+      "Raposa",
+      "Detroit",
+      "Cabuloso",
+      "Lions",
+      "Detroit Lions"
+     ],
+     "answer": "Cruzeiro"
+    },
+    {
+     "altSpellings": [
+      "Fla",
+      "Houston",
+      "Mengão",
+      "Texans",
+      "Houston Texans"
+     ],
+     "answer": "Flamengo"
+    },
+    {
+     "altSpellings": [
+      "Grêmio FBPA",
+      "Jacksonville",
+      "Gremio",
+      "Jaguars",
+      "Tricolor Gaúcho",
+      "Jags",
+      "Jacksonville Jaguars"
+     ],
+     "answer": "Grêmio"
+    },
+    {
+     "altSpellings": [
+      "Tricolor Paulista",
+      "Arizona",
+      "SPFC",
+      "Cardinals",
+      "Arizona Cardinals"
+     ],
+     "answer": "São Paulo"
+    },
+    {
+     "altSpellings": [
+      "Vasco da Gama",
+      "Chargers",
+      "Gigante da Colina",
+      "LA Chargers",
+      "Los Angeles Chargers"
+     ],
+     "answer": "Vasco"
+    },
+    {
+     "altSpellings": [
+      "SE Palmeiras",
+      "Tennessee",
+      "Verdão",
+      "Titans",
+      "Tennessee Titans"
+     ],
+     "answer": "Palmeiras"
+    },
+    {
+     "altSpellings": [
+      "Colorado",
+      "Atlanta",
+      "Inter",
+      "Falcons",
+      "Atlanta Falcons"
+     ],
+     "answer": "Internacional"
+    },
+    {
+     "altSpellings": [
+      "Timão",
+      "Carolina",
+      "Corintians",
+      "Panthers",
+      "Carolina Panthers"
+     ],
+     "answer": "Corinthians"
+    },
+    {
+     "altSpellings": [
+      "Atlético-MG",
+      "Cincinnati",
+      "Galo",
+      "Bengals",
+      "Cincinnati Bengals"
+     ],
+     "answer": "Atlético Mineiro"
+    },
+    {
+     "altSpellings": [
+      "Tricolor das Laranjeiras",
+      "Buffalo",
+      "Flu",
+      "Bills",
+      "Buffalo Bills"
+     ],
+     "answer": "Fluminense"
+    },
+    {
+     "altSpellings": [
+      "Glorioso",
+      "Minnesota",
+      "Fogão",
+      "Vikings",
+      "Minnesota Vikings"
+     ],
+     "answer": "Botafogo"
+    }
+   ],
+   "category": "Glória Eterna",
+   "countrySpecific": true,
+   "id": "112551",
+   "question": "Até 2025, clubes brasileiros campeões da Libertadores"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Paper"
+     ],
+     "answer": "Papel"
+    },
+    {
+     "altSpellings": [
+      "Cotton"
+     ],
+     "answer": "Algodão"
+    },
+    {
+     "altSpellings": [
+      "Leather"
+     ],
+     "answer": "Couro"
+    },
+    {
+     "altSpellings": [
+      "Fruit"
+     ],
+     "answer": "Frutas"
+    },
+    {
+     "altSpellings": [
+      "Flowers"
+     ],
+     "answer": "Flores"
+    },
+    {
+     "altSpellings": [
+      "Wood"
+     ],
+     "answer": "Madeira"
+    },
+    {
+     "altSpellings": [
+      "Iron"
+     ],
+     "answer": "Ferro"
+    },
+    {
+     "altSpellings": [
+      "Wool"
+     ],
+     "answer": "Lã"
+    },
+    {
+     "altSpellings": [
+      "Copper"
+     ],
+     "answer": "Cobre"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Bronze"
+    },
+    {
+     "altSpellings": [
+      "Pottery"
+     ],
+     "answer": "Cerâmica"
+    },
+    {
+     "altSpellings": [
+      "Alumínio",
+      "Aluminum",
+      "Tin"
+     ],
+     "answer": "Estanho"
+    },
+    {
+     "altSpellings": [
+      "Crystal"
+     ],
+     "answer": "Cristal"
+    },
+    {
+     "altSpellings": [
+      "China"
+     ],
+     "answer": "Porcelana"
+    },
+    {
+     "altSpellings": [
+      "Prata esterlina",
+      "Sterling Silver",
+      "Prata de lei",
+      "Sterling",
+      "Silver"
+     ],
+     "answer": "Prata"
+    },
+    {
+     "altSpellings": [
+      "Pearl"
+     ],
+     "answer": "Pérola"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Coral"
+    },
+    {
+     "altSpellings": [
+      "Ruby"
+     ],
+     "answer": "Rubi"
+    },
+    {
+     "altSpellings": [
+      "Sapphire"
+     ],
+     "answer": "Safira"
+    },
+    {
+     "altSpellings": [
+      "Gold"
+     ],
+     "answer": "Ouro"
+    },
+    {
+     "altSpellings": [
+      "Emerald"
+     ],
+     "answer": "Esmeralda"
+    },
+    {
+     "altSpellings": [
+      "Diamond"
+     ],
+     "answer": "Diamante"
+    },
+    {
+     "altSpellings": [
+      "Platinum"
+     ],
+     "answer": "Platina"
+    }
+   ],
+   "category": "Presentes",
+   "id": "112572",
+   "question": "Materiais dos presentes tradicionais de bodas de casamento"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Lobos gigantes",
+      "Direwolves",
+      "Direwolf"
+     ],
+     "answer": "Lobo gigante"
+    },
+    {
+     "altSpellings": [
+      "Veado coroado",
+      "Male Deer",
+      "Cervo",
+      "Deer",
+      "Stag"
+     ],
+     "answer": "Veado"
+    },
+    {
+     "altSpellings": [
+      "Peixe",
+      "Fish",
+      "Truta",
+      "Trout",
+      "Truta saltitante",
+      "Silvertrout",
+      "Silver Trout"
+     ],
+     "answer": "Truta prateada"
+    },
+    {
+     "altSpellings": [
+      "Leão",
+      "Lion",
+      "Golden Lion"
+     ],
+     "answer": "Leão dourado"
+    },
+    {
+     "altSpellings": [
+      "Lula gigante",
+      "Giant Squid"
+     ],
+     "answer": "Kraken"
+    },
+    {
+     "altSpellings": [
+      "Dragão tricéfalo",
+      "Threeheaded dragon",
+      "Dragão",
+      "Dragon",
+      "Three-headed Dragon"
+     ],
+     "answer": "Dragão de três cabeças"
+    },
+    {
+     "altSpellings": [
+      "Falcão e Lua",
+      "Falcon and Moon",
+      "Falcão & Lua",
+      "Falcon & Moon",
+      "Falcão Lua",
+      "Falcon Moon",
+      "Lua & Falcão",
+      "Moon & Falcon",
+      "Lua Falcão",
+      "Moon Falcon",
+      "Moon and Falcon"
+     ],
+     "answer": "Lua e Falcão"
+    },
+    {
+     "altSpellings": [
+      "Lança do sol",
+      "Sun spear",
+      "Lançassolar",
+      "Sunspear",
+      "Lança e sol",
+      "Spear and sun",
+      "Lança & sol",
+      "Spear & sun",
+      "Sol & Lança",
+      "Sun & Spear",
+      "Sun and Spear"
+     ],
+     "answer": "Sol e Lança"
+    },
+    {
+     "altSpellings": [
+      "Rosa",
+      "Rose",
+      "Rosa de ouro",
+      "Gold rose",
+      "Golden Rose"
+     ],
+     "answer": "Rosa dourada"
+    }
+   ],
+   "category": "TV E LIVROS",
+   "id": "112578",
+   "question": "Brasões das Grandes Casas de [i]Game of Thrones[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Phone"
+     ],
+     "answer": "Telefone"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Mail"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Safari"
+    },
+    {
+     "altSpellings": [
+      "Mensagem",
+      "message",
+      "Mensagens",
+      "messages",
+      "iMessage",
+      "Text"
+     ],
+     "answer": "SMS"
+    },
+    {
+     "altSpellings": [],
+     "answer": "iPod"
+    },
+    {
+     "altSpellings": [
+      "Calendario",
+      "Calender",
+      "Calendar"
+     ],
+     "answer": "Calendário"
+    },
+    {
+     "altSpellings": [
+      "Photos"
+     ],
+     "answer": "Fotos"
+    },
+    {
+     "altSpellings": [
+      "Camera"
+     ],
+     "answer": "Câmera"
+    },
+    {
+     "altSpellings": [],
+     "answer": "YouTube"
+    },
+    {
+     "altSpellings": [
+      "Stocks"
+     ],
+     "answer": "Ações"
+    },
+    {
+     "altSpellings": [
+      "Google Maps",
+      "Maps"
+     ],
+     "answer": "Mapas"
+    },
+    {
+     "altSpellings": [
+      "Weather"
+     ],
+     "answer": "Tempo"
+    },
+    {
+     "altSpellings": [
+      "Clock"
+     ],
+     "answer": "Relógio"
+    },
+    {
+     "altSpellings": [
+      "Calculator"
+     ],
+     "answer": "Calculadora"
+    },
+    {
+     "altSpellings": [
+      "Notes"
+     ],
+     "answer": "Notas"
+    },
+    {
+     "altSpellings": [
+      "Settings"
+     ],
+     "answer": "Ajustes"
+    }
+   ],
+   "category": "Ícones do iPhone",
+   "countrySpecific": true,
+   "id": "112600",
+   "question": "Diga os apps que já vinham no iPhone original"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Garnet"
+     ],
+     "answer": "Granada"
+    },
+    {
+     "altSpellings": [
+      "Amethyst"
+     ],
+     "answer": "Ametista"
+    },
+    {
+     "altSpellings": [
+      "Aquamarine"
+     ],
+     "answer": "Água-marinha"
+    },
+    {
+     "altSpellings": [
+      "Bloodstone"
+     ],
+     "answer": "Heliotrópio"
+    },
+    {
+     "altSpellings": [
+      "Diamond"
+     ],
+     "answer": "Diamante"
+    },
+    {
+     "altSpellings": [
+      "Emerald"
+     ],
+     "answer": "Esmeralda"
+    },
+    {
+     "altSpellings": [
+      "Pearl"
+     ],
+     "answer": "Pérola"
+    },
+    {
+     "altSpellings": [
+      "Alexandrite"
+     ],
+     "answer": "Alexandrita"
+    },
+    {
+     "altSpellings": [
+      "Moonstone"
+     ],
+     "answer": "Pedra-da-lua"
+    },
+    {
+     "altSpellings": [
+      "Ruby"
+     ],
+     "answer": "Rubi"
+    },
+    {
+     "altSpellings": [
+      "Peridot"
+     ],
+     "answer": "Peridoto"
+    },
+    {
+     "altSpellings": [
+      "Sardonyx"
+     ],
+     "answer": "Sardônica"
+    },
+    {
+     "altSpellings": [
+      "Spinel"
+     ],
+     "answer": "Espinélio"
+    },
+    {
+     "altSpellings": [
+      "Sapphire"
+     ],
+     "answer": "Safira"
+    },
+    {
+     "altSpellings": [
+      "Opal"
+     ],
+     "answer": "Opala"
+    },
+    {
+     "altSpellings": [
+      "Tourmaline"
+     ],
+     "answer": "Turmalina"
+    },
+    {
+     "altSpellings": [
+      "Topaz"
+     ],
+     "answer": "Topázio"
+    },
+    {
+     "altSpellings": [
+      "Citrine"
+     ],
+     "answer": "Citrino"
+    },
+    {
+     "altSpellings": [
+      "Tanzanite"
+     ],
+     "answer": "Tanzanita"
+    },
+    {
+     "altSpellings": [
+      "Turquoise"
+     ],
+     "answer": "Turquesa"
+    },
+    {
+     "altSpellings": [
+      "Zircon"
+     ],
+     "answer": "Zircão"
+    }
+   ],
+   "category": "Pedra do Mês",
+   "id": "112628",
+   "question": "Diga as pedras do mês de nascimento"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "O Pantanal",
+      "The Army",
+      "Pantanal Mato-Grossense",
+      "USA",
+      "Army"
+     ],
+     "answer": "Pantanal"
+    },
+    {
+     "altSpellings": [
+      "Amazonia",
+      "Marines",
+      "Floresta Amazônica",
+      "Marine",
+      "A Amazônia",
+      "USMC",
+      "Marine Corps"
+     ],
+     "answer": "Amazônia"
+    },
+    {
+     "altSpellings": [
+      "Mata Atlantica",
+      "The Navy",
+      "Floresta Atlântica",
+      "USN",
+      "Navy"
+     ],
+     "answer": "Mata Atlântica"
+    },
+    {
+     "altSpellings": [
+      "O Cerrado",
+      "The Airforce",
+      "Serrado",
+      "Airforce",
+      "Savana",
+      "The Air force",
+      "Savana brasileira",
+      "USAF",
+      "Air Force"
+     ],
+     "answer": "Cerrado"
+    },
+    {
+     "altSpellings": [
+      "O Pampa",
+      "The Space Force",
+      "Pampas",
+      "USSF",
+      "Space Force"
+     ],
+     "answer": "Pampa"
+    },
+    {
+     "altSpellings": [
+      "A Caatinga",
+      "The Coast Guard",
+      "Catinga",
+      "USCG",
+      "Coast Guard"
+     ],
+     "answer": "Caatinga"
+    }
+   ],
+   "category": "Natureza Brasileira",
+   "countrySpecific": true,
+   "id": "112642",
+   "question": "Diga os seis biomas do Brasil",
+   "x": true
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "O hall",
+      "The hall"
+     ],
+     "answer": "Hall"
+    },
+    {
+     "altSpellings": [
+      "A sala de estar",
+      "The lounge",
+      "Lounge"
+     ],
+     "answer": "Sala de Estar"
+    },
+    {
+     "altSpellings": [
+      "A sala de jantar",
+      "The dining room",
+      "Dining Room"
+     ],
+     "answer": "Sala de Jantar"
+    },
+    {
+     "altSpellings": [
+      "A cozinha",
+      "The kitchen",
+      "Kitchen"
+     ],
+     "answer": "Cozinha"
+    },
+    {
+     "altSpellings": [
+      "O salão de festas",
+      "The ballroom",
+      "Ballroom"
+     ],
+     "answer": "Salão de Festas"
+    },
+    {
+     "altSpellings": [
+      "A sala de música",
+      "The conservatory",
+      "Conservatory"
+     ],
+     "answer": "Sala de Música"
+    },
+    {
+     "altSpellings": [
+      "O salão de jogos",
+      "The billiard room",
+      "Billiard Room"
+     ],
+     "answer": "Salão de Jogos"
+    },
+    {
+     "altSpellings": [
+      "A biblioteca",
+      "The library",
+      "Library"
+     ],
+     "answer": "Biblioteca"
+    },
+    {
+     "altSpellings": [
+      "O escritório",
+      "The study",
+      "Study"
+     ],
+     "answer": "Escritório"
+    }
+   ],
+   "category": "Cama, Mesa e Tabuleiro",
+   "id": "113285",
+   "question": "Cômodos do [i]Detetive[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Aruba"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Jamaica"
+    },
+    {
+     "altSpellings": [
+      "Bermuda"
+     ],
+     "answer": "Bermudas"
+    },
+    {
+     "altSpellings": [
+      "Bahamas",
+      "As Bahamas",
+      "The Bahamas"
+     ],
+     "answer": "Bahama"
+    },
+    {
+     "altSpellings": [
+      "Florida Keys",
+      "Keys da Flórida",
+      "The Keys",
+      "Keys"
+     ],
+     "answer": "Key Largo"
+    },
+    {
+     "altSpellings": [
+      "Baía de Montego",
+      "Montego Bay"
+     ],
+     "answer": "Montego"
+    },
+    {
+     "altSpellings": [
+      "Martinique"
+     ],
+     "answer": "Martinica"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Montserrat"
+    },
+    {
+     "altSpellings": [
+      "Port-au-Prince",
+      "Port au Prince"
+     ],
+     "answer": "Porto Príncipe"
+    }
+   ],
+   "category": "Músicas Tropicais",
+   "id": "113286",
+   "question": "Destinos de férias citados em “Kokomo”, dos Beach Boys"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Faminto",
+      "Hungry",
+      "Comida",
+      "Food",
+      "Hunger"
+     ],
+     "answer": "Fome"
+    },
+    {
+     "altSpellings": [
+      "Sono",
+      "Sleep",
+      "Energy"
+     ],
+     "answer": "Energia"
+    },
+    {
+     "altSpellings": [
+      "Sentar",
+      "Sit",
+      "Comfort"
+     ],
+     "answer": "Conforto"
+    },
+    {
+     "altSpellings": [
+      "Brincar",
+      "Play",
+      "Fun"
+     ],
+     "answer": "Diversão"
+    },
+    {
+     "altSpellings": [
+      "Hygiene"
+     ],
+     "answer": "Higiene"
+    },
+    {
+     "altSpellings": [
+      "Banheiro",
+      "Bathroom",
+      "Bladder"
+     ],
+     "answer": "Bexiga"
+    },
+    {
+     "altSpellings": [
+      "Cômodo",
+      "Environment",
+      "Casa",
+      "Home",
+      "Room"
+     ],
+     "answer": "Ambiente"
+    },
+    {
+     "altSpellings": [
+      "Socializar",
+      "Socializing",
+      "Interação",
+      "Interaction"
+     ],
+     "answer": "Social"
+    }
+   ],
+   "category": "Jogabilidade de The Sims",
+   "id": "113290",
+   "question": "As 8 “Necessidades” de um Sim"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Milk"
+     ],
+     "answer": "Leite"
+    },
+    {
+     "altSpellings": [
+      "Ovo",
+      "Egg",
+      "Eggs"
+     ],
+     "answer": "Ovos"
+    },
+    {
+     "altSpellings": [
+      "Amendoins",
+      "Peanut",
+      "Peanuts"
+     ],
+     "answer": "Amendoim"
+    },
+    {
+     "altSpellings": [
+      "Nozes",
+      "Tree nut",
+      "Tree nuts"
+     ],
+     "answer": "Castanhas"
+    },
+    {
+     "altSpellings": [
+      "Mariscos",
+      "Shell fish",
+      "Crustáceos",
+      "Crustaceans",
+      "Shellfish"
+     ],
+     "answer": "Frutos do mar"
+    },
+    {
+     "altSpellings": [
+      "Fish"
+     ],
+     "answer": "Peixe"
+    },
+    {
+     "altSpellings": [
+      "Wheat"
+     ],
+     "answer": "Trigo"
+    },
+    {
+     "altSpellings": [
+      "Soja",
+      "Soy",
+      "Grão de soja",
+      "Soybean",
+      "Soybeans"
+     ],
+     "answer": "Soja em grão"
+    },
+    {
+     "altSpellings": [
+      "Sesame"
+     ],
+     "answer": "Gergelim"
+    }
+   ],
+   "category": "Alergias Alimentares",
+   "id": "113297",
+   "question": "Os nove alérgenos alimentares mais comuns, segundo a FDA dos EUA (os “Big Nine”)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Nintendo Entertainment System",
+      "Famicom"
+     ],
+     "answer": "NES"
+    },
+    {
+     "altSpellings": [
+      "Super Nintendo Entertainment System",
+      "Super Famicom"
+     ],
+     "answer": "SNES"
+    },
+    {
+     "altSpellings": [
+      "Nintendo 64",
+      "Nintendo Sessenta e Quatro",
+      "Nintendo Sixty Four"
+     ],
+     "answer": "N64"
+    },
+    {
+     "altSpellings": [
+      "Nintendo GameCube"
+     ],
+     "answer": "GameCube"
+    },
+    {
+     "altSpellings": [
+      "Nintendo Wii",
+      "Wee",
+      "Nintendo Wee"
+     ],
+     "answer": "Wii"
+    },
+    {
+     "altSpellings": [
+      "Nintendo Wii-U",
+      "WiiU",
+      "Wee-U",
+      "Nintendo Wee-U",
+      "Wii-U",
+      "Nintendo Wii U"
+     ],
+     "answer": "Wii U"
+    },
+    {
+     "altSpellings": [
+      "Nintendo Switch"
+     ],
+     "answer": "Switch"
+    },
+    {
+     "altSpellings": [
+      "Nintendo Switch 2",
+      "Nintendo Switch Dois",
+      "Nintendo Switch Two",
+      "Switch Dois",
+      "Switch Two"
+     ],
+     "answer": "Switch 2"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Virtual Boy"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Color TV-Game"
+    }
+   ],
+   "category": "Videogames",
+   "id": "113306",
+   "question": "Consoles de mesa da Nintendo (até 2025)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Royal flush"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Straight flush"
+    },
+    {
+     "altSpellings": [
+      "4 iguais",
+      "4 of a kind",
+      "Quatro iguais",
+      "Four-of-a-kind",
+      "Four of a kind",
+      "4-of-a-kind"
+     ],
+     "answer": "Quadra"
+    },
+    {
+     "altSpellings": [
+      "Full House"
+     ],
+     "answer": "Full house"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Flush"
+    },
+    {
+     "altSpellings": [
+      "Straight"
+     ],
+     "answer": "Sequência"
+    },
+    {
+     "altSpellings": [
+      "3 iguais",
+      "3 of a kind",
+      "Três iguais",
+      "Three-of-a-kind",
+      "Three of a kind",
+      "3-of-a-kind"
+     ],
+     "answer": "Trinca"
+    },
+    {
+     "altSpellings": [
+      "2 pares",
+      "2 pair",
+      "Two pair"
+     ],
+     "answer": "Dois pares"
+    },
+    {
+     "altSpellings": [
+      "Um par",
+      "One pair",
+      "1 par",
+      "1 pair",
+      "Par simples",
+      "A pair",
+      "Pair"
+     ],
+     "answer": "Par"
+    },
+    {
+     "altSpellings": [
+      "High card"
+     ],
+     "answer": "Carta alta"
+    }
+   ],
+   "category": "Jogos de Cartas",
+   "id": "113308",
+   "question": "As dez mãos possíveis no pôquer",
+   "x": true
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Austria"
+     ],
+     "answer": "Áustria"
+    },
+    {
+     "altSpellings": [
+      "Canada"
+     ],
+     "answer": "Canadá"
+    },
+    {
+     "altSpellings": [
+      "República Popular da China",
+      "People’s Republic of China"
+     ],
+     "answer": "China"
+    },
+    {
+     "altSpellings": [
+      "Japan"
+     ],
+     "answer": "Japão"
+    },
+    {
+     "altSpellings": [
+      "France"
+     ],
+     "answer": "França"
+    },
+    {
+     "altSpellings": [
+      "Italy"
+     ],
+     "answer": "Itália"
+    },
+    {
+     "altSpellings": [
+      "Germany"
+     ],
+     "answer": "Alemanha"
+    },
+    {
+     "altSpellings": [
+      "Norway"
+     ],
+     "answer": "Noruega"
+    },
+    {
+     "altSpellings": [
+      "Russia"
+     ],
+     "answer": "Rússia"
+    },
+    {
+     "altSpellings": [
+      "South Korea"
+     ],
+     "answer": "Coreia do Sul"
+    },
+    {
+     "altSpellings": [
+      "Switzerland"
+     ],
+     "answer": "Suíça"
+    },
+    {
+     "altSpellings": [
+      "USA",
+      "Os EUA",
+      "The US",
+      "U.S.A.",
+      "Os E.U.A.",
+      "The U.S.A.",
+      "Os EUA",
+      "The U.S.",
+      "América",
+      "America",
+      "Estados Unidos da América",
+      "United States of America",
+      "EUA",
+      "U.S.",
+      "United States"
+     ],
+     "answer": "Estados Unidos"
+    },
+    {
+     "altSpellings": [
+      "Bósnia",
+      "Bosnia",
+      "Herzegovina",
+      "Iugoslávia",
+      "Yugoslavia",
+      "Bósnia & Herzegovina",
+      "Bosnia & Herzegovina",
+      "Bosnia and Herzegovina"
+     ],
+     "answer": "Bósnia e Herzegovina"
+    }
+   ],
+   "category": "Países Gelados",
+   "id": "113366",
+   "question": "Até 2025, países que já sediaram os Jogos Olímpicos de Inverno"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "escape"
+     ],
+     "answer": "Esc"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Tab"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Caps"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Shift"
+    },
+    {
+     "altSpellings": [
+      "ctrl"
+     ],
+     "answer": "Control"
+    },
+    {
+     "altSpellings": [
+      "alt",
+      "option"
+     ],
+     "answer": "Option"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Command"
+    },
+    {
+     "altSpellings": [
+      "del"
+     ],
+     "answer": "Delete"
+    },
+    {
+     "altSpellings": [
+      "enter"
+     ],
+     "answer": "Return"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Lock"
+    }
+   ],
+   "category": "TEC-TEC-TEC",
+   "id": "113503",
+   "question": "Palavras escritas no teclado de um MacBook americano"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Mirtilo",
+      "Blueberry",
+      "Blueberries"
+     ],
+     "answer": "Mirtilos"
+    },
+    {
+     "altSpellings": [
+      "Grão de café",
+      "Coffee beans",
+      "Coffee"
+     ],
+     "answer": "Café"
+    },
+    {
+     "altSpellings": [
+      "Corn"
+     ],
+     "answer": "Milho"
+    },
+    {
+     "altSpellings": [
+      "Lúpulos",
+      "Hop",
+      "Hops"
+     ],
+     "answer": "Lúpulo"
+    },
+    {
+     "altSpellings": [
+      "Pimenta-picante",
+      "Hot pepper",
+      "Pimenta",
+      "Pepper",
+      "Pimentas",
+      "Peppers",
+      "Pimenta vermelha",
+      "Red pepper",
+      "Pimentas vermelhas",
+      "Red peppers",
+      "Hot peppers"
+     ],
+     "answer": "Pimenta Picante"
+    },
+    {
+     "altSpellings": [
+      "Melões",
+      "Melon",
+      "Melancia",
+      "Watermelon",
+      "Melancias",
+      "Watermelons",
+      "Melons"
+     ],
+     "answer": "Melão"
+    },
+    {
+     "altSpellings": [
+      "Papoulas",
+      "Poppy",
+      "Flor de papoula",
+      "Poppy flower",
+      "Flores de papoula",
+      "Poppy flowers",
+      "Poppies"
+     ],
+     "answer": "Papoula"
+    },
+    {
+     "altSpellings": [
+      "Rabanetes",
+      "Radish",
+      "Radishes"
+     ],
+     "answer": "Rabanete"
+    },
+    {
+     "altSpellings": [
+      "Repolhos roxos",
+      "Red cabbage",
+      "Repolho",
+      "Cabbage",
+      "Repolhos",
+      "Cabbages",
+      "Red cabbages"
+     ],
+     "answer": "Repolho Roxo"
+    },
+    {
+     "altSpellings": [
+      "Carambolas",
+      "Starfruit",
+      "Fruta-estrela",
+      "Star fruit",
+      "Frutas-estrela",
+      "Star fruits",
+      "Starfruits"
+     ],
+     "answer": "Carambola"
+    },
+    {
+     "altSpellings": [
+      "Lantejoula de verão",
+      "Summer spangle",
+      "Miçanga",
+      "Spangle",
+      "Flor Miçanga",
+      "Spangles",
+      "Summer spangles"
+     ],
+     "answer": "Flor-Miçanga"
+    },
+    {
+     "altSpellings": [
+      "Abobrinha",
+      "Squash",
+      "Abobrinhas",
+      "Squashes",
+      "Abóbora de verão",
+      "Summer squash",
+      "Summer squashes"
+     ],
+     "answer": "Abobrinha de Verão"
+    },
+    {
+     "altSpellings": [
+      "Girassóis",
+      "Sunflower",
+      "Gira-sol",
+      "Sun flower",
+      "Flor do sol",
+      "Sun flowers",
+      "Sunflowers"
+     ],
+     "answer": "Girassol"
+    },
+    {
+     "altSpellings": [
+      "Tomate",
+      "Tomato",
+      "Tomateiro",
+      "Tomatos",
+      "Tomatoes"
+     ],
+     "answer": "Tomates"
+    },
+    {
+     "altSpellings": [
+      "Wheat"
+     ],
+     "answer": "Trigo"
+    }
+   ],
+   "category": "Agricultura",
+   "id": "113564",
+   "question": "Os cultivos de verão de [i]Stardew Valley[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Um",
+      "One",
+      "Buck",
+      "1"
+     ],
+     "answer": "$1"
+    },
+    {
+     "altSpellings": [
+      "Dois",
+      "Two",
+      "2"
+     ],
+     "answer": "$2"
+    },
+    {
+     "altSpellings": [
+      "Cinco",
+      "Five",
+      "5"
+     ],
+     "answer": "$5"
+    },
+    {
+     "altSpellings": [
+      "Dez",
+      "Ten",
+      "10"
+     ],
+     "answer": "$10"
+    },
+    {
+     "altSpellings": [
+      "Vinte",
+      "Twenty",
+      "20"
+     ],
+     "answer": "$20"
+    },
+    {
+     "altSpellings": [
+      "Cinquenta",
+      "Fifty",
+      "50"
+     ],
+     "answer": "$50"
+    },
+    {
+     "altSpellings": [
+      "Cem",
+      "One hundred",
+      "Cento",
+      "Hundred",
+      "100"
+     ],
+     "answer": "$100"
+    },
+    {
+     "altSpellings": [
+      "Quinhentos",
+      "Five hundred",
+      "500"
+     ],
+     "answer": "$500"
+    },
+    {
+     "altSpellings": [
+      "Mil",
+      "Thousand",
+      "Um mil",
+      "One thousand",
+      "1,000",
+      "$1000",
+      "1000",
+      "$1 mil",
+      "$1k"
+     ],
+     "answer": "$1,000"
+    },
+    {
+     "altSpellings": [
+      "Cinco mil",
+      "Five thousand",
+      "$5000",
+      "5000",
+      "5,000",
+      "$5 mil",
+      "$5k"
+     ],
+     "answer": "$5,000"
+    },
+    {
+     "altSpellings": [
+      "Dez mil",
+      "Ten thousand",
+      "10,000",
+      "$10000",
+      "10000",
+      "$10 mil",
+      "$10k"
+     ],
+     "answer": "$10,000"
+    }
+   ],
+   "category": "Dinheiro",
+   "countrySpecific": true,
+   "id": "113567",
+   "question": "Valores das cédulas de dólar dos EUA em circulação"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "De volta a Nova York",
+      "Back to New York",
+      "NYC",
+      "New York City"
+     ],
+     "answer": "Cidade de Nova York"
+    },
+    {
+     "altSpellings": [
+      "LA"
+     ],
+     "answer": "Los Angeles"
+    },
+    {
+     "altSpellings": [
+      "SF",
+      "San Francisco"
+     ],
+     "answer": "São Francisco"
+    },
+    {
+     "altSpellings": [
+      "London"
+     ],
+     "answer": "Londres"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Miami"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Boston"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Seattle"
+    },
+    {
+     "altSpellings": [
+      "Havaí",
+      "Hawaii"
+     ],
+     "answer": "Honolulu"
+    },
+    {
+     "altSpellings": [
+      "NoLa",
+      "New Orleans"
+     ],
+     "answer": "Nova Orleans"
+    }
+   ],
+   "category": "Reality dos Anos 90",
+   "id": "113578",
+   "question": "Os dez primeiros lugares do [i]The Real World[/i], da MTV"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Evans"
+     ],
+     "answer": "Chris Evans"
+    },
+    {
+     "altSpellings": [
+      "Hemsworth"
+     ],
+     "answer": "Chris Hemsworth"
+    },
+    {
+     "altSpellings": [
+      "Johanson",
+      "Scarllet Johanson",
+      "Scarlet Johansen",
+      "Scarlet Johanson",
+      "Scarlett Johanson",
+      "Scarlett Johanssen",
+      "Scarlett Johansen"
+     ],
+     "answer": "Scarlett Johansson"
+    },
+    {
+     "altSpellings": [
+      "Jackson",
+      "Samuel Jackson",
+      "Sam Jackson",
+      "Sameul L Jackson",
+      "Sameul Jackson"
+     ],
+     "answer": "Samuel L. Jackson"
+    },
+    {
+     "altSpellings": [
+      "Mark Ruffallo",
+      "Ruffalo"
+     ],
+     "answer": "Mark Ruffalo"
+    },
+    {
+     "altSpellings": [
+      "Robert Downy Jr.",
+      "Robert Downey Jr",
+      "RDJ",
+      "Downey Jr"
+     ],
+     "answer": "Robert Downey Jr."
+    },
+    {
+     "altSpellings": [
+      "Renner",
+      "Jeremey Renner"
+     ],
+     "answer": "Jeremy Renner"
+    },
+    {
+     "altSpellings": [
+      "Hiddelston",
+      "Tom Hiddelston",
+      "Hiddleston",
+      "Hiddles"
+     ],
+     "answer": "Tom Hiddleston"
+    },
+    {
+     "altSpellings": [
+      "Stellan Skarsgard",
+      "Stelan Skarsgard",
+      "Stellan Sarsgard"
+     ],
+     "answer": "Stellan Skarsgård"
+    },
+    {
+     "altSpellings": [
+      "Clark Greg"
+     ],
+     "answer": "Clark Gregg"
+    },
+    {
+     "altSpellings": [
+      "Cobie Smulder",
+      "Colby Smulders",
+      "Coby Smulders",
+      "Cobie Smoulders"
+     ],
+     "answer": "Cobie Smulders"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Paul Bettany"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Gwyneth Paltrow"
+    }
+   ],
+   "category": "Filmes dos Anos 2010",
+   "id": "113868",
+   "question": "Elenco de [i]Os Vingadores[/i] (2012)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Rola",
+      "Dove",
+      "Rolinha",
+      "Turtle Dove",
+      "2 rolinhas",
+      "2 Turtle Doves",
+      "Duas rolinhas",
+      "Two Turtle Doves",
+      "Rolas",
+      "Turtledoves",
+      "Pomba-rola",
+      "Turtledove",
+      "2 rolas",
+      "2 Turtledoves",
+      "Duas rolas",
+      "Two Turtledoves",
+      "Turtle Doves"
+     ],
+     "answer": "Rolinhas"
+    },
+    {
+     "altSpellings": [
+      "Galinhas",
+      "Hens",
+      "Galinha",
+      "Hen",
+      "3 galinhas francesas",
+      "3 French hens",
+      "Três galinhas francesas",
+      "Three French hens",
+      "French Hens"
+     ],
+     "answer": "Galinhas francesas"
+    },
+    {
+     "altSpellings": [
+      "Ganso",
+      "Goose",
+      "Seis gansos",
+      "Six Geese",
+      "6 gansos",
+      "6 Geese",
+      "Geese"
+     ],
+     "answer": "Gansos"
+    },
+    {
+     "altSpellings": [
+      "Perdizes",
+      "Partridges",
+      "Partridge"
+     ],
+     "answer": "Perdiz"
+    },
+    {
+     "altSpellings": [
+      "Cantores",
+      "Calling",
+      "Pássaro cantor",
+      "Calling Bird",
+      "4 pássaros cantores",
+      "4 Calling birds",
+      "Quatro pássaros cantores",
+      "Four calling birds",
+      "Calling Birds"
+     ],
+     "answer": "Pássaros cantores"
+    },
+    {
+     "altSpellings": [
+      "Cisne",
+      "Swan",
+      "Sete cisnes",
+      "Seven Swans",
+      "7 cisnes",
+      "7 Swans",
+      "Swans"
+     ],
+     "answer": "Cisnes"
+    }
+   ],
+   "category": "Aves Musicais",
+   "id": "113869",
+   "question": "Aves de “The Twelve Days of Christmas” (“Os Doze Dias de Natal”)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "McDonalds",
+      "Macca’s",
+      "Maccas",
+      "McD",
+      "Méqui",
+      "McDo",
+      "McDs",
+      "McD’s"
+     ],
+     "answer": "McDonald’s"
+    },
+    {
+     "altSpellings": [
+      "Tata Starbucks",
+      "Starbuck",
+      "Starbies",
+      "Starbucks Coffee"
+     ],
+     "answer": "Starbucks"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Subway"
+    },
+    {
+     "altSpellings": [
+      "Kentucky Fried Chicken"
+     ],
+     "answer": "KFC"
+    },
+    {
+     "altSpellings": [
+      "Dominoes",
+      "Dominos"
+     ],
+     "answer": "Domino’s"
+    },
+    {
+     "altSpellings": [
+      "Hungry Jack’s",
+      "BK"
+     ],
+     "answer": "Burger King"
+    },
+    {
+     "altSpellings": [
+      "Dunkin Donuts",
+      "Dunking Donuts",
+      "Dunkin",
+      "Dunkin’ Donuts"
+     ],
+     "answer": "Dunkin’"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Krispy Kreme"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Pizza Hut"
+    },
+    {
+     "altSpellings": [
+      "Hunt Brothers",
+      "Hunt Brother"
+     ],
+     "answer": "Hunt Brothers Pizza"
+    },
+    {
+     "altSpellings": [
+      "Cotti"
+     ],
+     "answer": "Cotti Coffee"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Wallace"
+    },
+    {
+     "altSpellings": [
+      "Luckin"
+     ],
+     "answer": "Luckin Coffee"
+    },
+    {
+     "altSpellings": [
+      "Mixue",
+      "Mixue Ice Cream",
+      "Mixue Tea"
+     ],
+     "answer": "Mixue Ice Cream & Tea"
+    }
+   ],
+   "category": "Fast Food",
+   "id": "113870",
+   "question": "Redes de fast food com mais de 10 mil unidades"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Um parafuso",
+      "A Screw",
+      "O parafuso",
+      "The Screw",
+      "Screw"
+     ],
+     "answer": "Parafuso"
+    },
+    {
+     "altSpellings": [
+      "Polia",
+      "Pully",
+      "Pulley"
+     ],
+     "answer": "Roldana"
+    },
+    {
+     "altSpellings": [
+      "Roda",
+      "Wheel",
+      "A roda",
+      "The Wheel",
+      "Wheel and axle"
+     ],
+     "answer": "Roda e eixo"
+    },
+    {
+     "altSpellings": [
+      "Cunhas",
+      "Wedges",
+      "Wedge"
+     ],
+     "answer": "Cunha"
+    },
+    {
+     "altSpellings": [
+      "Plano",
+      "Plane",
+      "Inclined Plane"
+     ],
+     "answer": "Plano inclinado"
+    },
+    {
+     "altSpellings": [
+      "Alavancas",
+      "Levers",
+      "Lever"
+     ],
+     "answer": "Alavanca"
+    }
+   ],
+   "category": "Maquinário Básico",
+   "id": "113871",
+   "question": "As seis máquinas simples"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Homem de Aço",
+      "The Man of Steel",
+      "Man of Steel"
+     ],
+     "answer": "O Homem de Aço"
+    },
+    {
+     "altSpellings": [
+      "Batman vs Superman",
+      "Batman v Superman",
+      "Batman x Superman",
+      "Batman vs Superman",
+      "Batman vs Superman A Origem da Justiça",
+      "Batman vs Superman Dawn of Justice",
+      "Batman vs Superman: A Origem da Justiça",
+      "Batman v Superman: Dawn of Justice"
+     ],
+     "answer": "Batman vs Superman"
+    },
+    {
+     "altSpellings": [
+      "Suicide Squad"
+     ],
+     "answer": "Esquadrão Suicida"
+    },
+    {
+     "altSpellings": [
+      "Wonder Woman"
+     ],
+     "answer": "Mulher-Maravilha"
+    },
+    {
+     "altSpellings": [
+      "A Liga da Justiça",
+      "The Justice League",
+      "Justice League"
+     ],
+     "answer": "Liga da Justiça"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Aquaman"
+    },
+    {
+     "altSpellings": [
+      "Shazam"
+     ],
+     "answer": "Shazam!"
+    },
+    {
+     "altSpellings": [
+      "Birds of Prey"
+     ],
+     "answer": "Aves de Rapina"
+    },
+    {
+     "altSpellings": [
+      "MM 84",
+      "WW 84",
+      "MM84",
+      "WW84",
+      "Mulher Maravilha 1984",
+      "WW ’84",
+      "Wonder Woman 1984"
+     ],
+     "answer": "Mulher-Maravilha 1984"
+    },
+    {
+     "altSpellings": [
+      "The Suicide Squad"
+     ],
+     "answer": "O Esquadrão Suicida"
+    },
+    {
+     "altSpellings": [
+      "Black Adam"
+     ],
+     "answer": "Adão Negro"
+    },
+    {
+     "altSpellings": [
+      "Shazam 2",
+      "Shazam Fúria dos Deuses",
+      "Shazam Fury of the Gods",
+      "Fúria dos Deuses",
+      "Fury of the Gods",
+      "Shazam! Fury of the Gods"
+     ],
+     "answer": "Shazam! Fúria dos Deuses"
+    },
+    {
+     "altSpellings": [
+      "Flash"
+     ],
+     "answer": "The Flash"
+    },
+    {
+     "altSpellings": [
+      "Blue Beetle"
+     ],
+     "answer": "Besouro Azul"
+    },
+    {
+     "altSpellings": [
+      "Aquaman 2",
+      "Aquaman and the Lost Kingdom"
+     ],
+     "answer": "Aquaman 2: O Reino Perdido"
+    }
+   ],
+   "category": "",
+   "id": "113875",
+   "question": "Filmes de super-heróis do DCEU (o “Snyderverso”)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Fut",
+      "Football",
+      "Soccer"
+     ],
+     "answer": "Futebol"
+    },
+    {
+     "altSpellings": [
+      "Bowling"
+     ],
+     "answer": "Boliche"
+    },
+    {
+     "altSpellings": [
+      "Tennis"
+     ],
+     "answer": "Tênis"
+    },
+    {
+     "altSpellings": [
+      "Golf"
+     ],
+     "answer": "Golfe"
+    },
+    {
+     "altSpellings": [
+      "Basketball"
+     ],
+     "answer": "Basquete"
+    },
+    {
+     "altSpellings": [
+      "Luta de espadas",
+      "Swordplay",
+      "Luta de espada",
+      "Swordfght",
+      "Espadas",
+      "Swords",
+      "Esgrima",
+      "Fencing"
+     ],
+     "answer": "Chambara"
+    },
+    {
+     "altSpellings": [
+      "Volleyball"
+     ],
+     "answer": "Vôlei"
+    },
+    {
+     "altSpellings": [
+      "Badmington",
+      "Badmitten",
+      "Badmínton",
+      "Badmitton"
+     ],
+     "answer": "Badminton"
+    }
+   ],
+   "category": "Games e Esportes",
+   "id": "113877",
+   "question": "Os esportes de [i]Nintendo Switch Sports[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "English"
+     ],
+     "answer": "Inglês"
+    },
+    {
+     "altSpellings": [
+      "Chinês mandarim",
+      "Mandarin Chinese",
+      "Mandarin",
+      "Mandarian"
+     ],
+     "answer": "Mandarim"
+    },
+    {
+     "altSpellings": [
+      "Indostânico",
+      "Hindustani"
+     ],
+     "answer": "Hindi"
+    },
+    {
+     "altSpellings": [
+      "Espanhou",
+      "Spainish",
+      "Spanish"
+     ],
+     "answer": "Espanhol"
+    },
+    {
+     "altSpellings": [
+      "Árabe",
+      "Arabic",
+      "Árabe moderno padrão",
+      "Modern Standard Arabic",
+      "Standard Arabic"
+     ],
+     "answer": "Árabe padrão"
+    },
+    {
+     "altSpellings": [
+      "Francês",
+      "French"
+     ],
+     "answer": "Francês"
+    },
+    {
+     "altSpellings": [
+      "Bengali"
+     ],
+     "answer": "Bengali"
+    },
+    {
+     "altSpellings": [
+      "Portugues",
+      "Portugês",
+      "Portuguse",
+      "Portuguese"
+     ],
+     "answer": "Português"
+    },
+    {
+     "altSpellings": [
+      "Russian"
+     ],
+     "answer": "Russo"
+    },
+    {
+     "altSpellings": [
+      "Indonesian"
+     ],
+     "answer": "Indonésio"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Urdu"
+    }
+   ],
+   "category": "Honrarias Máximas",
+   "id": "113885",
+   "question": "Os dez idiomas mais falados do mundo"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Força do Querer",
+      "SNL",
+      "Saturday Night Live"
+     ],
+     "answer": "A Força do Querer"
+    },
+    {
+     "altSpellings": [
+      "Outro Lado do Paraíso",
+      "GOT",
+      "Game of Thrones"
+     ],
+     "answer": "O Outro Lado do Paraíso"
+    },
+    {
+     "altSpellings": [
+      "Lei do Amor",
+      "Frazier",
+      "Frasier"
+     ],
+     "answer": "A Lei do Amor"
+    },
+    {
+     "altSpellings": [
+      "The Simpsons"
+     ],
+     "answer": "Em Família"
+    },
+    {
+     "altSpellings": [
+      "Sétimo Guardião",
+      "Mary Tyler Moore",
+      "Setimo Guardiao",
+      "Mary Tyler Moore Show",
+      "The Mary Tyler Moore Show"
+     ],
+     "answer": "O Sétimo Guardião"
+    },
+    {
+     "altSpellings": [
+      "Cheers"
+     ],
+     "answer": "Velho Chico"
+    },
+    {
+     "altSpellings": [
+      "Regra do Jogo",
+      "West Wing",
+      "The West Wing"
+     ],
+     "answer": "A Regra do Jogo"
+    },
+    {
+     "altSpellings": [
+      "Hill Street Blues"
+     ],
+     "answer": "Segundo Sol"
+    },
+    {
+     "altSpellings": [
+      "Mania de Voce",
+      "Last Week Tonight",
+      "Mania",
+      "John Oliver",
+      "Last Week Tonight with John Oliver"
+     ],
+     "answer": "Mania de Você"
+    },
+    {
+     "altSpellings": [
+      "American Masters"
+     ],
+     "answer": "Amor de Mãe"
+    },
+    {
+     "altSpellings": [
+      "Dona do Pedaço",
+      "Drag Race",
+      "RuPaul’s Drag Race"
+     ],
+     "answer": "A Dona do Pedaço"
+    },
+    {
+     "altSpellings": [
+      "Lugar ao Sol",
+      "Daily Show",
+      "The Daily Show"
+     ],
+     "answer": "Um Lugar ao Sol"
+    },
+    {
+     "altSpellings": [
+      "Tres Graças",
+      "Carol Burnett Show",
+      "Tres Gracas",
+      "Carol Burnett",
+      "The Carol Burnett Show"
+     ],
+     "answer": "Três Graças"
+    },
+    {
+     "altSpellings": [
+      "Babilonia",
+      "E.R.",
+      "ER"
+     ],
+     "answer": "Babilônia"
+    },
+    {
+     "altSpellings": [
+      "Modern Family"
+     ],
+     "answer": "Pantanal"
+    },
+    {
+     "altSpellings": [
+      "All in the Family"
+     ],
+     "answer": "Travessia"
+    },
+    {
+     "altSpellings": [
+      "The Sopranos"
+     ],
+     "answer": "Terra e Paixão"
+    },
+    {
+     "altSpellings": [
+      "The Crown"
+     ],
+     "answer": "Renascer"
+    },
+    {
+     "altSpellings": [
+      "Imperio",
+      "DWTS",
+      "Dancing with the Stars"
+     ],
+     "answer": "Império"
+    },
+    {
+     "altSpellings": [
+      "The Bear"
+     ],
+     "answer": "Vale Tudo"
+    }
+   ],
+   "category": "Novelas",
+   "countrySpecific": true,
+   "id": "113886",
+   "question": "As novelas das nove da Globo que estrearam de 2014 a 2025"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Flautas",
+      "Flutes",
+      "Music"
+     ],
+     "answer": "Música"
+    },
+    {
+     "altSpellings": [
+      "History"
+     ],
+     "answer": "História"
+    },
+    {
+     "altSpellings": [
+      "Lírica",
+      "lyrics",
+      "Poesia lírica",
+      "lyric poetry",
+      "Poesia romântica e lírica",
+      "romantic and lyric poetry",
+      "Romance",
+      "Poemas de amor",
+      "love poems",
+      "Poesia de amor",
+      "love poetry",
+      "Romantic Poetry"
+     ],
+     "answer": "Poesia amorosa"
+    },
+    {
+     "altSpellings": [
+      "Trágica",
+      "Tragic",
+      "Tragedy"
+     ],
+     "answer": "Tragédia"
+    },
+    {
+     "altSpellings": [
+      "Hinos",
+      "Hymns",
+      "Mímica",
+      "Mimics",
+      "Sacred Poetry"
+     ],
+     "answer": "Poesia sacra"
+    },
+    {
+     "altSpellings": [
+      "Canto",
+      "Song",
+      "Canto coral",
+      "Choral song",
+      "Coro",
+      "Chorus",
+      "Dança e canto",
+      "Dance and song",
+      "Dançar",
+      "Dancing",
+      "Dance"
+     ],
+     "answer": "Dança"
+    },
+    {
+     "altSpellings": [
+      "Comedy"
+     ],
+     "answer": "Comédia"
+    },
+    {
+     "altSpellings": [
+      "Astronomy"
+     ],
+     "answer": "Astronomia"
+    },
+    {
+     "altSpellings": [
+      "Poesia heroica",
+      "Heroic Poetry",
+      "Heróis",
+      "Heroes",
+      "Poesia épica e heroica",
+      "Epic and heroic poetry",
+      "Poemas épicos",
+      "Epic poems",
+      "Épicos",
+      "Epics",
+      "Epic Poetry"
+     ],
+     "answer": "Poesia épica"
+    }
+   ],
+   "category": "",
+   "id": "113887",
+   "question": "Artes/ciências representadas por uma das nove musas"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [],
+     "answer": "Lola"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Lisa"
+    },
+    {
+     "altSpellings": [
+      "Lyne",
+      "Lynne",
+      "Lynn Jr."
+     ],
+     "answer": "Lynn"
+    },
+    {
+     "altSpellings": [
+      "Lenny",
+      "Lenni"
+     ],
+     "answer": "Leni"
+    },
+    {
+     "altSpellings": [
+      "Luane",
+      "Luanne"
+     ],
+     "answer": "Luan"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Luna"
+    },
+    {
+     "altSpellings": [
+      "Lauri",
+      "Lorri"
+     ],
+     "answer": "Lori"
+    },
+    {
+     "altSpellings": [
+      "Lanna"
+     ],
+     "answer": "Lana"
+    },
+    {
+     "altSpellings": [
+      "Lilly"
+     ],
+     "answer": "Lily"
+    },
+    {
+     "altSpellings": [
+      "Lucille"
+     ],
+     "answer": "Lucy"
+    }
+   ],
+   "category": "Nickelodeon anos 2020",
+   "id": "113888",
+   "question": "Irmãs em [i]The Loud House[/i] (2016)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Australia"
+     ],
+     "answer": "Austrália"
+    },
+    {
+     "altSpellings": [
+      "Barbuda",
+      "Antígua e Barbuda",
+      "Antigua and Barbuda",
+      "Antigua"
+     ],
+     "answer": "Antígua"
+    },
+    {
+     "altSpellings": [
+      "As Bahamas",
+      "The Bahamas",
+      "Bahama"
+     ],
+     "answer": "Bahamas"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Belize"
+    },
+    {
+     "altSpellings": [
+      "Canada"
+     ],
+     "answer": "Canadá"
+    },
+    {
+     "altSpellings": [
+      "Grenada",
+      "Grenadda",
+      "Granda",
+      "Greneda"
+     ],
+     "answer": "Granada"
+    },
+    {
+     "altSpellings": [
+      "Guyana",
+      "Guyanna"
+     ],
+     "answer": "Guiana"
+    },
+    {
+     "altSpellings": [
+      "República da Irlanda",
+      "Republic of Ireland",
+      "Ireland"
+     ],
+     "answer": "Irlanda"
+    },
+    {
+     "altSpellings": [
+      "Jamáica",
+      "Jamacia"
+     ],
+     "answer": "Jamaica"
+    },
+    {
+     "altSpellings": [
+      "NZ",
+      "New Zealand"
+     ],
+     "answer": "Nova Zelândia"
+    },
+    {
+     "altSpellings": [
+      "São Cristóvão",
+      "Saint Kitts",
+      "Saint Kitts and Nevis"
+     ],
+     "answer": "São Cristóvão e Névis"
+    },
+    {
+     "altSpellings": [
+      "São Vicente e Granadinas",
+      "Saint Vincent and the Grenadines",
+      "S. Vicente",
+      "St. Vincent",
+      "SVG",
+      "Saint Vincent"
+     ],
+     "answer": "São Vicente"
+    },
+    {
+     "altSpellings": [
+      "República de Singapura",
+      "Republic of Singapore",
+      "Singapore"
+     ],
+     "answer": "Singapura"
+    },
+    {
+     "altSpellings": [
+      "Trinidad",
+      "Tobago",
+      "Trinidad and Tobago"
+     ],
+     "answer": "Trinidad e Tobago"
+    },
+    {
+     "altSpellings": [
+      "E.U.A.",
+      "US",
+      "Os Estados Unidos",
+      "The United States",
+      "USA",
+      "Estados Unidos da América",
+      "United States of America",
+      "United States"
+     ],
+     "answer": "Estados Unidos"
+    },
+    {
+     "altSpellings": [
+      "Grã Bretanha",
+      "Britain",
+      "RU",
+      "UK",
+      "Grã-Bretanha",
+      "Great Britain",
+      "United Kingdom"
+     ],
+     "answer": "Reino Unido"
+    }
+   ],
+   "category": "Línguas pelo Mundo",
+   "id": "114114",
+   "question": "Países onde o inglês é a língua principal"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Aposta do tapa",
+      "Slap bet",
+      "Tapa",
+      "Slapping",
+      "Tapas",
+      "Slaps",
+      "Bafo",
+      "Pogs",
+      "Ddakji-chigi"
+     ],
+     "answer": "Ddakji"
+    },
+    {
+     "altSpellings": [
+      "Luz Vermelha, Luz Verde",
+      "Red Light Green Light",
+      "Batatinha Frita",
+      "Red Green Light",
+      "Red Light, Green Light"
+     ],
+     "answer": "Batatinha Frita 1, 2, 3"
+    },
+    {
+     "altSpellings": [
+      "Favo de mel",
+      "Honeycomb",
+      "Recortar o favo",
+      "Honecomb carving",
+      "Dalgona",
+      "Ppopgi",
+      "Recorte de açúcar",
+      "Sugar Carving",
+      "Favo de açúcar",
+      "Sugar Honeycomb",
+      "Sugar Honeycombs"
+     ],
+     "answer": "Biscoito Dalgona"
+    },
+    {
+     "altSpellings": [
+      "Cabo-de-guerra",
+      "Tug-o-war",
+      "Cabodeguerra",
+      "Tugowar",
+      "Cabo de guera",
+      "Tugofwar",
+      "Cabo de guerra",
+      "Tug of war",
+      "Cabo guerra",
+      "Tug o war",
+      "Juldarigi",
+      "Juldaligi",
+      "Tug-of-War"
+     ],
+     "answer": "Cabo de Guerra"
+    },
+    {
+     "altSpellings": [
+      "Bolinha de gude",
+      "Marble",
+      "Guseul",
+      "Marbles"
+     ],
+     "answer": "Bolinhas de Gude"
+    },
+    {
+     "altSpellings": [
+      "Amarelinha",
+      "Hopscotch",
+      "Pisos de vidro",
+      "Glass Stepping Stones",
+      "Glass Bridge"
+     ],
+     "answer": "Ponte de Vidro"
+    },
+    {
+     "altSpellings": [
+      "O Jogo da Lula",
+      "The Squid Game",
+      "Ojing-eo Geim",
+      "Ojingeo",
+      "Ojingo",
+      "Squid Game"
+     ],
+     "answer": "Jogo da Lula"
+    },
+    {
+     "altSpellings": [
+      "Pedra, Papel, Tesoura",
+      "Rock, Paper, Scissors",
+      "Pedra, Papel e Tesoura",
+      "Rock, Paper, Scissor",
+      "Pedra Papel e Tesoura",
+      "Rock Paper Scissor",
+      "Pedra Papel Tesoura",
+      "Rock Paper Scissors",
+      "Jokenpô",
+      "Roshambo",
+      "Pedra Papel Tesoura Menos Um",
+      "Rock Paper Scissors Minus One",
+      "Jokenpô Menos Um",
+      "Rock Paper Scissors - Minus One",
+      "Rock, Paper, Scissors, Minus One"
+     ],
+     "answer": "Pedra, Papel, Tesoura, Menos Um"
+    },
+    {
+     "altSpellings": [
+      "Russian Roulette"
+     ],
+     "answer": "Roleta-russa"
+    },
+    {
+     "altSpellings": [
+      "Maratona de três pernas",
+      "Three-Legged Marathon",
+      "Corrida de três pernas",
+      "Three-Legged Race",
+      "Corrida de seis pernas",
+      "Six Legged Race",
+      "Corrida de 3 pernas",
+      "Three Legged Race",
+      "Pentatlo de 6 pernas",
+      "Six Legged Pentathlon",
+      "Pentatlo",
+      "Pentathlon",
+      "Corrida de 6 pernas",
+      "6 Legged Race",
+      "Seis Pernas",
+      "6-Legged Race",
+      "Corrida das seis pernas",
+      "Six-Legged Race",
+      "Six-Legged Pentathlon"
+     ],
+     "answer": "Pentatlo de Seis Pernas"
+    },
+    {
+     "altSpellings": [
+      "Pedras Voadoras",
+      "Flying Stones",
+      "Biseokchigi",
+      "Flying Stone"
+     ],
+     "answer": "Pedra Voadora"
+    },
+    {
+     "altSpellings": [
+      "Dados",
+      "Dice",
+      "Jogo de dados",
+      "Dice Game",
+      "Gongi",
+      "Gong-gi",
+      "Gongginori",
+      "Cinco Marias",
+      "Korean Jacks",
+      "Pedrinhas",
+      "Knucklebones"
+     ],
+     "answer": "Gonggi"
+    },
+    {
+     "altSpellings": [
+      "Pião de madeira",
+      "Top",
+      "Piões",
+      "Tops",
+      "Rodar pião",
+      "Spin the Top",
+      "Rodar o pião",
+      "Spin Top",
+      "Paengi Doligi",
+      "Spinning Top"
+     ],
+     "answer": "Pião"
+    },
+    {
+     "altSpellings": [
+      "Peteca",
+      "Hacky Sack",
+      "Volante",
+      "Shuttlecock",
+      "Embaixadinha",
+      "Hackey Sack",
+      "Jeggi",
+      "Jegichagi",
+      "Jegi-chagi"
+     ],
+     "answer": "Jegi"
+    },
+    {
+     "altSpellings": [
+      "Jjakjisgi Geim",
+      "Quem sobra",
+      "Odd Man Out",
+      "Quem sobrar",
+      "Odd-Man-Out",
+      "Carrossel",
+      "Round and Round",
+      "Chamada",
+      "Roll Call",
+      "Mingle"
+     ],
+     "answer": "Socializar"
+    },
+    {
+     "altSpellings": [
+      "Esconde esconde",
+      "Hide & Seek",
+      "Pique-esconde",
+      "Hide n Seek",
+      "Sumbakkogjil",
+      "Escondeesconde",
+      "Hide-and-seek",
+      "Pique esconde",
+      "Hide and Seek"
+     ],
+     "answer": "Esconde-esconde"
+    },
+    {
+     "altSpellings": [
+      "Pula corda",
+      "Skip Rope",
+      "Pulando corda",
+      "Jumping Rope",
+      "Julneomgi",
+      "Pula-corda",
+      "Jumprope",
+      "Jump Rope"
+     ],
+     "answer": "Pular Corda"
+    },
+    {
+     "altSpellings": [
+      "Jogo da Lula Alto",
+      "Tall Squid Game",
+      "Gogong Ojingeo",
+      "Lula no Céu",
+      "Sky Squid",
+      "Sky Squid Game"
+     ],
+     "answer": "Jogo da Lula no Céu"
+    }
+   ],
+   "category": "Sucessos Internacionais",
+   "id": "114117",
+   "question": "Jogos disputados em [i]Round 6[/i] (temporadas 1 a 3)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Do",
+      "Doe",
+      "Dô",
+      "Di"
+     ],
+     "answer": "Dó"
+    },
+    {
+     "altSpellings": [
+      "Rê",
+      "Ray",
+      "Re",
+      "Ri"
+     ],
+     "answer": "Ré"
+    },
+    {
+     "altSpellings": [
+      "Mí",
+      "Me"
+     ],
+     "answer": "Mi"
+    },
+    {
+     "altSpellings": [
+      "Fa",
+      "Fi",
+      "Fah",
+      "Far"
+     ],
+     "answer": "Fá"
+    },
+    {
+     "altSpellings": [
+      "Sou",
+      "Se",
+      "Sól",
+      "Si",
+      "Soul",
+      "Sew",
+      "Só",
+      "So"
+     ],
+     "answer": "Sol"
+    },
+    {
+     "altSpellings": [
+      "La",
+      "Li",
+      "Lah",
+      "Le"
+     ],
+     "answer": "Lá"
+    },
+    {
+     "altSpellings": [
+      "Ti",
+      "Tea"
+     ],
+     "answer": "Si"
+    }
+   ],
+   "category": "Notas Musicais",
+   "id": "114120",
+   "question": "As sete sílabas musicais do solfejo"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Luxos",
+      "Luxuries",
+      "Artigos de luxo",
+      "Luxury Items",
+      "Moda",
+      "Fashion",
+      "Joias",
+      "Jewelry",
+      "Luxo",
+      "Luxury",
+      "Luxury - District 1"
+     ],
+     "answer": "Luxo - Distrito 1"
+    },
+    {
+     "altSpellings": [
+      "Armas",
+      "Weapons",
+      "Armamento",
+      "Weaponry",
+      "Alvenaria",
+      "Masonry",
+      "Pedreiros",
+      "Masons",
+      "Armamentos",
+      "Arms",
+      "Armamento e alvenaria",
+      "Weaponry & Masonry",
+      "Defesa",
+      "Defense",
+      "Defense - District 2"
+     ],
+     "answer": "Defesa - Distrito 2"
+    },
+    {
+     "altSpellings": [
+      "Eletrônicos",
+      "Electronics",
+      "Eletrônica",
+      "Electronic",
+      "Tecnologia",
+      "Technology",
+      "Tec",
+      "Tech",
+      "Electronics - District 3"
+     ],
+     "answer": "Eletrônicos - Distrito 3"
+    },
+    {
+     "altSpellings": [
+      "Pesca",
+      "Fishing",
+      "Peixe",
+      "Fish",
+      "Fishing - District 4"
+     ],
+     "answer": "Pesca - Distrito 4"
+    },
+    {
+     "altSpellings": [
+      "Eletricidade",
+      "Electricity",
+      "Energia",
+      "Power",
+      "Usinas",
+      "Power Plants",
+      "Baterias",
+      "Batteries",
+      "Bateria",
+      "Battery",
+      "Produção de energia",
+      "Power Production",
+      "Represa",
+      "Dam",
+      "Represas",
+      "Dams",
+      "Power - District 5"
+     ],
+     "answer": "Energia - Distrito 5"
+    },
+    {
+     "altSpellings": [
+      "Transporte",
+      "Transport",
+      "Trasporte",
+      "Transoportation",
+      "Trem",
+      "Train",
+      "Ferrovia",
+      "Railroad",
+      "Aerodeslizadores",
+      "Hovercrafts",
+      "Navios",
+      "Ships",
+      "Transportes",
+      "Transportation",
+      "Transportation - District 6"
+     ],
+     "answer": "Transporte - Distrito 6"
+    },
+    {
+     "altSpellings": [
+      "Extração de madeira",
+      "Lumber",
+      "Madeira",
+      "Wood",
+      "Árvores",
+      "Trees",
+      "Lumber - District 7"
+     ],
+     "answer": "Madeira - Distrito 7"
+    },
+    {
+     "altSpellings": [
+      "Têxteis",
+      "Textiles",
+      "Têxtil",
+      "Textile",
+      "Vestuário",
+      "Clothing",
+      "Tecidos",
+      "Fabrics",
+      "Roupas",
+      "Clothes",
+      "Textiles - District 8"
+     ],
+     "answer": "Têxtil - Distrito 8"
+    },
+    {
+     "altSpellings": [
+      "Grão",
+      "Grain",
+      "Grãos",
+      "Grains",
+      "Produção de grãos",
+      "Grain production",
+      "Pão",
+      "Bread",
+      "Celeiro",
+      "Bread basket",
+      "Grain - District 9"
+     ],
+     "answer": "Grãos - Distrito 9"
+    },
+    {
+     "altSpellings": [
+      "Pecuária",
+      "Livestock",
+      "Gado",
+      "Cattle",
+      "Carne",
+      "Meat",
+      "Açougue",
+      "Butcher",
+      "Carnes",
+      "Meats",
+      "Animais",
+      "Animals",
+      "Livestock - District 10"
+     ],
+     "answer": "Pecuária - Distrito 10"
+    },
+    {
+     "altSpellings": [
+      "Pomares",
+      "Orchards",
+      "Agricultura",
+      "Agriculture",
+      "Lavouras",
+      "Crops",
+      "Cultivo",
+      "Farming",
+      "Fazendas",
+      "Farms",
+      "Agriculture - District 11"
+     ],
+     "answer": "Agricultura - Distrito 11"
+    },
+    {
+     "altSpellings": [
+      "Carvão",
+      "Coal",
+      "Mineração de carvão",
+      "Coal Mining",
+      "Mineração",
+      "Mining",
+      "Medicina",
+      "Medicine",
+      "Coal - District 12"
+     ],
+     "answer": "Carvão - Distrito 12"
+    },
+    {
+     "altSpellings": [
+      "Energia nuclear",
+      "Nuclear Power",
+      "Armas nucleares",
+      "Nuclear Weapons",
+      "Bombas atômicas",
+      "Nukes",
+      "Nuclear",
+      "Nuclear - District 13"
+     ],
+     "answer": "Nuclear - Distrito 13"
+    }
+   ],
+   "category": "Economias Fictícias",
+   "id": "114122",
+   "question": "As indústrias de [i]Jogos Vorazes[/i]"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Pimenta",
+      "Pepper",
+      "Black Pepper"
+     ],
+     "answer": "Pimenta-do-reino"
+    },
+    {
+     "altSpellings": [
+      "Açafrão-da-terra",
+      "Golden Turmeric",
+      "Curcuma",
+      "Tumeric",
+      "Turmeric"
+     ],
+     "answer": "Cúrcuma"
+    },
+    {
+     "altSpellings": [
+      "Cumin"
+     ],
+     "answer": "Cominho"
+    },
+    {
+     "altSpellings": [
+      "Coentro fresco",
+      "Cilantro",
+      "Coriander"
+     ],
+     "answer": "Coentro"
+    },
+    {
+     "altSpellings": [
+      "Páprica",
+      "Paprika",
+      "Chili",
+      "Pimenta chili",
+      "Chilis",
+      "Chili Powder"
+     ],
+     "answer": "Pimenta em pó"
+    },
+    {
+     "altSpellings": [
+      "Raiz de gengibre",
+      "Gingerroot",
+      "Ginger"
+     ],
+     "answer": "Gengibre"
+    },
+    {
+     "altSpellings": [
+      "Alho",
+      "Garlic",
+      "Garlic Powder"
+     ],
+     "answer": "Alho em pó"
+    },
+    {
+     "altSpellings": [
+      "Canela em pau",
+      "Cinnamon Stick",
+      "Cinnamon"
+     ],
+     "answer": "Canela"
+    },
+    {
+     "altSpellings": [
+      "Oregano"
+     ],
+     "answer": "Orégano"
+    },
+    {
+     "altSpellings": [
+      "Tomilo",
+      "Time",
+      "Thyme"
+     ],
+     "answer": "Tomilho"
+    },
+    {
+     "altSpellings": [
+      "Cardamon",
+      "Cardamom"
+     ],
+     "answer": "Cardamomo"
+    }
+   ],
+   "category": "Culinária Global",
+   "id": "114123",
+   "question": "As dez especiarias mais populares do mundo"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Joy"
+     ],
+     "answer": "Alegria"
+    },
+    {
+     "altSpellings": [
+      "Sadness"
+     ],
+     "answer": "Tristeza"
+    },
+    {
+     "altSpellings": [
+      "Anger"
+     ],
+     "answer": "Raiva"
+    },
+    {
+     "altSpellings": [
+      "Disgust"
+     ],
+     "answer": "Nojinho"
+    },
+    {
+     "altSpellings": [
+      "Fear"
+     ],
+     "answer": "Medo"
+    },
+    {
+     "altSpellings": [
+      "Anxiety"
+     ],
+     "answer": "Ansiedade"
+    },
+    {
+     "altSpellings": [
+      "Envy"
+     ],
+     "answer": "Inveja"
+    },
+    {
+     "altSpellings": [
+      "Ennui",
+      "Onwee"
+     ],
+     "answer": "Tédio"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Nostalgia"
+    },
+    {
+     "altSpellings": [
+      "Constrangimento",
+      "Embarrass",
+      "Envergonhada",
+      "Embarrassed",
+      "Embarrassment"
+     ],
+     "answer": "Vergonha"
+    }
+   ],
+   "category": "Desenhos Emocionantes",
+   "id": "114127",
+   "question": "As emoções da Riley em [i]Divertida Mente[/i] 1 e 2"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Sheep"
+     ],
+     "answer": "Ovelha"
+    },
+    {
+     "altSpellings": [
+      "Cachorros",
+      "Dogs",
+      "Cachorrinho",
+      "Puppy",
+      "Dog"
+     ],
+     "answer": "Cachorro"
+    },
+    {
+     "altSpellings": [
+      "Patos",
+      "Ducks",
+      "Duck"
+     ],
+     "answer": "Pato"
+    },
+    {
+     "altSpellings": [
+      "Rãs",
+      "Frogs",
+      "Frog"
+     ],
+     "answer": "Sapo"
+    },
+    {
+     "altSpellings": [
+      "Cavalos",
+      "Horses",
+      "Horse"
+     ],
+     "answer": "Cavalo"
+    },
+    {
+     "altSpellings": [
+      "Coiotes",
+      "Coyotes",
+      "Coyote"
+     ],
+     "answer": "Coiote"
+    },
+    {
+     "altSpellings": [
+      "Galos",
+      "Roosters",
+      "Galinho",
+      "Cock",
+      "Galinhos",
+      "Cocks",
+      "Galinha",
+      "Chicken",
+      "Rooster"
+     ],
+     "answer": "Galo"
+    },
+    {
+     "altSpellings": [
+      "Porcos",
+      "Pigs",
+      "Porquinho",
+      "Piggy",
+      "Leitão",
+      "Piggie",
+      "Pig"
+     ],
+     "answer": "Porco"
+    },
+    {
+     "altSpellings": [
+      "Vacas",
+      "Cows",
+      "Cow"
+     ],
+     "answer": "Vaca"
+    },
+    {
+     "altSpellings": [
+      "Pássaros",
+      "Birds",
+      "Bird"
+     ],
+     "answer": "Pássaro"
+    },
+    {
+     "altSpellings": [
+      "Gatos",
+      "Cats",
+      "Gatinho",
+      "Kitty",
+      "Cat"
+     ],
+     "answer": "Gato"
+    },
+    {
+     "altSpellings": [
+      "Perus",
+      "Turkeys",
+      "Turkey"
+     ],
+     "answer": "Peru"
+    }
+   ],
+   "category": "Brinquedos Clássicos",
+   "id": "114159",
+   "question": "Animais do See ‘N Say ORIGINAL da Fisher-Price"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "A-",
+      "A -",
+      "A Negative"
+     ],
+     "answer": "A Negativo"
+    },
+    {
+     "altSpellings": [
+      "A+",
+      "A +",
+      "A Positive"
+     ],
+     "answer": "A Positivo"
+    },
+    {
+     "altSpellings": [
+      "B-",
+      "B -",
+      "B Negative"
+     ],
+     "answer": "B Negativo"
+    },
+    {
+     "altSpellings": [
+      "B+",
+      "B +",
+      "B Positive"
+     ],
+     "answer": "B Positivo"
+    },
+    {
+     "altSpellings": [
+      "AB -",
+      "AB-",
+      "AB Negative"
+     ],
+     "answer": "AB Negativo"
+    },
+    {
+     "altSpellings": [
+      "AB+",
+      "AB +",
+      "AB Positive"
+     ],
+     "answer": "AB Positivo"
+    },
+    {
+     "altSpellings": [
+      "O -",
+      "O-",
+      "O Negative"
+     ],
+     "answer": "O Negativo"
+    },
+    {
+     "altSpellings": [
+      "O+",
+      "O +",
+      "O Positive"
+     ],
+     "answer": "O Positivo"
+    }
+   ],
+   "category": "Biologia Humana",
+   "id": "114160",
+   "question": "Tipos sanguíneos humanos (sistema de Landsteiner)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Openheimer"
+     ],
+     "answer": "Oppenheimer"
+    },
+    {
+     "altSpellings": [
+      "Tenent",
+      "Tennet"
+     ],
+     "answer": "Tenet"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Dunkirk"
+    },
+    {
+     "altSpellings": [
+      "Interstellar"
+     ],
+     "answer": "Interestelar"
+    },
+    {
+     "altSpellings": [
+      "O Cavaleiro das Trevas Ressurge",
+      "Dark Knight Rises",
+      "The Dark Knight Rises"
+     ],
+     "answer": "Batman: O Cavaleiro das Trevas Ressurge"
+    },
+    {
+     "altSpellings": [
+      "Inception"
+     ],
+     "answer": "A Origem"
+    },
+    {
+     "altSpellings": [
+      "O Cavaleiro das Trevas",
+      "Dark Knight",
+      "The Dark Knight"
+     ],
+     "answer": "Batman: O Cavaleiro das Trevas"
+    },
+    {
+     "altSpellings": [
+      "Grande Truque",
+      "Prestige",
+      "The Prestige"
+     ],
+     "answer": "O Grande Truque"
+    },
+    {
+     "altSpellings": [
+      "Batman"
+     ],
+     "answer": "Batman Begins"
+    },
+    {
+     "altSpellings": [
+      "Insomnia"
+     ],
+     "answer": "Insônia"
+    },
+    {
+     "altSpellings": [
+      "Memento",
+      "Momento"
+     ],
+     "answer": "Amnésia"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Following"
+    },
+    {
+     "altSpellings": [
+      "Odisseia",
+      "Odyssey",
+      "The Odyssey"
+     ],
+     "answer": "A Odisseia"
+    }
+   ],
+   "category": "Obra de Autor",
+   "id": "114719",
+   "question": "Longas-metragens dirigidos por Christopher Nolan"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Elefante-indiano",
+      "Indian Elephant",
+      "Elefante-africano",
+      "African Elephant",
+      "Elefante macho",
+      "Bull elephant",
+      "Elephant"
+     ],
+     "answer": "Elefante"
+    },
+    {
+     "altSpellings": [
+      "Cobra-real",
+      "King Cobra",
+      "Cobra"
+     ],
+     "answer": "Naja"
+    },
+    {
+     "altSpellings": [
+      "Tiger"
+     ],
+     "answer": "Tigre"
+    },
+    {
+     "altSpellings": [
+      "Hipopótamo",
+      "Hippo",
+      "Hippopotamus"
+     ],
+     "answer": "Hipopótamo"
+    },
+    {
+     "altSpellings": [
+      "Gorilla"
+     ],
+     "answer": "Gorila"
+    },
+    {
+     "altSpellings": [
+      "Leão-africano",
+      "African Lion",
+      "Lion"
+     ],
+     "answer": "Leão"
+    },
+    {
+     "altSpellings": [
+      "Gazela",
+      "Gazelle",
+      "Antelope"
+     ],
+     "answer": "Antílope"
+    },
+    {
+     "altSpellings": [
+      "Wildebeest"
+     ],
+     "answer": "Gnu"
+    },
+    {
+     "altSpellings": [
+      "Giraffe"
+     ],
+     "answer": "Girafa"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Zebra"
+    },
+    {
+     "altSpellings": [
+      "Vulture"
+     ],
+     "answer": "Abutre"
+    },
+    {
+     "altSpellings": [
+      "Rino",
+      "Rhino",
+      "Rinoceronte-negro",
+      "Black rhino",
+      "Rhinoceros"
+     ],
+     "answer": "Rinoceronte"
+    },
+    {
+     "altSpellings": [
+      "Hiena-malhada",
+      "Spotted hyena",
+      "Hyena"
+     ],
+     "answer": "Hiena"
+    },
+    {
+     "altSpellings": [
+      "Crocodile"
+     ],
+     "answer": "Crocodilo"
+    },
+    {
+     "altSpellings": [
+      "Macaco",
+      "Monkey",
+      "Macaque"
+     ],
+     "answer": "Macaco-reso"
+    },
+    {
+     "altSpellings": [
+      "Baboon"
+     ],
+     "answer": "Babuíno"
+    },
+    {
+     "altSpellings": [
+      "Chimpanzee"
+     ],
+     "answer": "Chimpanzé"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Piranha"
+    },
+    {
+     "altSpellings": [
+      "Toucan"
+     ],
+     "answer": "Tucano"
+    },
+    {
+     "altSpellings": [
+      "Buffalo"
+     ],
+     "answer": "Búfalo"
+    },
+    {
+     "altSpellings": [
+      "Jiboia",
+      "Boa constrictor",
+      "Python"
+     ],
+     "answer": "Píton"
+    },
+    {
+     "altSpellings": [
+      "Borboletas",
+      "Butterflies",
+      "Butterfly"
+     ],
+     "answer": "Borboleta"
+    },
+    {
+     "altSpellings": [
+      "Hornbill"
+     ],
+     "answer": "Calau"
+    }
+   ],
+   "category": "Fauna do Jungle Cruise",
+   "id": "114736",
+   "question": "Animais vistos na atração Jungle Cruise da Disneylândia"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Pesos",
+      "Weights",
+      "Levantamento de peso",
+      "Weightlifting",
+      "Musculação",
+      "Strength training",
+      "Strength"
+     ],
+     "answer": "Força"
+    },
+    {
+     "altSpellings": [
+      "Bike",
+      "Biking",
+      "Pedalar",
+      "Cycle",
+      "Bicicleta",
+      "Bike",
+      "Bicicleta reclinada",
+      "Recumbent bike",
+      "Pedalada",
+      "Bicycling",
+      "Cycling"
+     ],
+     "answer": "Ciclismo"
+    },
+    {
+     "altSpellings": [
+      "Correr",
+      "Run",
+      "Tiro",
+      "Sprint",
+      "Corrida de velocidade",
+      "Sprinting",
+      "Corrida de longa distância",
+      "Distance running",
+      "Esteira",
+      "Treadmill",
+      "Running"
+     ],
+     "answer": "Corrida"
+    },
+    {
+     "altSpellings": [
+      "Remar",
+      "Row",
+      "Remo ergômetro",
+      "Row machine",
+      "Rowing"
+     ],
+     "answer": "Remo"
+    },
+    {
+     "altSpellings": [
+      "Exercícios somáticos",
+      "Somatic exercises"
+     ],
+     "answer": "Yoga"
+    },
+    {
+     "altSpellings": [
+      "Meditar",
+      "Meditate",
+      "Meditation"
+     ],
+     "answer": "Meditação"
+    },
+    {
+     "altSpellings": [
+      "Alongar",
+      "Stretch",
+      "Desaquecimento",
+      "Cooldown",
+      "Volta à calma",
+      "Cool down",
+      "Stretching"
+     ],
+     "answer": "Alongamento"
+    },
+    {
+     "altSpellings": [
+      "Caminhar",
+      "Walk",
+      "Walking"
+     ],
+     "answer": "Caminhada"
+    },
+    {
+     "altSpellings": [
+      "Natureza",
+      "Nature",
+      "Corrida ao ar livre",
+      "Outdoor running",
+      "Ar livre",
+      "Outdoors",
+      "Outdoor"
+     ],
+     "answer": "Ao ar livre"
+    },
+    {
+     "altSpellings": [
+      "Peso corporal",
+      "Bodyweight",
+      "HIIT",
+      "Boxe",
+      "Boxing",
+      "Intervalado",
+      "Interval",
+      "Treino intervalado",
+      "Interval training"
+     ],
+     "answer": "Cardio"
+    }
+   ],
+   "category": "Exercício",
+   "id": "114763",
+   "question": "Até 2025, as dez categorias de aulas de ginástica disponíveis no site da Peloton"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Cidadao Kane",
+      "Citizen Cane",
+      "Cidadão Cane",
+      "Citizen Cain",
+      "Citizen Kane"
+     ],
+     "answer": "Cidadão Kane"
+    },
+    {
+     "altSpellings": [],
+     "answer": "Casablanca"
+    },
+    {
+     "altSpellings": [
+      "Poderoso Chefão",
+      "Godfather",
+      "The Godfather"
+     ],
+     "answer": "O Poderoso Chefão"
+    },
+    {
+     "altSpellings": [
+      "Gone with the Wind"
+     ],
+     "answer": "...E o Vento Levou"
+    },
+    {
+     "altSpellings": [
+      "Lawrence da Arabia",
+      "Lawerence of Arabia",
+      "Lawrence of Arabia"
+     ],
+     "answer": "Lawrence da Arábia"
+    },
+    {
+     "altSpellings": [
+      "Mágico de Oz",
+      "Wizard of Oz",
+      "The Wizard of Oz"
+     ],
+     "answer": "O Mágico de Oz"
+    },
+    {
+     "altSpellings": [
+      "Primeira Noite de um Homem",
+      "Graduate",
+      "The Graduate"
+     ],
+     "answer": "A Primeira Noite de um Homem"
+    },
+    {
+     "altSpellings": [
+      "On the Waterfront"
+     ],
+     "answer": "Sindicato de Ladrões"
+    },
+    {
+     "altSpellings": [
+      "Lista de Schindler",
+      "Shindlers List",
+      "A Lista de Shindler",
+      "Shindler’s List",
+      "Lista de Shindler",
+      "Schindlers List",
+      "Schindler’s List"
+     ],
+     "answer": "A Lista de Schindler"
+    },
+    {
+     "altSpellings": [
+      "Dançando na Chuva",
+      "Singing in the Rain",
+      "Singin’ in the Rain"
+     ],
+     "answer": "Cantando na Chuva"
+    },
+    {
+     "altSpellings": [
+      "Vertigo"
+     ],
+     "answer": "Um Corpo que Cai"
+    },
+    {
+     "altSpellings": [
+      "Raging Bull"
+     ],
+     "answer": "Touro Indomável"
+    }
+   ],
+   "category": "Cinema Clássico",
+   "id": "114780",
+   "question": "No Top 10 de melhores filmes de todos os tempos do American Film Institute (dica: são clássicos)"
+  },
+  {
+   "answers": [
+    {
+     "altSpellings": [
+      "Esperanca",
+      "Umoja",
+      "Esperançoso",
+      "Unification",
+      "Unity"
+     ],
+     "answer": "Esperança"
+    },
+    {
+     "altSpellings": [
+      "Caridoso",
+      "Self-Determined",
+      "Amor",
+      "Kujichagulia",
+      "Amor ao próximo",
+      "autonomy",
+      "Caridade cristã",
+      "Free will",
+      "Caritas",
+      "Will",
+      "Amor a Deus",
+      "Self Determination",
+      "Cariedade",
+      "Self Determined",
+      "Caridosa",
+      "Define ourselves",
+      "Caridades",
+      "Define Self",
+      "Self-Determination"
+     ],
+     "answer": "Caridade"
+    },
+    {
+     "altSpellings": [
+      "Prudente",
+      "Support Others",
+      "Prudencia",
+      "Economics",
+      "Sabedoria prática",
+      "Financial",
+      "Cautela",
+      "Cooperation",
+      "Cuidado",
+      "Co-operation",
+      "Sensatez",
+      "Financial Cooperation",
+      "Prudênsia",
+      "Fianancial",
+      "Prudentia",
+      "Ujamaa",
+      "Juízo",
+      "Support",
+      "Bom senso",
+      "Mutual Profit",
+      "Prudência",
+      "Cooperative Economics"
+     ],
+     "answer": "Prudência"
+    },
+    {
+     "altSpellings": [
+      "Justica",
+      "Community",
+      "Justo",
+      "Responsibilitey",
+      "Justa",
+      "Collective Work",
+      "Iustitia",
+      "Ujima",
+      "Equidade",
+      "Responsible",
+      "Justiças",
+      "Responsibility and Collective Work",
+      "Responsibility"
+     ],
+     "answer": "Justiça"
+    },
+    {
+     "altSpellings": [
+      "Coragem",
+      "Motivation",
+      "Força moral",
+      "Cause",
+      "Fortitude",
+      "Intent",
+      "Firmeza",
+      "Objectives",
+      "Fortitudo",
+      "Objective",
+      "Fortalesa",
+      "Goals",
+      "Bravura",
+      "Goal",
+      "Valentia",
+      "Intention",
+      "Forte",
+      "Purposeful",
+      "Constância",
+      "Nia",
+      "Resistência",
+      "Vocation",
+      "Purpose"
+     ],
+     "answer": "Fortaleza"
+    },
+    {
+     "altSpellings": [
+      "Temperanca",
+      "Creative",
+      "Moderação",
+      "Creation",
+      "Autocontrole",
+      "Imagination",
+      "Temperantia",
+      "Kuumba",
+      "Creativity"
+     ],
+     "answer": "Temperança"
+    },
+    {
+     "altSpellings": [
+      "Fe",
+      "Imani",
+      "Fiel",
+      "Faithful",
+      "Crença",
+      "Belief",
+      "Crer",
+      "Faithfulness",
+      "Faith"
+     ],
+     "answer": "Fé"
+    }
+   ],
+   "category": "Virtudes Espirituais",
+   "countrySpecific": true,
+   "id": "114781",
+   "question": "As sete virtudes (as três teologais e as quatro cardeais)"
+  }
+ ]
+}

@@ -1,0 +1,1288 @@
+{
+ "content": [
+  {
+   "choices": [
+    "Rolo de Massa",
+    "Troféu",
+    "Bloco de Gelo",
+    "Machado",
+    "Saxofone",
+    "Tesoura de Inauguração"
+   ],
+   "crime": {
+    "description": "Deu Uma Pancada em Alguém com: {{SELECTION}}",
+    "offense": "ESPANCAMENTO",
+    "summary": "ESPANCOU COM: {{SELECTION}}",
+    "title": [
+     "Toc Toc, Quem Morreu?",
+     "Bateu, Levou, Bateu as Botas",
+     "Pancada pra Lá, Pancada pra Cá",
+     "Chove Chuva (e Coisa Pior) na Minha Cabeça",
+     "Uma Pancada no Seu Futuro"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112196",
+   "question": "Qual destes teria o peso mais satisfatório pra dar uma pancada na cabeça de alguém?",
+   "starterContent": false
+  },
+  {
+   "choices": [
+    "Pinturas",
+    "Esculturas",
+    "Ovos de Joias",
+    "Armas",
+    "Dinossauros",
+    "Sarcófagos",
+    "Miniaturas"
+   ],
+   "crime": {
+    "description": "Do Museu, Levou: {{SELECTION}} Raras",
+    "offense": "FURTO",
+    "summary": "FURTOU DO MUSEU: {{SELECTION}}",
+    "title": [
+     "Agora Tem Museu, Agora Não Tem",
+     "Saída Pela Loja de Lembranças Roubadas",
+     "O Crime É Grátis na Primeira Quarta de Cada Mês",
+     "Tesouros Eternos, Furtos Fraternos",
+     "Por Favor, Não Ponha as Obras no Bolso"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112197",
+   "question": "Quando estou roubando — digo, visitando — um museu, vou direto pra ala de...",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Rolo Compressor",
+    "Carrinho de Sorvete",
+    "Máquina de Polir Gelo",
+    "Ônibus Anfíbio de Turismo",
+    "Carrinho de Golfe",
+    "Carro-Salsicha",
+    "Food Truck de Taco"
+   ],
+   "crime": {
+    "description": "Homicídio no Trânsito Usando: {{SELECTION}}",
+    "offense": "ASSASSINATO",
+    "summary": "ATROPELOU COM: {{SELECTION}}",
+    "title": [
+     "Olhe Pros Dois Lados Antes de Assassinar",
+     "Assassinato Acima de 80 km/h",
+     "Viagem de Carro... Rumo à Matolândia",
+     "Velozes e Assassinos"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112198",
+   "question": "Se você fosse atropelar alguém, que veículo usaria?",
+   "starterContent": true,
+   "x": false
+  },
+  {
+   "choices": [
+    "Pavão",
+    "Lêmure",
+    "Tarântula",
+    "Hipopótamo-Pigmeu",
+    "Coala",
+    "Monstro-de-Gila"
+   ],
+   "crime": {
+    "description": "Do Zoológico, Levou: {{SELECTION}}",
+    "offense": "FURTO",
+    "summary": "SEQUESTRO DE ANIMAL: {{SELECTION}}",
+    "title": [
+     "Por Favor, Não Alimente os Ladrões",
+     "Sou Ladrão de Zoológico, e Isso Não É Leão-tira",
+     "Se o Javali Te Vir Roubando, Reze Pra Ele Não Dedurar",
+     "O Desconto das Cinco Garras"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112199",
+   "question": "Cabe UM animal do zoológico no seu casaco. Qual você vai pegar?"
+  },
+  {
+   "choices": [
+    "Cano de Chumbo",
+    "Taco de Beisebol",
+    "Taco de Golfe",
+    "Remo de Barco",
+    "Pedrona",
+    "Martelo",
+    "Kettlebell"
+   ],
+   "crime": {
+    "description": "Acertou Alguém com: {{SELECTION}}",
+    "offense": "ESPANCAMENTO",
+    "summary": "ESPANCAMENTO COM: {{SELECTION}}",
+    "title": [
+     "Só os Grandes Golpes",
+     "Pedra, Papel, Pancada",
+     "Acerte a Alma"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112200",
+   "question": "Só por curiosidade, quais destes objetos contundentes você tem em casa?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "O Louvre",
+    "O Palácio do Planalto",
+    "O Banco Central",
+    "A Torre de Londres",
+    "O Grande Colisor de Hádrons",
+    "O Banco de Sementes de Svalbard",
+    "O Vaticano"
+   ],
+   "crime": {
+    "description": "Roubou do Alvo Escolhido: {{SELECTION}}",
+    "offense": "ROUBO",
+    "summary": "ROUBOU DE: {{SELECTION}}",
+    "title": [
+     "Furtado e Frustrado",
+     "O Que É Seu É Meu... Uma Hora",
+     "Tá na Ponta dos Meus Dedos Leves",
+     "Criminosos... Fazendo Compras"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112201",
+   "question": "Qual destes tem as coisas que você MAIS gostaria de roubar?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Shrek",
+    "Shrek 2",
+    "Shrek Terceiro",
+    "Shrek para Sempre",
+    "Gato de Botas",
+    "Gato de Botas 2: O Último Pedido",
+    "Show Bar"
+   ],
+   "crime": {
+    "description": "Download Ilegal de: {{SELECTION}}",
+    "offense": "PIRATARIA ONLINE",
+    "summary": "BAIXOU: {{SELECTION}}",
+    "title": [
+     "Crimes Têm Camadas",
+     "Se o Cinemark Me Visse Agora",
+     "Guarda um Lugar no Corredor... da Cadeia"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112202",
+   "question": "Qual destes filmes você mais provavelmente baixaria ilegalmente?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Os Corleone",
+    "O Clã do Pé",
+    "Los Pollos Hermanos",
+    "Equipe Rocket",
+    "Os Sopranos",
+    "Onze Homens e um Segredo"
+   ],
+   "crime": {
+    "description": "Ao Lado da Família Criminosa Escolhida: {{SELECTION}}",
+    "offense": "ORGANIZAÇÃO CRIMINOSA",
+    "summary": "ORGANIZAÇÃO CRIMINOSA: {{SELECTION}}",
+    "title": [
+     "O Fruto Não Cai Longe do Crime",
+     "Isso Não Estava na Descrição da Máfia",
+     "Se Eu Pudesse Voltar no Crime Organizado"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112203",
+   "question": "Com qual destas organizações criminosas você mais se identifica?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Piano de Cauda",
+    "Cybertruck",
+    "Cofre",
+    "Máquina de Pinball",
+    "Bala de Canhão",
+    "Bigorna da ACME",
+    "Caixão",
+    "Cama King Size"
+   ],
+   "crime": {
+    "description": "Esmagou a Vítima Jogando do Alto: {{SELECTION}}",
+    "offense": "ESMAGAMENTO",
+    "summary": "ESMAGOU COM: {{SELECTION}}",
+    "title": [
+     "A Gravidade Cai, a Gravidade Mata",
+     "Um Crime Vindo de Cima",
+     "Tudo Que Sobe Tem Que Ser Jogado"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112204",
+   "question": "Qual destes seria o [i]mais[/i] satisfatório de derrubar em alguém?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "A Torre Eiffel",
+    "Um Navio de Cruzeiro",
+    "O Monte Everest",
+    "O Pão de Açúcar",
+    "O Edifício Itália",
+    "A Usina de Itaipu",
+    "A Escadaria Selarón"
+   ],
+   "crime": {
+    "description": "Meio Que Só Empurrou a Vítima do Alto de: {{SELECTION}}",
+    "offense": "HOMICÍDIO NAS ALTURAS",
+    "summary": "EMPURROU DE: {{SELECTION}}",
+    "title": [
+     "Ative as Notificações de Empurrão... de Assassinato",
+     "Dá Pra Ver Minha Morte Precoce Daqui!",
+     "Lendas da Queda",
+     "Você Tem um Problema Sério de Altitude",
+     "Empurra Até Morrer",
+     "Sentindo o Empurrão Esta Noite"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112205",
+   "question": "Complete a frase: \"Eu MAIS gostaria de empurrar alguém do alto de...\"",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Escorpião",
+    "Sapo-Ponta-de-Flecha",
+    "Naja",
+    "Viúva-Negra",
+    "Cavalo com uma Arma",
+    "Água-Viva"
+   ],
+   "crime": {
+    "description": "Assassinato com Feroz Ataque de: {{SELECTION}}",
+    "offense": "ATAQUE ANIMAL",
+    "summary": "ATAQUE ANIMAL: {{SELECTION}}",
+    "title": [
+     "O Ciclo da Vida... e da Morte",
+     "Traição Animal",
+     "Quem Está em Extinção Agora?",
+     "Narra Essa, Attenborough",
+     "Diga Olá pra Minha Pequena Fauna",
+     "Sss Sss, Bang Bang"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112206",
+   "question": "Se você fosse um assassino, que animal mortal usaria pra derrubar seu inimigo?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Fábrica de Fogos",
+    "Parque Aquático",
+    "Depósito de Glitter",
+    "Padaria 24 Horas",
+    "Mansão Gótica",
+    "Chilli Beans"
+   ],
+   "crime": {
+    "description": "Escolheu Mandar pros Ares em Chamas: {{SELECTION}}",
+    "offense": "INCÊNDIO CRIMINOSO",
+    "summary": "INCÊNDIO CRIMINOSO: {{SELECTION}}",
+    "title": [
+     "Fogueirinhas Por Todo Lado",
+     "Reacendendo uma Velha Chama, e Muitas Novas",
+     "Queima, Queima, Olhos Brilhantes",
+     "Não É o Calor, É a Culpa",
+     "Encontrou Seu Fósforo"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112207",
+   "question": "Qual destes lugares (vazios) você mais gostaria de incendiar?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Uma Frase",
+    "Um Número de Telefone",
+    "Uma Fofoca",
+    "Uma Imagem Obscena",
+    "Uma Confissão",
+    "Uma Enquete"
+   ],
+   "crime": {
+    "description": "Escolheu Desenhar na Parede do Banheiro: {{SELECTION}}",
+    "offense": "VANDALISMO",
+    "summary": "PICHAÇÃO: {{SELECTION}}",
+    "title": [
+     "Pra Diversão Garantida, Ligue 190",
+     "A Mensagem Está na Porta do Banheiro",
+     "A Justiça Sempre Dá a Última Palavra",
+     "Não Tem Nada de Comic Sans no Crime",
+     "Tá Pichando o Que Eu Tô Pichando?",
+     "A Tinta do Crime Não Tem Borracha"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112208",
+   "question": "Olha só, um pincel atômico e uma parede de banheiro em branco. O que você vai acrescentar?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "120 km/h",
+    "145 km/h",
+    "190 km/h",
+    "240 km/h",
+    "320 km/h"
+   ],
+   "countrySpecific": true,
+   "crime": {
+    "description": "No Recorde Pessoal do Criminoso: {{SELECTION}}",
+    "offense": "EXCESSO DE VELOCIDADE",
+    "summary": "EXCESSO DE VELOCIDADE: {{SELECTION}}",
+    "title": [
+     "A Vida na Culpa Rápida",
+     "A Justiça no Retrovisor",
+     "Prato do Dia: Minha Poeira",
+     "Mas, Seu Guarda, a Promoção das Entradas Acaba às 7",
+     "Me Leva pra Cadeia na Hora Certa",
+     "Quebrando a Barreira do Pátio do Detran"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112209",
+   "question": "Arredondando, qual a maior velocidade sem sair do chão que você já atingiu, em km/h?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Desvio de Dinheiro",
+    "Falsificação",
+    "Roubo",
+    "Traição à Pátria",
+    "Fraude Postal",
+    "Crime Cibernético"
+   ],
+   "crime": {
+    "description": "Como o Crime Escolhido Pra Proteger a Família!",
+    "offense": "{{SELECTION}}",
+    "summary": "{{SELECTION}} PRA PROTEGER A FAMÍLIA",
+    "title": [
+     "O Sangue Fala Mais Alto, DEPOIS a Água",
+     "Árvore Genealógica, Frutos Podres",
+     "O Que Eu Não Faria Pela Minha Árvore Genealógica",
+     "É de Família (Até em Outro Estado)"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112210",
+   "question": "Se você tivesse que cometer um crime pra proteger sua família, qual faria com menos peso na consciência?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Operar Empilhadeira",
+    "Criar Chinchilas",
+    "Pilotar Helicóptero",
+    "Maquiar Defunto",
+    "Operar Guindaste",
+    "Soldar no Fundo do Mar"
+   ],
+   "crime": {
+    "description": "Sem Licença!",
+    "offense": "{{SELECTION}}",
+    "summary": "{{SELECTION}} SEM LICENÇA",
+    "title": [
+     "Criminoso Certificado",
+     "Documentos do Veículo e Habilitação, Não, Obrigado",
+     "Mas, Seu Guarda, Eu Vi um Tutorial no YouTube",
+     "Sou o Tipo de Criminoso Que \"Aprende Fazendo\"",
+     "O Mal Não Tem Tempo Pra Papelada"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112211",
+   "question": "Qual destes você toparia tentar, mesmo sem licença?"
+  },
+  {
+   "choices": [
+    "Invasão de Propriedade",
+    "Falsificação de Dinheiro",
+    "Roubo de Identidade",
+    "Explosão",
+    "Roubo de Carro"
+   ],
+   "crime": {
+    "description": "Como Contribuição Escolhida Pra um Grande Golpe",
+    "offense": "{{SELECTION}}",
+    "summary": "CRIME NO GOLPE: {{SELECTION}}",
+    "title": [
+     "Um Último Serviço Serviço",
+     "Onze Homens (4-8 Jogadores)",
+     "Juntos, Podemos Escalar a Montanha do Golpe",
+     "Cães de Aluguel Filhotes"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112212",
+   "question": "Hora de dividir os papéis pro grande golpe. Qual você quer?",
+   "starterContent": false
+  },
+  {
+   "choices": [
+    "Shakira",
+    "Lady Gaga",
+    "Paul McCartney",
+    "Jennifer Coolidge",
+    "Rihanna",
+    "The Rock",
+    "Dr. Phil",
+    "Beyoncé"
+   ],
+   "crime": {
+    "description": "Imitação Imprudente do Alvo Escolhido: {{SELECTION}}",
+    "offense": "FALSIDADE IDEOLÓGICA",
+    "summary": "SE PASSOU POR: {{SELECTION}}",
+    "title": [
+     "Somos Quem Fingimos Roubar",
+     "A Felicidade Não se Compra, se Rouba",
+     "Missão: Impostor-sível",
+     "Amei Sua Identidade Nova, Onde Você Pegou?"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112213",
+   "question": "De qual figura pública você acha que faria uma imitação razoável?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Aguarrás",
+    "Água Sanitária",
+    "Removedor de Esmalte",
+    "Repelente",
+    "Verniz",
+    "Anticongelante",
+    "Desentupidor de Pia"
+   ],
+   "crime": {
+    "description": "Envenenou a Vítima com a Opção Mais à Mão: {{SELECTION}}",
+    "offense": "ENVENENAMENTO",
+    "summary": "VENENO: {{SELECTION}}",
+    "title": [
+     "Isso Tá Com um Gosto Esquisito Pra Você?",
+     "Cianureza Que Não",
+     "Pra Você, do Assassino no Fim do Balcão",
+     "Isso É Arsênico na Cabeça, Né?",
+     "Parece Que Você Passou da Data de Validade"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112214",
+   "question": "Qual destes líquidos perigosos você conseguiria com mais facilidade?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Pingente de Gelo",
+    "Agulha de Tricô",
+    "Lixa de Unha",
+    "Canivete Suíço",
+    "Abridor de Cartas",
+    "Gilete",
+    "Lâmina de Tesoura"
+   ],
+   "crime": {
+    "description": "Com uma Lâmina Afiada Demais: {{SELECTION}}",
+    "offense": "ESFAQUEAMENTO",
+    "summary": "ESFAQUEOU COM: {{SELECTION}}",
+    "title": [
+     "Orgulho Perfurado",
+     "Downton Facada",
+     "Indo Direto ao Ponto",
+     "Corta dos Dois Lados (Brincadeira, Só Corta Você)"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112215",
+   "question": "Qual destes objetos afiados você usaria pra fins diabólicos?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Carro Confiável",
+    "Jatinho Particular",
+    "Balão de Ar Quente",
+    "Carro Esportivo",
+    "Moto",
+    "Jet Ski",
+    "Moto de Neve"
+   ],
+   "crime": {
+    "description": "Do Veículo Escolhido pelo Criminoso: {{SELECTION}}",
+    "offense": "FURTO",
+    "summary": "ROUBO DE VEÍCULO: {{SELECTION}}",
+    "title": [
+     "No Banco do Carona com a Justiça",
+     "Foi Mal de Roda, Seu Guarda",
+     "Por Que Andar Se Dá Pra Roubar?",
+     "Ninguém Resiste ao Cheirinho de \"Carro Roubado Novo\""
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112216",
+   "question": "Qual veículo você MAIS gostaria de roubar?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Loja de Artigos Esportivos",
+    "Loja de Materiais de Construção",
+    "Loja de Brinquedos",
+    "Loja de Discos",
+    "Loja de Eletrônicos",
+    "Loja de Roupas",
+    "Loja de Utensílios de Cozinha"
+   ],
+   "crime": {
+    "description": "Do Alvo Preferido: {{SELECTION}}",
+    "offense": "FURTO SIMPLES",
+    "summary": "ROUBOU DE: {{SELECTION}}",
+    "title": [
+     "Quebra e Pega e Pega e Pega",
+     "Roubando Corações e, Tá Bom, Dinheiro",
+     "Reinventando o Roubo",
+     "Quanto Mais Furtado Melhor"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112217",
+   "question": "Se você soubesse que nunca seria pego, de qual loja roubaria?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Skittles",
+    "Mentos",
+    "Bala de Goma",
+    "Azedinha Extrema",
+    "Snickers",
+    "Bala de Canela"
+   ],
+   "crime": {
+    "description": "Cachaça Clandestina Sabor: {{SELECTION}}",
+    "offense": "CONTRABANDO DE BEBIDA",
+    "summary": "SABOR CLANDESTINO: {{SELECTION}}",
+    "title": [
+     "Fiz Essa Pinga na Minha Banheira",
+     "Destilando Polêmica",
+     "Alambique de Fundo de Quintal",
+     "Nunca Pule o Dia da Cachaça Clandestina"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112218",
+   "question": "Qual destes daria a melhor bebida saborizada?",
+   "starterContent": true,
+   "x": true
+  },
+  {
+   "choices": [
+    "Chester Cheetah",
+    "Tigre Tony",
+    "Pernalonga",
+    "Sandy Bochechas",
+    "Gato de Botas",
+    "Brian Griffin"
+   ],
+   "crime": {
+    "description": "Deu uma Surra no Alvo Escolhido: {{SELECTION}}",
+    "offense": "MAUS-TRATOS A ANIMAIS",
+    "summary": "CHUTOU A BUNDA DE: {{SELECTION}}",
+    "title": [
+     "Controle de Animais Fora de Controle",
+     "Animal Ferido",
+     "Combate no Reino Animal",
+     "Perigo a Trinta Quadros por Segundo",
+     "Tinta e Pincel, Conheçam Soco e Hematoma",
+     "Estica, Encolhe, Tapa, Grito"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112219",
+   "question": "Qual animal de desenho animado você acha que venceria numa briga?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Tigre",
+    "Leão",
+    "Leopardo",
+    "Onça-Pintada",
+    "Guepardo",
+    "Leopardo-das-Neves"
+   ],
+   "crime": {
+    "description": "Roubou um(a) Exótico(a): {{SELECTION}}",
+    "offense": "ROUBO FELINO",
+    "summary": "FELINO ROUBADO: {{SELECTION}}",
+    "title": [
+     "Pegando e Arranhando",
+     "Carteiras e Joias, Miau Mesmo",
+     "Pspsps, Me Mata"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112220",
+   "question": "Qual destes gatões lindos você queria ter de bicho de estimação?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Ligeirinho, o Rato-Toupeira",
+    "Zippo, o Roedor",
+    "Sr. Hamster Veloz",
+    "Craig Agilidade",
+    "Sansão Azul",
+    "Allard Niekamp"
+   ],
+   "crime": {
+    "description": "Vendendo Camisetas do Sonic Escrito \"{{SELECTION}}\"",
+    "offense": "ROUBO DE PROPRIEDADE INTELECTUAL",
+    "summary": "SONIC PIRATA: {{SELECTION}}",
+    "title": [
+     "\"O Colecionador de Argolas Prateadas\""
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112221",
+   "question": "Destas opções, qual nome alternativo pro Sonic the Hedgehog você acha que não vai fazer a gente ser processado?",
+   "starterContent": false
+  },
+  {
+   "choices": [
+    "O Segredo",
+    "Todo Mundo Faz Cocô",
+    "Anne de Green Gables",
+    "A Lagarta Comilona",
+    "Quarta Asa",
+    "O Alquimista",
+    "Marley & Eu"
+   ],
+   "crime": {
+    "description": "Levou o Crédito Por Ter Escrito: {{SELECTION}}",
+    "offense": "PLÁGIO",
+    "summary": "PLAGIOU: {{SELECTION}}",
+    "title": [
+     "Assassinato por Escrito",
+     "Tirou as Palavras da Minha Boca",
+     "Palavras Suas, Não Minhas",
+     "Diga Meu Pseudônimo",
+     "Roubar Livro Exige Muita Lombada",
+     "Pondo o \"Autor\" em \"Autoritarismo\""
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112222",
+   "question": "Você vai tentar convencer uma pessoa ingênua de que escreveu um livro. Qual tem mais chance?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Roubar de Bilionários",
+    "Expor Corrupção",
+    "Destruir as Redes Sociais",
+    "Derrubar Poluidores",
+    "Caçar Segredos de Estado",
+    "Praticar Cyberbullying com um Arqui-inimigo"
+   ],
+   "crime": {
+    "description": "Hackeou a Internet Pra: {{SELECTION}}",
+    "offense": "CRIME CIBERNÉTICO",
+    "summary": "ALVO DO HACKER: {{SELECTION}}",
+    "title": [
+     "Não Existe Firewall em Volta do Seu Coração",
+     "Você Capturou Minha CAPTCHA-tenção",
+     "Hino à Programação",
+     "Estou de Olho no Seu Computador, Garoto",
+     "Teclando Até a Morte"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112223",
+   "question": "Imagine que você é o maior hacker do mundo. O que faz com seu talento?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Um Banco de Alimentos",
+    "Um Abrigo de Animais",
+    "Escolas Públicas",
+    "A Igreja",
+    "Parentes",
+    "Museus Particulares",
+    "Pesquisa Científica",
+    "Eu Mesmo"
+   ],
+   "crime": {
+    "description": "Tirou Dinheiro dos Ricos Pra Dar Pra: {{SELECTION}}",
+    "offense": "ROUBO",
+    "summary": "ROUBOU DINHEIRO PARA: {{SELECTION}}",
+    "title": [
+     "Bando Alegre, Fim Sinistro",
+     "Afanando Pela Justiça",
+     "Homens de Briga"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112224",
+   "question": "Você está numa de Robin Hood e roubou um bolo de dinheiro dos ricos! Pra quem vai dar?",
+   "starterContent": false
+  },
+  {
+   "choices": [
+    "Um Estádio",
+    "Uma Sorveteria",
+    "Um Pet Shop",
+    "Um Banco",
+    "Um Parque de Diversões",
+    "Um Fliperama",
+    "Um Shopping Abandonado"
+   ],
+   "crime": {
+    "description": "O Criminoso Escolheu Invadir: {{SELECTION}}",
+    "offense": "INVASÃO DE PROPRIEDADE",
+    "summary": "INVADIU: {{SELECTION}}",
+    "title": [
+     "\"Você Não Devia Arrombar Aqui\"",
+     "Me Dá uma Brecha",
+     "Estou Pronto pro Meu Close, Sr. Câmera de Segurança",
+     "A Porta Giratória da Justiça",
+     "\"Desculpe, Estamos Fechados\" É Minha Linguagem do Amor"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112225",
+   "question": "Qual seria o melhor prédio pra invadir escondido quando estiver fechado?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Show",
+    "Evento Esportivo",
+    "Comício Político",
+    "Gravação de Reality Show",
+    "Encontro Romântico",
+    "Evento de Família",
+    "Farra de Compras"
+   ],
+   "crime": {
+    "description": "Matou Aula Pra Ir a: {{SELECTION}}",
+    "offense": "EVASÃO ESCOLAR",
+    "summary": "MATOU AULA PRA: {{SELECTION}}",
+    "title": [
+     "Pulando a Janela, Fugindo da Chamada",
+     "Gazeta, Anzol e Chumbada",
+     "F de Falta",
+     "Minhas Faltas Não Mentem",
+     "Coçando pra Cabular"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112226",
+   "question": "Quando você era estudante, por qual destes você COM CERTEZA mataria aula?",
+   "starterContent": true,
+   "x": false
+  },
+  {
+   "choices": [
+    "Tupperware",
+    "Multipropriedade",
+    "Facas de Cozinha",
+    "Aulas de Improviso",
+    "Roupa Fitness",
+    "Produtos de Skincare"
+   ],
+   "crime": {
+    "description": "Montado em Torno do Produto Escolhido: {{SELECTION}}",
+    "offense": "PIRÂMIDE FINANCEIRA",
+    "summary": "PIRÂMIDE: {{SELECTION}}",
+    "title": [
+     "Desejos de Ponzi e Golpes com Caviar",
+     "\"Que Tal Ser Seu Próprio Chefe?\"",
+     "Ovos Verdes e Golpe",
+     "Corrida Contra a Pirâmide",
+     "Tecelão de Golpes"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112227",
+   "question": "Se você comandasse uma pirâmide financeira, o que acha que venderia melhor?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Real Housewives",
+    "Marvel",
+    "Harry Potter",
+    "Star Wars",
+    "Star Trek",
+    "Pokémon"
+   ],
+   "crime": {
+    "description": "Encerrou Permanentemente o Universo de {{SELECTION}}, Pra Sempre",
+    "offense": "ASSASSINATO DE FRANQUIA",
+    "summary": "Matou a Franquia {{SELECTION}}",
+    "title": [
+     "Bem-Vindo ao Universo Cinematográfico do Assassinato",
+     "Prequels, Sequels e Crimes em Série",
+     "Saindo em Breve dos Cinemas",
+     "Spin-off Rumo ao Esquecimento",
+     "Um Fandom Letalmente Tóxico"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112228",
+   "question": "Qual franquia você gostaria de ver encerrada de vez, sem nenhuma adição nunca mais?"
+  },
+  {
+   "choices": [
+    "Cachorrinho",
+    "Smurf",
+    "Gaivota",
+    "Porg",
+    "Cisne",
+    "Roomba"
+   ],
+   "crime": {
+    "description": "Um(a) Pobre e Indefeso(a): {{SELECTION}}!",
+    "offense": "CHUTE!",
+    "summary": "CHUTOU: {{SELECTION}}",
+    "title": [
+     "Chuta um Pouco, Fala um Pouco",
+     "Um Dia Essas Botas Vão... Te Matar",
+     "Você Me Dá um Chute (Mortal)",
+     "Chute Dividido Não Para em Pé",
+     "Pagando a Conta com o Pé",
+     "O Terceiro Porquinho Fez a Casa de CHUTES"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112229",
+   "question": "Se você [i]tivesse[/i] que chutar um destes, qual seria?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Cassino Royale",
+    "Jogos Mortais",
+    "Midsommar",
+    "Os Sete Suspeitos",
+    "Psicose",
+    "Hannibal",
+    "O Poderoso Chefão"
+   ],
+   "crime": {
+    "description": "No Estilo do Filme: {{SELECTION}}",
+    "offense": "ASSASSINATO TEMÁTICO DE FILME",
+    "summary": "ASSASSINATO NO ESTILO DE: {{SELECTION}}",
+    "title": [
+     "Vamos Todos pro Saguão... Matar Alguém",
+     "Luz, Câmera, Assassinato",
+     "Veneno de Bilheteria",
+     "A Gente Vem Aqui Pra Matar",
+     "Classificação \"M\" de Morte"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112230",
+   "question": "Você quer homenagear um filme com seu próprio crime. Qual vai ser?",
+   "x": false
+  },
+  {
+   "choices": [
+    "Abelhas",
+    "Uma Pedra Gigante",
+    "Cânhamo",
+    "Óleos Essenciais",
+    "Coral",
+    "Um Pingente de Gelo",
+    "Areia Movediça",
+    "Um Urso"
+   ],
+   "crime": {
+    "description": "Homicídio Sustentável, Usando Só: {{SELECTION}}",
+    "offense": "ECO-ASSASSINATO",
+    "summary": "ASSASSINATO NATURAL COM: {{SELECTION}}",
+    "title": [
+     "Mãe Natureza... Conheça o Pai Morte",
+     "Siga a Pegada de Carbono",
+     "O Mais Biodegradável dos Assassinatos",
+     "Da Fazenda à Mesa à Cova",
+     "O Jardim do Acerto de Contas"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112231",
+   "question": "Digamos que você prometeu [i]só[/i] cometer assassinatos com materiais naturais. Qual destes usaria?"
+  },
+  {
+   "choices": [
+    "Espada",
+    "Falcão",
+    "Hidromel Envenenado",
+    "Lança de Justa",
+    "Coxa de Peru",
+    "Maça",
+    "Ferradura",
+    "Arco e Flecha"
+   ],
+   "crime": {
+    "description": "Cometido Usando Tal {{SELECTION}} na Feira Medieval",
+    "offense": "ASSASSINATO À MODA ANTIGA",
+    "summary": "ASSASSINATO NA FEIRA MEDIEVAL: {{SELECTION}}",
+    "title": [
+     "As Orelhas de Elfo São Falsas, o Perigo É Real",
+     "Medieval, Muito Mal",
+     "O Servo Caiu, a Farsa Acabou",
+     "Morte por Queda de Cavaleiro",
+     "Os Suspeitos de Sempre, Vossa Mercê",
+     "Ouve-me, Lanço-te",
+     "Ora, Ora, Ora, Nos Hidromelamos de Novo"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112232",
+   "question": "Você decidiu matar alguém na feira medieval, como todo mundo faz. O que vai usar?",
+   "starterContent": true
+  },
+  {
+   "choices": [
+    "Guerra e Paz",
+    "A Casa Soturna",
+    "A Bíblia",
+    "Graça Infinita",
+    "A Árvore Generosa",
+    "Middlemarch",
+    "It: A Coisa",
+    "Moby Dick"
+   ],
+   "crime": {
+    "description": "Com a Arma Escolhida: {{SELECTION}}",
+    "offense": "ESPANCAMENTO COM LIVRO",
+    "summary": "Acertou com: {{SELECTION}}",
+    "title": [
+     "Dá Uma Última Olhada, Tá no Livro",
+     "O Marcador Marca o Local",
+     "Deixa Eu Arremessar Umas Ideias em Você",
+     "O Final Vai Te Matar",
+     "Palavras Importam, Palavras Matam"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112233",
+   "question": "Você decidiu dar uma bela livrada na cabeça de alguém. Qual livro usa?"
+  },
+  {
+   "choices": [
+    "Uma Lâmina de Patins de Gelo",
+    "Uma Bola de Boliche",
+    "Uma Raquete de Beach Tennis",
+    "A Tocha Olímpica",
+    "Um Taco de Beisebol",
+    "Um Dardo",
+    "Uma Pedra de Curling",
+    "Um Vendedor de Cachorro-Quente"
+   ],
+   "crime": {
+    "description": "Usando a Arma Escolhida pelo Culpado: {{SELECTION}}",
+    "offense": "ASSASSINATO ATLÉTICO",
+    "summary": "ASSASSINATO ESPORTIVO COM: {{SELECTION}}",
+    "title": [
+     "Me Mata no Estádio",
+     "Corrida de 50 Metros Rumo ao Além",
+     "Aqui Tem Assassinato, E Aí?"
+    ]
+   },
+   "familiarity": "FRIENDS",
+   "id": "112270",
+   "question": "Você decidiu eliminar alguém do jeito mais esportivo possível. Qual item você acha que manejaria com mais habilidade?"
+  },
+  {
+   "choices": [
+    "\"OLHA O PÃO QUENTINHO!\"",
+    "\"BOA NOITE, LUA!\"",
+    "\"POR FRODO!\"",
+    "\"TÁXI!\"",
+    "\"CANCELAR INSCRIÇÃO!\"",
+    "\"OLHA A PAMONHA!\"",
+    "\"É CESTA!\""
+   ],
+   "crime": {
+    "description": "Gritando o Bordão de Sempre: {{SELECTION}}",
+    "offense": "ASSASSINATO",
+    "summary": "Frase do Assassinato: {{SELECTION}}",
+    "title": [
+     "Me Pegue Pelo Bordão Se For Capaz",
+     "Esses Assassinatos Estão Me Dando Sede",
+     "Um Slogan Marcante Antes de Morrer",
+     "Qual É o Seu Lema, Meu?",
+     "As Frases do Luto"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112350",
+   "question": "Você sente necessidade de um bordão pra gritar durante os crimes. Qual parece melhor?"
+  },
+  {
+   "choices": [
+    "Chá Fervendo",
+    "Gatinho Raivoso",
+    "Chocolate Quente Envenenado",
+    "Sufocado com Edredom",
+    "Tesoura de Jardinagem",
+    "Abraço da Morte",
+    "Agulha de Tricô"
+   ],
+   "crime": {
+    "description": "Pelo Método Favorito do Suspeito: {{SELECTION}}",
+    "offense": "ASSASSINATO ACONCHEGANTE",
+    "summary": "ASSASSINATO ACONCHEGANTE: {{SELECTION}}",
+    "title": [
+     "Essa Vai Pra Você, Jessica Fletcher",
+     "Um Chamego Antes de Morrer",
+     "Pela Estrada Afora, É Lá Que Vão Te Encontrar",
+     "O Pecado Original da Bala de Caramelo",
+     "O Assassino Usava Cardigã"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "112599",
+   "question": "Você decidiu matar alguém do jeito mais aconchegante possível. Qual o melhor método pro serviço?",
+   "x": true
+  },
+  {
+   "choices": [
+    "Um Bombom Sonho de Valsa",
+    "Uma Orquídea",
+    "Um Bilhete da Mega-Sena",
+    "Uma Chave de Fenda",
+    "Uma Figurinha da Copa",
+    "Um Brinquedo de Pet",
+    "Um Vale-Presente da Google Play",
+    "Um Dado de 20 Lados",
+    "Um Sachê de Chá de Camomila",
+    "Uma Pena de Pavão"
+   ],
+   "crime": {
+    "description": "Incluindo a Marca Registrada do Criminoso: {{SELECTION}}",
+    "offense": "ASSASSINATO",
+    "summary": "MARCA REGISTRADA: {{SELECTION}}",
+    "title": [
+     "A Marca Está Vindo de Dentro da Casa",
+     "Um Cartão de Pêsames Personalizado",
+     "Assassinato... de Nós Dois",
+     "O Assassinato Mais Fiel à Marca"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "113168",
+   "question": "Você quer apimentar seus crimes deixando uma marca registrada. Destas opções, qual parece boa?"
+  },
+  {
+   "choices": [
+    "Furão",
+    "Gato",
+    "Periquito",
+    "Cobra",
+    "Cachorro",
+    "Tartaruga"
+   ],
+   "crime": {
+    "description": "Por Meio de Bicho Treinado Pra Matar: {{SELECTION}}",
+    "offense": "ASSASSINATO",
+    "summary": "ASSASSINATO POR BICHO TREINADO: {{SELECTION}}",
+    "title": [
+     "Senta, Fica, Mata",
+     "Por Que Fingir de Morto Se Dá Pra Fazer um Morto?",
+     "Melhor Amigo do Homem; Pior Inimigo da Justiça",
+     "Crime: O Maior Petisco de Todos",
+     "Essa Parte Não Ensinam no Adestramento"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "113772",
+   "question": "Se você pudesse treinar um bicho pra cometer crimes por você, qual usaria?"
+  },
+  {
+   "choices": [
+    "Fala Durante o Filme",
+    "Fura Fila",
+    "Interrompe os Outros",
+    "Fala \"Menas\"",
+    "Está Sempre Atrasado",
+    "Olha o Celular Demais",
+    "Desmarca Compromissos"
+   ],
+   "crime": {
+    "description": "Perdeu a Linha com Alguém Que: {{SELECTION}}",
+    "offense": "ASSASSINATO POR IRRITAÇÃO",
+    "summary": "Matou Alguém Que: {{SELECTION}}",
+    "title": [
+     "Mate com Delicadeza e Carregue um Grande Chato",
+     "Irritar É a Parte Mais Difícil",
+     "A Dama da Etiqueta Não Erra",
+     "Você Vai Receber a Etiqueta Que Merece"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "113973",
+   "question": "Quem te irrita tanto que você consideraria o impensável? É alguém que…",
+   "x": true
+  },
+  {
+   "choices": [
+    "Queda da Corda Bamba",
+    "Ataque de Leão",
+    "Falha no Canhão",
+    "Pisão de Elefante",
+    "Acidente com o Carro dos Palhaços",
+    "Pipoca Envenenada"
+   ],
+   "crime": {
+    "description": "Pelo Método Preferido do Criminoso, o Velho e Bom: {{SELECTION}}",
+    "offense": "ASSASSINATO NO CIRCO",
+    "summary": "ASSASSINATO NO CIRCO: {{SELECTION}}",
+    "title": [
+     "Lona Armada, Matança Liberada",
+     "O Mais Novo Showman",
+     "Nasce um Cadáver a Cada Minuto",
+     "O Maior Espetáculo Que Já Não Está Mais na Terra",
+     "Caí Sem Querer num Arco em Chamas",
+     "Três Picadeiros e um Contorno de Giz"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "114048",
+   "question": "Você escolheu apagar alguém no circo. Que método vai usar?"
+  },
+  {
+   "choices": [
+    "Oppenheimer",
+    "Frozen II",
+    "Duro de Matar",
+    "A Princesa Prometida",
+    "Corra!",
+    "Avatar",
+    "Barbie"
+   ],
+   "crime": {
+    "description": "Download Ilegal do Filme Preferido: {{SELECTION}}",
+    "offense": "PIRATARIA ONLINE",
+    "summary": "BAIXOU: {{SELECTION}}",
+    "title": [
+     "Me Vê um Crime Médio com Cobertura Sabor Manteiga",
+     "O Mal na Velocidade da Banda Larga",
+     "Morte por Mil Versões do Diretor",
+     "Pecado Original no Cinema",
+     "Você Não Baixaria um Crime",
+     "LimeWire? Tá Mais pra Lima-Crime"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "114432",
+   "question": "Você está planejando baixar um filme ilegalmente! Qual destes vai ser?"
+  },
+  {
+   "choices": [
+    "Casa",
+    "Carro",
+    "Setup Gamer",
+    "Bicho de Estimação",
+    "Vibe",
+    "Home Theater",
+    "Guarda-Roupa"
+   ],
+   "crime": {
+    "description": "Simplesmente Roubou de um Amigo ou Parente: {{SELECTION}}",
+    "offense": "ROUBO SEMIPESSOAL",
+    "summary": "ROUBOU DE AMIGO/PARENTE: {{SELECTION}}",
+    "title": [
+     "O Que Significa \"Propriedade Particular\", Afinal?",
+     "A Gente Divide Tudo... Você Sabendo ou Não",
+     "Essas Pulseirinhas da Amizade Não Significaram Nada?",
+     "Amizade É Nunca Ter Que Perguntar \"Como Você Entrou Aqui?\"",
+     "Pode Esquecer o Convite pra Ceia de Natal",
+     "O Que É um Crimezinho Entre Amigos?",
+     "Acho Que Vão Me Tirar do Grupo do WhatsApp"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "114462",
+   "question": "Você vai roubar de um amigo ou parente algo em que estava de olho. O que vai ser?"
+  },
+  {
+   "choices": [
+    "Virar a mesa",
+    "Cantar musical aos berros",
+    "Jogar torta",
+    "Gaita de foles",
+    "Roubar doce de criança",
+    "Toca-aqui indesejado",
+    "12 horas de \"Macarena\""
+   ],
+   "crime": {
+    "description": "Pelo Método Favorito do Criminoso: {{SELECTION}}",
+    "offense": "PERTURBAÇÃO DA ORDEM",
+    "summary": "FEZ ESCÂNDALO: {{SELECTION}}",
+    "title": [
+     "Virando o Centro da Detenção",
+     "Por Que Parar? Estou no Crime da Minha Vida",
+     "Acho... Não, TENHO CERTEZA Que Você Devia Ir Embora",
+     "Mais um Item Riscado da Minha Lista de Desejos",
+     "Todos os Olhos no Tédio"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "114596",
+   "question": "Você decidiu fazer um escândalo! Qual destas ações mais te atrai?"
+  },
+  {
+   "choices": [
+    "Baby Shark",
+    "Livre Estou",
+    "Bohemian Rhapsody",
+    "Shake It Off",
+    "Tchu Tcha Tcha",
+    "Ai Se Eu Te Pego"
+   ],
+   "crime": {
+    "description": "Tocando \"{{SELECTION}}\" Repetidamente Sem Parar",
+    "offense": "AGRESSÃO SONORA",
+    "summary": "ATAQUE MUSICAL: {{SELECTION}}",
+    "title": [
+     "Você Vai Se Meter em Muita Encrenca Aguda",
+     "A Música Chiclete Entra, a Música Chiclete Sai",
+     "Cantarola Mais Uma Atrás das Grades?",
+     "Eu Só Quero Saber do Caso",
+     "Tenho Crimes Que Fazem Plim Plim Plim",
+     "A Batida Me Obrigou"
+    ]
+   },
+   "familiarity": "STRANGERS",
+   "id": "114808",
+   "question": "Você vai irritar alguém tocando uma música no repeat. Qual vai ser?"
+  }
+ ]
+}
