@@ -20,7 +20,7 @@ Tradução **não oficial**, feita por fã, do **The Jackbox Party Pack 11** (ve
 **Limitações:**
 - A **voz do narrador e as músicas continuam em inglês**, com **legendas em português**.
 - Imagens com texto embutido **na tela do jogo** (logos, fotos do Image Trivia e alguns gráficos) continuam em inglês.
-- **No controle do celular**, imagens com texto embutido podem continuar em inglês.
+- **No controle do celular**, as poucas imagens com texto (placas do Suspectives, selo do Doominate e placar do Cookie Haus) foram refeitas com IA, então algumas ficaram menos bonitas que as originais.
 
 ## Instalação
 
